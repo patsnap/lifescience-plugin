@@ -1,0 +1,14 @@
+{
+  "name": "patsnap-lifescience-plugins",
+  "owner": {
+    "name": "Patsnap"
+  },
+  "plugins": [
+    {
+      "name": "patsnap-lifescience-plugin",
+      "version": "0.1.0",
+      "source": "./plugins/patsnap-lifescience",
+      "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中英文研究工作流。"
+    }
+  ]
+}

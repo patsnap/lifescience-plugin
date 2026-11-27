@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "patsnap-lifescience-plugin",
+  "version": "0.1.0",
+  "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中英文研究工作流。",
+  "author": {
+    "name": "Patsnap"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "智慧芽生命科学专家套件",
+        "shortDescription": "医药研发与商业情报",
+        "developerName": "Patsnap",
+        "category": "Productivity"
+      }
+    }
+  }
+}
