@@ -10,7 +10,7 @@
         "source": "local",
         "path": "./plugins/patsnap-lifescience"
       },
-      "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中英文研究工作流。",
+      "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中文研究工作流。",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"

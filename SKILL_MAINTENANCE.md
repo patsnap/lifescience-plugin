@@ -4,13 +4,13 @@
 
 从 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/main/life-sciences) 更新 `plugins/patsnap-lifescience/skills/`，并在 README 记录对应提交。保留技能原文、目录名称及版权声明。若上游增加模板、参考资料或脚本，按技能目录原有路径随包分发。
 
-技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时核对中英文变体和 README 技能列表。
+`main` 发布上游 `-zhcn` 技能，`release-en` 发布对应英文技能。技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时更新两个分支和各自的 README 技能列表。
 
 ## 清单与服务
 
 - 插件根目录的 `plugin.json` 和 `mcp.json` 用于 Agent Plugins 1.0。三份兼容清单共享 `./skills/` 和 `./.mcp.json`。
 - `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置保持 MCP 服务名称和地址一致，凭据由客户端管理。
-- 三份市场清单登记同一个插件 ID 和插件目录。发布时同步更新四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
+- 三份市场清单登记同一个插件 ID 和插件目录。两个分支共享插件 ID、市场 ID、版本及 MCP 配置，各自维护展示名称和描述。发布时同步更新两条分支的四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
 
 ## 发布检查
 

@@ -1,6 +1,8 @@
 # 智慧芽生命科学插件市场
 
-智慧芽生命科学专家套件提供 16 个医药研发和商业情报工作流，合计 32 个中英文技能。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`，初始版本为 `0.1.0`。
+智慧芽生命科学专家套件提供 16 个中文医药研发和商业情报技能。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`，当前版本为 `0.1.0`。
+
+默认分支 `main` 提供中文版。[`release-en` 分支](https://github.com/patsnap/lifescience-plugin/tree/release-en)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
 插件结构参照 [patsnap/ip-plugin](https://github.com/patsnap/ip-plugin/tree/c2c872d555c720767112edfdeb9dad1e45140786)。技能来自 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/38d0f0610dee33911a726f58889a3e234529667e/life-sciences)。
 
@@ -18,13 +20,13 @@
 │   ├── .claude-plugin/plugin.json
 │   ├── .codebuddy-plugin/plugin.json
 │   ├── .mcp.json                            # 客户端兼容 MCP 配置
-│   └── skills/                              # 中英文技能
+│   └── skills/                              # 中文技能
 └── SKILL_MAINTENANCE.md
 ```
 
 ## 技能
 
-技能 ID 采用 `patsnap-lifescience-<名称>`，中文版在末尾加 `-zhcn`。例如，可以指定 `patsnap-lifescience-target-intelligence-zhcn` 调查靶点。
+技能 ID 采用 `patsnap-lifescience-<名称>-zhcn`。例如，可以指定 `patsnap-lifescience-target-intelligence-zhcn` 调查靶点。
 
 | 功能 | ID 中的名称 |
 | --- | --- |
@@ -47,7 +49,7 @@
 
 ## 本地安装
 
-在仓库根目录运行下列命令。桌面客户端添加市场时，使用 `pwd` 输出的绝对路径作为来源。
+在仓库根目录执行 `git switch main`，再运行下列对应客户端的命令。桌面客户端添加市场时，使用 `pwd` 输出的绝对路径作为来源。若客户端要求填写 Git ref，使用 `main`。
 
 ### Codex
 
@@ -84,17 +86,13 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## 构建 ZIP
 
-在仓库根目录运行下列命令。每次构建先替换同版本的旧 ZIP，避免保留已删除的文件。
+在仓库根目录从 `main` 的已提交内容构建中文版 ZIP。
 
 ```bash
 mkdir -p outputs/releases
-archive="$(pwd)/outputs/releases/patsnap-lifescience-0.1.0.zip"
-rm -f "$archive"
-(
-  cd plugins/patsnap-lifescience &&
-  zip -q -r "$archive" plugin.json mcp.json .mcp.json \
-    .codex-plugin .claude-plugin .codebuddy-plugin skills -x '*/.DS_Store'
-) && unzip -tq "$archive"
+archive="outputs/releases/patsnap-lifescience-0.1.0-cn.zip"
+git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
+  unzip -tq "$archive"
 ```
 
 ZIP 根目录包含插件清单、MCP 配置和 `skills/`，可直接用于支持插件 ZIP 上传的客户端。
