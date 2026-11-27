@@ -4,13 +4,13 @@
     "name": "Patsnap"
   },
   "metadata": {
-    "description": "面向生命科学和医药研发团队的智慧芽插件。"
+    "description": "Patsnap plugins for life sciences and pharmaceutical R&D teams."
   },
   "plugins": [
     {
       "name": "patsnap-lifescience-plugin",
       "source": "./plugins/patsnap-lifescience",
-      "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中英文研究工作流。",
+      "description": "English research workflows for drugs, targets, diseases, clinical trials, and pharmaceutical business intelligence.",
       "author": {
         "name": "Patsnap"
       }

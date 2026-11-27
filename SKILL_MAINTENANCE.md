@@ -1,18 +1,18 @@
-# 技能维护说明
+# Skill maintenance
 
-## 同步上游
+## Sync with upstream
 
-从 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/main/life-sciences) 更新 `plugins/patsnap-lifescience/skills/`，并在 README 记录对应提交。保留技能原文、目录名称及版权声明。若上游增加模板、参考资料或脚本，按技能目录原有路径随包分发。
+Update `plugins/patsnap-lifescience/skills/` from the [patsnap/skills life-sciences directory](https://github.com/patsnap/skills/tree/main/life-sciences) and record the upstream commit in the README. Preserve the skill text, directory names, and copyright notices. If an upstream skill adds templates, references, or scripts, package them at their original paths inside the skill directory.
 
-技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时核对中英文变体和 README 技能列表。
+`release-en` ships the upstream English skills. `main` ships the corresponding `-zhcn` skills. A skill directory name must match the `name` in its `SKILL.md`. When adding, renaming, or removing a workflow, update both branches and their README skill lists.
 
-## 清单与服务
+## Manifests and MCP service
 
-- 插件根目录的 `plugin.json` 和 `mcp.json` 用于 Agent Plugins 1.0。三份兼容清单共享 `./skills/` 和 `./.mcp.json`。
-- `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置保持 MCP 服务名称和地址一致，凭据由客户端管理。
-- 三份市场清单登记同一个插件 ID 和插件目录。发布时同步更新四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
+- The root `plugin.json` and `mcp.json` use Agent Plugins 1.0. The three compatibility manifests share `./skills/` and `./.mcp.json`.
+- `mcp.json` uses the `streamable-http` transport and `.mcp.json` uses `http`. Keep the service name and URL aligned across both files. The client manages credentials.
+- The marketplace manifests reference the same plugin ID and directory. Both branches share the plugin ID, marketplace ID, version, and MCP configuration. Each branch has its own display names and descriptions. Update the version in all four plugin manifests, the WorkBuddy / CodeBuddy marketplace entry, and the README on each branch.
 
-## 发布检查
+## Release checks
 
 ```bash
 claude plugin validate .claude-plugin/marketplace.json
@@ -21,4 +21,4 @@ codebuddy plugin validate .codebuddy-plugin/marketplace.json
 codebuddy plugin validate plugins/patsnap-lifescience/.codebuddy-plugin/plugin.json
 ```
 
-在目标客户端添加市场，检查插件版本与技能列表。按 README 构建 ZIP 并校验压缩包，再用已授权的 Pharma Intelligence 服务验证一条药物查询。
+Add the marketplace in the target client and check the plugin version and skill list. Build and check the ZIP using the README instructions, then run one drug query through the authorized Pharma Intelligence service.

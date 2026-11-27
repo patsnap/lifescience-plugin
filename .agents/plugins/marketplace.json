@@ -1,7 +1,7 @@
 {
   "name": "patsnap-lifescience-plugins",
   "interface": {
-    "displayName": "智慧芽生命科学插件市场"
+    "displayName": "Patsnap Life Sciences Marketplace"
   },
   "plugins": [
     {
@@ -10,7 +10,7 @@
         "source": "local",
         "path": "./plugins/patsnap-lifescience"
       },
-      "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中英文研究工作流。",
+      "description": "English research workflows for drugs, targets, diseases, clinical trials, and pharmaceutical business intelligence.",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"

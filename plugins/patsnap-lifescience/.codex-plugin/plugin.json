@@ -1,15 +1,15 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.1.0",
-  "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中英文研究工作流。",
+  "description": "English research workflows for drugs, targets, diseases, clinical trials, and pharmaceutical business intelligence.",
   "author": {
     "name": "Patsnap"
   },
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "智慧芽生命科学专家套件",
-    "shortDescription": "医药研发与商业情报",
+    "displayName": "Patsnap Life Sciences Plugin",
+    "shortDescription": "Pharmaceutical R&D and business intelligence",
     "developerName": "Patsnap",
     "category": "Productivity"
   }
