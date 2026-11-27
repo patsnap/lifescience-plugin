@@ -4,26 +4,6 @@ The Patsnap Life Sciences Plugin provides 16 English skills for pharmaceutical R
 
 This branch, `release-en`, provides the English edition. The default branch, [`main`](https://github.com/patsnap/lifescience-plugin/tree/main), provides the Chinese edition. Both editions use the same plugin and marketplace IDs. Install one edition per client.
 
-The plugin follows the structure of [patsnap/ip-plugin](https://github.com/patsnap/ip-plugin/tree/c2c872d555c720767112edfdeb9dad1e45140786). Skills come from the [patsnap/skills life-sciences directory](https://github.com/patsnap/skills/tree/38d0f0610dee33911a726f58889a3e234529667e/life-sciences).
-
-## Directory structure
-
-```text
-.
-├── .agents/plugins/marketplace.json          # Codex marketplace
-├── .claude-plugin/marketplace.json           # Claude Code marketplace
-├── .codebuddy-plugin/marketplace.json        # WorkBuddy / CodeBuddy marketplace
-├── plugins/patsnap-lifescience/
-│   ├── plugin.json                          # Agent Plugins 1.0 manifest
-│   ├── mcp.json                             # Agent Plugins 1.0 MCP configuration
-│   ├── .codex-plugin/plugin.json
-│   ├── .claude-plugin/plugin.json
-│   ├── .codebuddy-plugin/plugin.json
-│   ├── .mcp.json                            # Client compatibility MCP configuration
-│   └── skills/                              # English skills
-└── SKILL_MAINTENANCE.md
-```
-
 ## Skills
 
 Skill IDs follow `patsnap-lifescience-<name>`. For target research, for example, use `patsnap-lifescience-target-intelligence`.
@@ -80,21 +60,8 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## Connect Pharma Intelligence
 
-Both MCP configurations point to `https://connect.patsnap.com/096456/logic-mcp`. After installation, follow the client prompt to sign in to Patsnap and authorize access. In Claude Code, use `/mcp` to see the connection status and start authorization. You can also add the API key URL supplied by the Patsnap Open Platform in the client's MCP settings. Keep credentials in the client configuration. [Pharma Intelligence service](https://open.patsnap.com/marketplace/mcp-servers/245f3ce8-79e4-4c2a-927c-e155c293f097)
+After installation, follow the client prompt to sign in to Patsnap and authorize access. In Claude Code, use `/mcp` to see the connection status and start authorization. You can also add the API key URL supplied by the Patsnap Open Platform in the client's MCP settings. Keep credentials in the client configuration. [Pharma Intelligence service](https://open.patsnap.com/marketplace/mcp-servers/245f3ce8-79e4-4c2a-927c-e155c293f097)
 
-After connecting, start a new session and use `patsnap-lifescience-pharmaceuticals-exploration` to look up a PD-1 drug. Check that the client calls `ls_entity_search` and returns a drug record and its source.
+After connecting, start a new session and try “Use `patsnap-lifescience-pharmaceuticals-exploration` to look up the target of pembrolizumab and cite the data source.”
 
-## Build a ZIP archive
-
-From the repository root, build the English ZIP from the committed contents of `release-en`.
-
-```bash
-mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.1.0-en.zip"
-git archive --format=zip --output="$archive" release-en:plugins/patsnap-lifescience &&
-  unzip -tq "$archive"
-```
-
-The archive root contains the plugin manifests, the MCP configuration, and `skills/`. Upload it directly in clients that support plugin ZIP installation.
-
-See the [skill maintenance guide](SKILL_MAINTENANCE.md) for updates and release checks.
+See the [skill maintenance guide](SKILL_MAINTENANCE.md) for maintenance and packaging.
