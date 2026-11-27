@@ -4,26 +4,6 @@
 
 默认分支 `main` 提供中文版。[`release-en` 分支](https://github.com/patsnap/lifescience-plugin/tree/release-en)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
-插件结构参照 [patsnap/ip-plugin](https://github.com/patsnap/ip-plugin/tree/c2c872d555c720767112edfdeb9dad1e45140786)。技能来自 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/38d0f0610dee33911a726f58889a3e234529667e/life-sciences)。
-
-## 目录结构
-
-```text
-.
-├── .agents/plugins/marketplace.json          # Codex 市场
-├── .claude-plugin/marketplace.json           # Claude Code 市场
-├── .codebuddy-plugin/marketplace.json        # WorkBuddy / CodeBuddy 市场
-├── plugins/patsnap-lifescience/
-│   ├── plugin.json                          # Agent Plugins 1.0 清单
-│   ├── mcp.json                             # Agent Plugins 1.0 MCP 配置
-│   ├── .codex-plugin/plugin.json
-│   ├── .claude-plugin/plugin.json
-│   ├── .codebuddy-plugin/plugin.json
-│   ├── .mcp.json                            # 客户端兼容 MCP 配置
-│   └── skills/                              # 中文技能
-└── SKILL_MAINTENANCE.md
-```
-
 ## 技能
 
 技能 ID 采用 `patsnap-lifescience-<名称>-zhcn`。例如，可以指定 `patsnap-lifescience-target-intelligence-zhcn` 调查靶点。
@@ -67,7 +47,7 @@ claude plugin marketplace add "$(pwd)"
 claude plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins --scope user
 ```
 
-本地调试时，可以用 `claude --plugin-dir "$(pwd)/plugins/patsnap-lifescience"` 在当前会话直接加载。
+如需仅在当前会话使用插件，可用 `claude --plugin-dir "$(pwd)/plugins/patsnap-lifescience"` 直接加载。
 
 ### WorkBuddy / CodeBuddy
 
@@ -80,21 +60,8 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## 连接 Pharma Intelligence
 
-两个 MCP 清单均指向 `https://connect.patsnap.com/096456/logic-mcp`。安装后按客户端提示登录并授权 Patsnap，Claude Code 可通过 `/mcp` 检查连接并启动鉴权。客户端也可通过自身的 MCP 设置，添加 Patsnap 开放平台提供的带 API Key 的地址。将凭据保存在客户端配置中。 [Pharma Intelligence 服务页](https://open.patsnap.com/marketplace/mcp-servers/245f3ce8-79e4-4c2a-927c-e155c293f097)
+安装后按客户端提示登录并授权 Patsnap，Claude Code 可通过 `/mcp` 检查连接并启动鉴权。客户端也可通过自身的 MCP 设置，添加 Patsnap 开放平台提供的带 API Key 的地址。将凭据保存在客户端配置中。 [Pharma Intelligence 服务页](https://open.patsnap.com/marketplace/mcp-servers/245f3ce8-79e4-4c2a-927c-e155c293f097)
 
-连接成功后，在新会话中指定 `patsnap-lifescience-pharmaceuticals-exploration-zhcn`，查询 PD-1 相关药物，检查客户端是否调用 `ls_entity_search` 并返回药物记录和来源。
+连接后，在新会话中试试「使用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的作用靶点，并给出数据来源。」
 
-## 构建 ZIP
-
-在仓库根目录从 `main` 的已提交内容构建中文版 ZIP。
-
-```bash
-mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.1.0-cn.zip"
-git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
-  unzip -tq "$archive"
-```
-
-ZIP 根目录包含插件清单、MCP 配置和 `skills/`，可直接用于支持插件 ZIP 上传的客户端。
-
-后续同步与发布流程见 [技能维护说明](SKILL_MAINTENANCE.md)。
+维护与打包说明见 [技能维护说明](SKILL_MAINTENANCE.md)。
