@@ -1,5 +1,5 @@
 ---
-name: lifescience-sequence-report
+name: patsnap-lifescience-sequence-report
 description: Use Patsnap tools to review human sequences, non-pathogenic model-organism sequences, and established therapeutic antibodies or proteins, and report the sequence, patent, and literature evidence.
 license: MIT
 metadata:

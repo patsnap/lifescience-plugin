@@ -1,15 +1,15 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.1.1",
-  "description": "Use Patsnap Life Sciences MCP to research drugs, targets, diseases, and organizations, find trial, patent, publication, deal, and regulatory evidence, and analyze therapeutic sequences and small molecules.",
+  "description": "Biopharma intelligence for R&D and business decisions. Evaluate drugs and targets, analyze pipelines and competitive landscapes, assess clinical outcomes, and investigate deals and patents. Connect scientific and commercial evidence with chemical structure and biological sequence analysis, with traceable sources.",
   "author": {
     "name": "Patsnap"
   },
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Patsnap Life Sciences Plugin",
-    "shortDescription": "Drug research, sequence and molecular structure analysis",
+    "displayName": "Patsnap Life Sciences",
+    "shortDescription": "Drug discovery, competitive intelligence, and patent analysis",
     "developerName": "Patsnap",
     "category": "Productivity"
   }

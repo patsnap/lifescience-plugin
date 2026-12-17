@@ -1,6 +1,6 @@
 ---
-name: lifescience-structure-report
-description: Analyze chemical structures supplied as SMILES, known InChIKeys or existing search results using Patsnap tools. Find exact or similar compounds, retrieve structures associated with a patent, compare common fragments, predict ADMET properties, and review linked drugs, patents and literature. Produce focused answers or broader structure landscape reports as requested. Use for structure-based evidence, patent-to-compound and molecular-property prediction questions; sequence analysis belongs to lifescience-sequence-report.
+name: patsnap-lifescience-structure-report
+description: Analyze chemical structures supplied as SMILES, known InChIKeys or existing search results using Patsnap tools. Find exact or similar compounds, retrieve structures associated with a patent, compare common fragments, predict ADMET properties, and review linked drugs, patents and literature. Produce focused answers or broader structure landscape reports as requested. Use for structure-based evidence, patent-to-compound and molecular-property prediction questions; sequence analysis belongs to patsnap-lifescience-sequence-report.
 license: MIT
 metadata:
   author: patsnap

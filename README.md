@@ -1,42 +1,57 @@
-# Patsnap Life Sciences Marketplace
+# Patsnap Life Sciences
 
-The Patsnap Life Sciences Plugin provides 17 English skills for pharmaceutical R&D and business intelligence. The plugin ID is `patsnap-lifescience-plugin`, the marketplace ID is `patsnap-lifescience-plugins`, and the current version is `0.1.1`.
+Patsnap Life Sciences brings 17 research skills to biopharma R&D, strategy, business development, and intellectual property teams. Start with a drug, target, or company to compare pipelines, evaluate partnerships, and trace findings to trial records, publications, patents, and deal announcements.
 
-Use Patsnap Life Sciences MCP to research drugs, targets, diseases, and organizations, find trial, patent, publication, deal, and regulatory evidence, and analyze therapeutic sequences and small molecules. Use structured and semantic search for pharmaceutical R&D and business evidence. Structure reports cover compound matching, common-fragment comparison, and ADMET predictions. Sequence reports cover alignment and review of drug and patent evidence within their stated scope.
+## Core capabilities
 
-This branch, `release-en`, provides the English edition. The default branch, [`main`](https://github.com/patsnap/lifescience-plugin/tree/main), provides the Chinese edition. Both editions use the same plugin and marketplace IDs. Install one edition per client.
+- **Drug discovery and target evaluation** — Investigate mechanisms of action, assess target druggability, and track development milestones across indications.
+- **Clinical and medical research** — Compare trial populations, endpoints, efficacy, and safety. Interpret findings in light of biomarker and epidemiological evidence.
+- **Competitive and commercial intelligence** — Compare company pipelines, market performance, and licensing terms. Track events that could reshape the competitive landscape.
+- **Patent and IP analysis** — Find patents linked to compounds or therapeutic sequences and review patent families, legal status, and estimated expiry dates.
+- **Chemical structure and sequence analysis** — Find similar compounds, compare common substructures, predict ADMET properties, and align therapeutic antibody or protein sequences.
+- **Regulatory affairs and drug safety** — Track approvals, label changes, and postmarketing safety signals across regions.
+
+## Example questions
+
+- Which oral small-molecule GLP-1 receptor agonists are in development worldwide? Compare them by company and development phase.
+- How do the pivotal trial results for three HER2 ADCs compare? Which differences might reflect patient selection or trial design?
+- Which drugs have Chinese biopharma companies licensed out over the past two years? List upfront payments, milestones, and territories for each deal.
+- Which US patents are most relevant to osimertinib? Include legal status, estimated expiry dates, and supporting evidence.
+- Which compounds are linked to this patent? Deduplicate them by InChIKey and list the associated drugs.
 
 ## Skills
 
-The skills in the table use IDs of the form `patsnap-lifescience-<name>`. For target research, for example, use `patsnap-lifescience-target-intelligence`.
-
-| Workflow | Name in the skill ID |
+| Workflow | Skill ID |
 | --- | --- |
-| Biomarker analysis | `biomarker-analysis` |
-| Pharmaceutical catalyst tracking | `catalyst-events` |
-| Clinical outcome analysis | `clinical-outcome-analysis` |
-| Commercial performance and market analysis | `commercial-analysis` |
-| Pharmaceutical company profiling | `company-profiling` |
-| Pharmaceutical deal intelligence | `deal-intelligence` |
-| Disease investigation | `disease-investigation` |
-| Drug development pathways | `drug-development-pathway` |
-| Epidemiology analysis | `epidemiology-analysis` |
-| Pharmaceutical patent intelligence | `patent-intelligence` |
-| Pharmaceuticals exploration | `pharmaceuticals-exploration` |
-| Pharmacovigilance | `pharmacovigilance` |
-| Precision oncology | `precision-oncology` |
-| Regulatory analysis | `regulatory-analysis` |
-| Target intelligence | `target-intelligence` |
-
-Use `lifescience-structure-report` for chemical structure reports and `lifescience-sequence-report` for sequence reports.
+| Biomarker analysis | `patsnap-lifescience-biomarker-analysis` |
+| Pharmaceutical catalyst tracking | `patsnap-lifescience-catalyst-events` |
+| Clinical outcome analysis | `patsnap-lifescience-clinical-outcome-analysis` |
+| Commercial performance and market analysis | `patsnap-lifescience-commercial-analysis` |
+| Pharmaceutical company profiling | `patsnap-lifescience-company-profiling` |
+| Pharmaceutical deal intelligence | `patsnap-lifescience-deal-intelligence` |
+| Disease investigation | `patsnap-lifescience-disease-investigation` |
+| Drug development pathways | `patsnap-lifescience-drug-development-pathway` |
+| Epidemiology analysis | `patsnap-lifescience-epidemiology-analysis` |
+| Pharmaceutical patent intelligence | `patsnap-lifescience-patent-intelligence` |
+| Pharmaceuticals exploration | `patsnap-lifescience-pharmaceuticals-exploration` |
+| Pharmacovigilance | `patsnap-lifescience-pharmacovigilance` |
+| Precision oncology | `patsnap-lifescience-precision-oncology` |
+| Regulatory analysis | `patsnap-lifescience-regulatory-analysis` |
+| Target intelligence | `patsnap-lifescience-target-intelligence` |
+| Chemical structure report | `patsnap-lifescience-structure-report` |
+| Sequence report | `patsnap-lifescience-sequence-report` |
 
 ## Local installation
+
+This branch, `release-en`, provides the English edition. The default branch, [`main`](https://github.com/patsnap/lifescience-plugin/tree/main), provides the Chinese edition. Both editions use the same plugin and marketplace IDs. Install one edition per client.
+
+Version `0.1.1` uses plugin ID `patsnap-lifescience-plugin` and marketplace ID `patsnap-lifescience-plugins`.
 
 Run `git switch release-en` at the repository root, then follow the steps for your client. To add a marketplace from the desktop client, use the absolute path printed by `pwd`. If the client asks for a Git ref, enter `release-en`.
 
 ### Codex
 
-Open **Plugins → Add → Add a marketplace**, add the repository, and install **Patsnap Life Sciences Plugin** from **Patsnap Life Sciences Marketplace**. You can also use the CLI.
+Open **Plugins → Add → Add a marketplace**, add the repository, and install **Patsnap Life Sciences** from **Patsnap Life Sciences Marketplace**. You can also use the CLI.
 
 ```bash
 codex plugin marketplace add "$(pwd)"
