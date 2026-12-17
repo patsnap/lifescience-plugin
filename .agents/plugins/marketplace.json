@@ -10,7 +10,7 @@
         "source": "local",
         "path": "./plugins/patsnap-lifescience"
       },
-      "description": "使用智慧芽生命科学 MCP 查询药物、靶点、疾病和机构，检索临床试验、专利、论文、交易及监管证据，并分析药物相关序列和小分子结构。",
+      "description": "为生物医药研发与商业决策提供专业情报。支持药物与靶点评估、研发管线与竞争格局分析、临床试验解读、商业交易研究及专利分析，结合化学结构和生物序列检索，提供可追溯的研究证据。",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
