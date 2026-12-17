@@ -1,6 +1,6 @@
 {
   "name": "patsnap-lifescience-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中文研究工作流。",
   "author": {
     "name": "Patsnap"

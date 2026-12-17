@@ -1,6 +1,6 @@
 # 智慧芽生命科学插件市场
 
-智慧芽生命科学专家套件提供 16 个中文医药研发和商业情报技能。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`，当前版本为 `0.1.0`。
+智慧芽生命科学专家套件提供 16 个中文医药研发和商业情报技能。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`，当前版本为 `0.1.1`。
 
 默认分支 `main` 提供中文版。[`release-en` 分支](https://github.com/patsnap/lifescience-plugin/tree/release-en)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
@@ -60,7 +60,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## 连接 Pharma Intelligence
 
-安装后按客户端提示登录并授权 Patsnap，Claude Code 可通过 `/mcp` 检查连接并启动鉴权。客户端也可通过自身的 MCP 设置，添加 Patsnap 开放平台提供的带 API Key 的地址。将凭据保存在客户端配置中。 [Pharma Intelligence 服务页](https://open.patsnap.com/marketplace/mcp-servers/245f3ce8-79e4-4c2a-927c-e155c293f097)
+中文版使用 CN MCP 服务。将 Patsnap 开放平台提供的带 API Key 的连接地址填入客户端的 `pharma-intelligence` MCP 配置。地址格式为 `https://connect.zhihuiya.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`。Claude Code 可通过 `/mcp` 查看连接状态。
 
 连接后，在新会话中试试「使用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的作用靶点，并给出数据来源。」
 
