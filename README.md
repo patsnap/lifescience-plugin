@@ -1,6 +1,6 @@
 # Patsnap Life Sciences Marketplace
 
-The Patsnap Life Sciences Plugin provides 16 English skills for pharmaceutical R&D and business intelligence. The plugin ID is `patsnap-lifescience-plugin`, the marketplace ID is `patsnap-lifescience-plugins`, and the current version is `0.1.0`.
+The Patsnap Life Sciences Plugin provides 16 English skills for pharmaceutical R&D and business intelligence. The plugin ID is `patsnap-lifescience-plugin`, the marketplace ID is `patsnap-lifescience-plugins`, and the current version is `0.1.1`.
 
 This branch, `release-en`, provides the English edition. The default branch, [`main`](https://github.com/patsnap/lifescience-plugin/tree/main), provides the Chinese edition. Both editions use the same plugin and marketplace IDs. Install one edition per client.
 
@@ -60,7 +60,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## Connect Pharma Intelligence
 
-After installation, follow the client prompt to sign in to Patsnap and authorize access. In Claude Code, use `/mcp` to see the connection status and start authorization. You can also add the API key URL supplied by the Patsnap Open Platform in the client's MCP settings. Keep credentials in the client configuration. [Pharma Intelligence service](https://open.patsnap.com/marketplace/mcp-servers/245f3ce8-79e4-4c2a-927c-e155c293f097)
+The English edition uses the US MCP endpoint. In your client, set the `pharma-intelligence` MCP URL to the API key connection URL from the Patsnap Open Platform. The URL format is `https://connect.patsnap.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`. In Claude Code, use `/mcp` to check the connection status.
 
 After connecting, start a new session and try “Use `patsnap-lifescience-pharmaceuticals-exploration` to look up the target of pembrolizumab and cite the data source.”
 
