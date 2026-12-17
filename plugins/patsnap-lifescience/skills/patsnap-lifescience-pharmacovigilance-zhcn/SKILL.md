@@ -51,7 +51,7 @@ metadata:
 
 ## 数据收集
 
-本技能依赖 Patsnap 的 `pharma-intelligence` MCP 服务。连接和验证步骤见 [MCP 配置指南](https://github.com/patsnap/skills/blob/main/life-sciences/MCP_SETUP.md)。
+本技能通过智慧芽生命科学 MCP 获取医药证据。调用前确认已连接当前地区的服务，并以客户端实际提供的工具和参数为准。
 
 ### Tier P（Patsnap MCP） + 信号检测框架
 

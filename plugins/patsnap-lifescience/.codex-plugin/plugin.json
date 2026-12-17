@@ -1,7 +1,7 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.1.1",
-  "description": "提供药物、靶点、疾病、临床试验及医药商业情报的中文研究工作流。",
+  "description": "使用智慧芽生命科学 MCP 查询药物、靶点、疾病和机构，检索临床试验、专利、论文、交易及监管证据，并分析药物相关序列和小分子结构。",
   "author": {
     "name": "Patsnap"
   },
@@ -9,7 +9,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "智慧芽生命科学专家套件",
-    "shortDescription": "医药研发与商业情报",
+    "shortDescription": "医药情报、序列与分子结构分析",
     "developerName": "Patsnap",
     "category": "Productivity"
   }

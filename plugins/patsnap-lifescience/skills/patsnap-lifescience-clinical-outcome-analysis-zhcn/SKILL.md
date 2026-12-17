@@ -61,7 +61,7 @@ metadata:
 
 ## 数据收集
 
-本技能依赖 Patsnap 的 `pharma-intelligence` MCP 服务。连接和验证步骤见 [MCP 配置指南](https://github.com/patsnap/skills/blob/main/life-sciences/MCP_SETUP.md)。
+本技能通过智慧芽生命科学 MCP 获取医药证据。调用前确认已连接当前地区的服务，并以客户端实际提供的工具和参数为准。
 
 检索是默认取证方式。不要仅因调用过 `*_search` 就继续调用 `*_fetch`；只有检索结果已通过实体和范围核验、包含回答所需字段且没有待解决的关键冲突时，才无需继续获取详情。
 
@@ -215,7 +215,6 @@ metadata:
 
 当指南认可的终点或标准治疗对照是需要:
 - 使用 `ls_evidence_by_semantic_search(source="clinical_guideline")` 检索 NCCN，ESMO，ASCO，AHA/ACC 指南建议
-- 通过 openFDA 获批历史交叉核验标签认可的终点
 - 注明试验终点与指南建议终点存在差异的情况 (监管风险信号)
 
 ---

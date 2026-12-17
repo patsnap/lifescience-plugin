@@ -1,12 +1,14 @@
 # 智慧芽生命科学插件市场
 
-智慧芽生命科学专家套件提供 16 个中文医药研发和商业情报技能。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`，当前版本为 `0.1.1`。
+智慧芽生命科学专家套件提供 17 个中文医药研发和商业情报技能。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`，当前版本为 `0.1.1`。
+
+使用智慧芽生命科学 MCP 查询药物、靶点、疾病和机构，检索临床试验、专利、论文、交易及监管证据，并分析药物相关序列和小分子结构。 结构和语义检索可用于查找药物研发和商业证据。结构分析报告支持化合物匹配、共有片段比较和 ADMET 预测。序列分析报告支持在限定范围内比对序列、核查药物与专利证据。
 
 默认分支 `main` 提供中文版。[`release-en` 分支](https://github.com/patsnap/lifescience-plugin/tree/release-en)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
 ## 技能
 
-技能 ID 采用 `patsnap-lifescience-<名称>-zhcn`。例如，可以指定 `patsnap-lifescience-target-intelligence-zhcn` 调查靶点。
+下表的技能 ID 采用 `patsnap-lifescience-<名称>-zhcn`。例如，可以指定 `patsnap-lifescience-target-intelligence-zhcn` 调查靶点。
 
 | 功能 | ID 中的名称 |
 | --- | --- |
@@ -19,13 +21,14 @@
 | 疾病调研 | `disease-investigation` |
 | 药物研发路径分析 | `drug-development-pathway` |
 | 流行病学分析 | `epidemiology-analysis` |
-| 基于人类 GWAS 的靶点研究 | `gwas-target-discovery` |
 | 医药专利情报 | `patent-intelligence` |
 | 药物信息调研 | `pharmaceuticals-exploration` |
 | 药物警戒 | `pharmacovigilance` |
 | 精准肿瘤学 | `precision-oncology` |
 | 药品监管分析 | `regulatory-analysis` |
 | 靶点情报 | `target-intelligence` |
+
+化学结构分析报告使用 `lifescience-structure-report-zh`，序列分析报告使用 `lifescience-sequence-report-zh`。
 
 ## 本地安装
 
@@ -58,9 +61,9 @@ codebuddy plugin marketplace add "$(pwd)"
 codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
-## 连接 Pharma Intelligence
+## 连接智慧芽生命科学 MCP
 
-中文版使用 CN MCP 服务。将 Patsnap 开放平台提供的带 API Key 的连接地址填入客户端的 `pharma-intelligence` MCP 配置。地址格式为 `https://connect.zhihuiya.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`。Claude Code 可通过 `/mcp` 查看连接状态。
+中文版连接 CN 地区的智慧芽生命科学 MCP。将 Patsnap 开放平台提供的带 API Key 的连接地址填入客户端的 `patsnap-life-sciences` MCP 配置。地址格式为 `https://connect.zhihuiya.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`。Claude Code 可通过 `/mcp` 查看连接状态。
 
 连接后，在新会话中试试「使用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的作用靶点，并给出数据来源。」
 

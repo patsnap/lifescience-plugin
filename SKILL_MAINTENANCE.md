@@ -9,7 +9,7 @@
 ## 清单与服务
 
 - 插件根目录的 `plugin.json` 和 `mcp.json` 用于 Agent Plugins 1.0。三份兼容清单共享 `./skills/` 和 `./.mcp.json`。
-- `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置保持 MCP 服务名称和地址一致，凭据由客户端管理。
+- `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置均使用服务名 `patsnap-life-sciences`，并保持地址一致。凭据由客户端管理。
 - 三份市场清单登记同一个插件 ID 和插件目录。两个分支共享插件 ID、市场 ID 和版本。`main` 使用 CN MCP 地址，`release-en` 使用 US MCP 地址。发布时同步更新两条分支的四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
 
 ## 构建 ZIP
@@ -34,4 +34,4 @@ codebuddy plugin validate .codebuddy-plugin/marketplace.json
 codebuddy plugin validate plugins/patsnap-lifescience/.codebuddy-plugin/plugin.json
 ```
 
-在目标客户端添加市场，检查插件版本与技能列表。构建并校验 ZIP，再用已授权的 Pharma Intelligence 服务验证一条药物查询。
+在目标客户端添加市场，检查插件版本与技能列表。构建并校验 ZIP，再用已授权的 智慧芽生命科学 MCP验证一条药物查询。
