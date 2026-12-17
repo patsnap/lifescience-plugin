@@ -1,12 +1,14 @@
 # Patsnap Life Sciences Marketplace
 
-The Patsnap Life Sciences Plugin provides 16 English skills for pharmaceutical R&D and business intelligence. The plugin ID is `patsnap-lifescience-plugin`, the marketplace ID is `patsnap-lifescience-plugins`, and the current version is `0.1.1`.
+The Patsnap Life Sciences Plugin provides 17 English skills for pharmaceutical R&D and business intelligence. The plugin ID is `patsnap-lifescience-plugin`, the marketplace ID is `patsnap-lifescience-plugins`, and the current version is `0.1.1`.
+
+Use Patsnap Life Sciences MCP to research drugs, targets, diseases, and organizations, find trial, patent, publication, deal, and regulatory evidence, and analyze therapeutic sequences and small molecules. Use structured and semantic search for pharmaceutical R&D and business evidence. Structure reports cover compound matching, common-fragment comparison, and ADMET predictions. Sequence reports cover alignment and review of drug and patent evidence within their stated scope.
 
 This branch, `release-en`, provides the English edition. The default branch, [`main`](https://github.com/patsnap/lifescience-plugin/tree/main), provides the Chinese edition. Both editions use the same plugin and marketplace IDs. Install one edition per client.
 
 ## Skills
 
-Skill IDs follow `patsnap-lifescience-<name>`. For target research, for example, use `patsnap-lifescience-target-intelligence`.
+The skills in the table use IDs of the form `patsnap-lifescience-<name>`. For target research, for example, use `patsnap-lifescience-target-intelligence`.
 
 | Workflow | Name in the skill ID |
 | --- | --- |
@@ -19,13 +21,14 @@ Skill IDs follow `patsnap-lifescience-<name>`. For target research, for example,
 | Disease investigation | `disease-investigation` |
 | Drug development pathways | `drug-development-pathway` |
 | Epidemiology analysis | `epidemiology-analysis` |
-| Human GWAS-based target research | `gwas-target-discovery` |
 | Pharmaceutical patent intelligence | `patent-intelligence` |
 | Pharmaceuticals exploration | `pharmaceuticals-exploration` |
 | Pharmacovigilance | `pharmacovigilance` |
 | Precision oncology | `precision-oncology` |
 | Regulatory analysis | `regulatory-analysis` |
 | Target intelligence | `target-intelligence` |
+
+Use `lifescience-structure-report` for chemical structure reports and `lifescience-sequence-report` for sequence reports.
 
 ## Local installation
 
@@ -58,9 +61,9 @@ codebuddy plugin marketplace add "$(pwd)"
 codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
-## Connect Pharma Intelligence
+## Connect Patsnap Life Sciences MCP
 
-The English edition uses the US MCP endpoint. In your client, set the `pharma-intelligence` MCP URL to the API key connection URL from the Patsnap Open Platform. The URL format is `https://connect.patsnap.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`. In Claude Code, use `/mcp` to check the connection status.
+The English edition connects to the US endpoint for Patsnap Life Sciences MCP. In your client, set the `patsnap-life-sciences` MCP URL to the API key connection URL from the Patsnap Open Platform. The URL format is `https://connect.patsnap.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`. In Claude Code, use `/mcp` to check the connection status.
 
 After connecting, start a new session and try “Use `patsnap-lifescience-pharmaceuticals-exploration` to look up the target of pembrolizumab and cite the data source.”
 

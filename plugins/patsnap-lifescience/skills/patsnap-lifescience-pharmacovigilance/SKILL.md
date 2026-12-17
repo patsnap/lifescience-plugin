@@ -54,7 +54,7 @@ Do not use for clinical trial safety data; use `patsnap-lifescience-clinical-out
 
 ## Data Collection
 
-This skill requires the Patsnap `pharma-intelligence` MCP service. See the [MCP setup guide](https://github.com/patsnap/skills/blob/main/life-sciences/MCP_SETUP.md) for connection and verification steps.
+This skill uses Patsnap Life Sciences MCP to retrieve pharmaceutical evidence. Check the regional connection and follow the tool and parameter definitions exposed by the client.
 
 ### Tier P (Patsnap MCP) + Signal Detection Framework
 

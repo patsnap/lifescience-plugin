@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "pharma-intelligence": {
+    "patsnap-life-sciences": {
       "type": "http",
       "url": "https://connect.patsnap.com/332d1f/logic-mcp"
     }

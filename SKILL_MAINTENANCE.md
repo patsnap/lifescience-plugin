@@ -9,7 +9,7 @@ Update `plugins/patsnap-lifescience/skills/` from the [patsnap/skills life-scien
 ## Manifests and MCP service
 
 - The root `plugin.json` and `mcp.json` use Agent Plugins 1.0. The three compatibility manifests share `./skills/` and `./.mcp.json`.
-- `mcp.json` uses the `streamable-http` transport and `.mcp.json` uses `http`. Keep the service name and URL aligned across both files. The client manages credentials.
+- `mcp.json` uses the `streamable-http` transport and `.mcp.json` uses `http`. Both files use the service name `patsnap-life-sciences` and must point to the same URL. The client manages credentials.
 - The marketplace manifests reference the same plugin ID and directory. Both branches share the plugin ID, marketplace ID, and version. `main` uses the CN MCP endpoint and `release-en` uses the US MCP endpoint. Update the version in all four plugin manifests, the WorkBuddy / CodeBuddy marketplace entry, and the README on each branch.
 
 ## Build a ZIP archive
@@ -34,4 +34,4 @@ codebuddy plugin validate .codebuddy-plugin/marketplace.json
 codebuddy plugin validate plugins/patsnap-lifescience/.codebuddy-plugin/plugin.json
 ```
 
-Add the marketplace in the target client and check the plugin version and skill list. Build and check the ZIP, then run one drug query through the authorized Pharma Intelligence service.
+Add the marketplace in the target client and check the plugin version and skill list. Build and check the ZIP, then run one drug query through the authorized Patsnap Life Sciences MCP.

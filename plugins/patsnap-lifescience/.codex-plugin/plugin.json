@@ -1,7 +1,7 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.1.1",
-  "description": "English research workflows for drugs, targets, diseases, clinical trials, and pharmaceutical business intelligence.",
+  "description": "Use Patsnap Life Sciences MCP to research drugs, targets, diseases, and organizations, find trial, patent, publication, deal, and regulatory evidence, and analyze therapeutic sequences and small molecules.",
   "author": {
     "name": "Patsnap"
   },
@@ -9,7 +9,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Patsnap Life Sciences Plugin",
-    "shortDescription": "Pharmaceutical R&D and business intelligence",
+    "shortDescription": "Drug research, sequence and molecular structure analysis",
     "developerName": "Patsnap",
     "category": "Productivity"
   }

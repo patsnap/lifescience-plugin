@@ -64,7 +64,7 @@ Use `patsnap-lifescience-pharmaceuticals-exploration` for intrinsic drug propert
 
 ## Data Collection
 
-This skill requires the Patsnap `pharma-intelligence` MCP service. See the [MCP setup guide](https://github.com/patsnap/skills/blob/main/life-sciences/MCP_SETUP.md) for connection and verification steps.
+This skill uses Patsnap Life Sciences MCP to retrieve pharmaceutical evidence. Check the regional connection and follow the tool and parameter definitions exposed by the client.
 
 Search is the default evidence-gathering method. Do not call `*_fetch` merely because `*_search` was called. Further detail retrieval is unnecessary only when the results have passed entity and scope checks, contain the fields required to answer the question, and have no unresolved material conflicts.
 
@@ -218,7 +218,6 @@ When the user asks about trial design or enrollment feasibility:
 
 When guideline-endorsed endpoints or SoC comparators are needed:
 - Use `ls_evidence_by_semantic_search(source="clinical_guideline")` for NCCN, ESMO, ASCO, AHA/ACC guideline recommendations
-- Cross-reference with openFDA approval history to confirm label-endorsed endpoints
 - Note when trial endpoints differ from guideline-recommended endpoints (regulatory risk signal)
 
 ---
