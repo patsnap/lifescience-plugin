@@ -51,7 +51,7 @@ Also use for multiple drugs or a class of drugs when the request is about clinic
 
 Typical prompts include: "what were the trial results for X", "X vs Y efficacy comparison", "what is the ORR of X in Y indication", "Phase 3 results for X", "safety data from X trial", "does X improve OS", "subgroup analysis for X", "survival benefit of X in biomarker-selected population", "trial design feasibility for X", "competitive clinical landscape for PD-1 inhibitors in NSCLC", "build an evidence chain for X", and "clinical strategy for X in indication Y".
 
-Use `patsnap-lifescience-pharmaceuticals-exploration` for intrinsic drug properties, `patsnap-lifescience-regulatory-analysis` for approval status or regulatory pathway, and `patsnap-lifescience-pharmacovigilance` for post-market safety signals.
+Use `patsnap-lifescience-pharmaceuticals-exploration` for intrinsic drug properties and `patsnap-lifescience-regulatory-analysis` for approval status or regulatory pathway.
 
 ---
 

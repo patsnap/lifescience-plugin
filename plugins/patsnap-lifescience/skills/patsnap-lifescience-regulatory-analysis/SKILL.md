@@ -40,7 +40,7 @@ Trigger when the query involves a drug or indication and the primary question is
 
 Typical prompts include: "is X approved by FDA", "what is X's approval status in China", "does X have breakthrough designation", "what is the regulatory pathway for X", "when will X be approved", "X PDUFA date", "X label indications", "X black box warning", "regulatory strategy for X in rare disease", "can X get accelerated approval", "has X been approved in Europe", "NMPA filing status for X", "regulatory risk for X program", "biosimilar regulatory pathway for X", and "505(b)(2) pathway applicability for X".
 
-Use this skill when the question is about regulatory status, approval pathway, label scope, designation eligibility/status, filing strategy, review risk, or approval probability. Do not use for pure future event calendars, upcoming readout lists, or "what should I watch next" catalyst timing questions; use `patsnap-lifescience-catalyst-events` for those. Do not use for clinical trial efficacy data; use `patsnap-lifescience-clinical-outcome-analysis`. Use `patsnap-lifescience-commercial-analysis` for commercial launch timing and `patsnap-lifescience-patent-intelligence` for patent exclusivity.
+Use this skill when the question is about regulatory status, approval pathway, label scope, designation eligibility/status, filing strategy, review risk, or approval probability. Do not use for pure future event calendars, upcoming readout lists, or "what should I watch next" catalyst timing questions; use `patsnap-lifescience-catalyst-events` for those. Do not use for clinical trial efficacy data; use `patsnap-lifescience-clinical-outcome-analysis`. Use `patsnap-lifescience-patent-intelligence` for patent exclusivity.
 
 ---
 

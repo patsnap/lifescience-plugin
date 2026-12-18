@@ -1,15 +1,15 @@
 # Patsnap Life Sciences
 
-Patsnap Life Sciences brings 17 research skills to biopharma R&D, strategy, business development, and intellectual property teams. Start with a drug, target, or company to compare pipelines, evaluate partnerships, and trace findings to trial records, publications, patents, and deal announcements.
+Patsnap Life Sciences brings 13 research skills to biopharma R&D, strategy, business development, and intellectual property teams. Start with a drug, target, or company to compare pipelines, evaluate partnerships, and trace findings to trial records, publications, patents, and deal announcements.
 
 ## Core capabilities
 
 - **Drug discovery and target evaluation** — Investigate mechanisms of action, assess target druggability, and track development milestones across indications.
-- **Clinical and medical research** — Compare trial populations, endpoints, efficacy, and safety. Interpret findings in light of biomarker and epidemiological evidence.
-- **Competitive and commercial intelligence** — Compare company pipelines, market performance, and licensing terms. Track events that could reshape the competitive landscape.
+- **Clinical and medical research** — Compare trial populations, endpoints, efficacy, and safety. Interpret outcomes by biomarker subgroup.
+- **Competitive intelligence and licensing** — Compare company pipelines, partners, and licensing terms. Track events that could reshape the competitive landscape.
 - **Patent and IP analysis** — Find patents linked to compounds or therapeutic sequences and review patent families, legal status, and estimated expiry dates.
 - **Chemical structure and sequence analysis** — Find similar compounds, compare common substructures, predict ADMET properties, and align therapeutic antibody or protein sequences.
-- **Regulatory affairs and drug safety** — Track approvals, label changes, and postmarketing safety signals across regions.
+- **Regulatory analysis** — Track approvals, approved indications, and label changes across regions.
 
 ## Example questions
 
@@ -26,16 +26,12 @@ Patsnap Life Sciences brings 17 research skills to biopharma R&D, strategy, busi
 | Biomarker analysis | `patsnap-lifescience-biomarker-analysis` |
 | Pharmaceutical catalyst tracking | `patsnap-lifescience-catalyst-events` |
 | Clinical outcome analysis | `patsnap-lifescience-clinical-outcome-analysis` |
-| Commercial performance and market analysis | `patsnap-lifescience-commercial-analysis` |
 | Pharmaceutical company profiling | `patsnap-lifescience-company-profiling` |
 | Pharmaceutical deal intelligence | `patsnap-lifescience-deal-intelligence` |
 | Disease investigation | `patsnap-lifescience-disease-investigation` |
 | Drug development pathways | `patsnap-lifescience-drug-development-pathway` |
-| Epidemiology analysis | `patsnap-lifescience-epidemiology-analysis` |
 | Pharmaceutical patent intelligence | `patsnap-lifescience-patent-intelligence` |
 | Pharmaceuticals exploration | `patsnap-lifescience-pharmaceuticals-exploration` |
-| Pharmacovigilance | `patsnap-lifescience-pharmacovigilance` |
-| Precision oncology | `patsnap-lifescience-precision-oncology` |
 | Regulatory analysis | `patsnap-lifescience-regulatory-analysis` |
 | Target intelligence | `patsnap-lifescience-target-intelligence` |
 | Chemical structure report | `patsnap-lifescience-structure-report` |
