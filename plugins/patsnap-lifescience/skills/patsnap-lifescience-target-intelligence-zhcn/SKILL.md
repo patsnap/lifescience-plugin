@@ -39,7 +39,7 @@ metadata:
 
 典型问题包括：“EGFR 格局”“靶向 P53 的药物”“β-淀粉样蛋白的可成药性”“BRCA1/2 靶点依据”“哪些公司在开发 EGFR 抑制剂”“某靶点还有没有空白机会”。
 
-单个药物画像用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn`；疾病治疗路径用 `patsnap-lifescience-disease-investigation-zhcn`；生物标志物检测/流行率用 `patsnap-lifescience-biomarker-analysis-zhcn`；患者级肿瘤变异解读用 `patsnap-lifescience-precision-oncology-zhcn`。
+单个药物画像用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn`；疾病治疗路径用 `patsnap-lifescience-disease-investigation-zhcn`；生物标志物检测/流行率用 `patsnap-lifescience-biomarker-analysis-zhcn`。
 
 ---
 

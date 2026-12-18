@@ -1,15 +1,15 @@
 # 智慧芽生命科学
 
-智慧芽生命科学为生物医药研发、战略规划、商务拓展（BD）和知识产权团队提供 17 个研究与分析技能。你可以从药物、靶点或企业出发，比较在研项目，评估合作机会，并追溯到临床试验、论文、专利和交易公告等原始证据。
+智慧芽生命科学为生物医药研发、战略规划、商务拓展（BD）和知识产权团队提供 13 个研究与分析技能。你可以从药物、靶点或企业出发，比较在研项目，评估合作机会，并追溯到临床试验、论文、专利和交易公告等原始证据。
 
 ## 核心能力
 
 - **药物研发与靶点评估**　研究作用机制、靶点成药性和疾病治疗格局，梳理药物研发里程碑。
-- **临床与医学研究**　比较临床试验的入组人群、终点、疗效和安全性，结合生物标志物和流行病学数据解读结果。
-- **竞争情报与商业分析**　对比企业管线、市场表现和授权交易条款，跟踪可能影响竞争格局的关键事件。
+- **临床与医学研究**　比较临床试验的入组人群、终点、疗效和安全性，结合生物标志物分层解读结果。
+- **竞争情报与授权交易**　对比企业管线、合作伙伴和授权交易条款，跟踪可能影响竞争格局的关键事件。
 - **专利与知识产权分析**　按化合物或药物相关序列查找专利，核对专利家族、法律状态和预计到期时间。
 - **化学结构与生物序列分析**　检索相似化合物、比较共有子结构、预测 ADMET 性质，并比对治疗性抗体或蛋白序列。
-- **监管与药物安全**　跟踪各地区的药品审批进展、标签变更和上市后安全性信号。
+- **药品监管分析**　跟踪各地区的药品审批进展，核对获批适应症和标签变更。
 
 ## 示例问题
 
@@ -26,16 +26,12 @@
 | 生物标志物分析 | `patsnap-lifescience-biomarker-analysis-zhcn` |
 | 医药催化事件追踪 | `patsnap-lifescience-catalyst-events-zhcn` |
 | 临床结果分析 | `patsnap-lifescience-clinical-outcome-analysis-zhcn` |
-| 商业表现与市场分析 | `patsnap-lifescience-commercial-analysis-zhcn` |
 | 医药企业画像 | `patsnap-lifescience-company-profiling-zhcn` |
 | 医药交易分析 | `patsnap-lifescience-deal-intelligence-zhcn` |
 | 疾病调研 | `patsnap-lifescience-disease-investigation-zhcn` |
 | 药物研发路径分析 | `patsnap-lifescience-drug-development-pathway-zhcn` |
-| 流行病学分析 | `patsnap-lifescience-epidemiology-analysis-zhcn` |
 | 医药专利情报 | `patsnap-lifescience-patent-intelligence-zhcn` |
 | 药物信息调研 | `patsnap-lifescience-pharmaceuticals-exploration-zhcn` |
-| 药物警戒 | `patsnap-lifescience-pharmacovigilance-zhcn` |
-| 精准肿瘤学 | `patsnap-lifescience-precision-oncology-zhcn` |
 | 药品监管分析 | `patsnap-lifescience-regulatory-analysis-zhcn` |
 | 靶点情报 | `patsnap-lifescience-target-intelligence-zhcn` |
 | 化学结构分析报告 | `patsnap-lifescience-structure-report-zhcn` |
