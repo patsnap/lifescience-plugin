@@ -74,8 +74,20 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## 连接智慧芽生命科学 MCP
 
-中文版连接 CN 地区的智慧芽生命科学 MCP。将 Patsnap 开放平台提供的带 API Key 的连接地址填入客户端的 `patsnap-life-sciences` MCP 配置。地址格式为 `https://connect.zhihuiya.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`。Claude Code 可通过 `/mcp` 查看连接状态。
+中文版已预置中国区服务 `patsnap-life-sciences`，地址为 `https://connect.zhihuiya.com/332d1f/logic-mcp`。
 
-连接后，在新会话中试试「使用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的作用靶点，并给出数据来源。」
+1. 在客户端的 MCP 设置中选择 `patsnap-life-sciences`。如果之前手动配置过该服务，请确认地址与上方一致，并移除旧地址中的查询参数。
+2. 如果客户端提供 OAuth 登录入口，按提示在浏览器中登录智慧芽账号并授予只读权限。
+3. 返回客户端确认服务已连接。在 Claude Code 中可使用 `/mcp` 查看连接状态。
+
+如果服务未连接且没有 OAuth 登录入口，请向管理员确认中国区服务是否已启用 OAuth。
+
+### 验证数据访问
+
+新建会话并发送以下问题。
+
+> 请使用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的靶点和作用机制，并注明智慧芽药物记录 ID。
+
+确认助手成功调用了智慧芽生命科学 MCP，且返回的药物记录包含帕博利珠单抗（Pembrolizumab）及其靶点 PD-1。
 
 维护与打包说明见 [技能维护说明](SKILL_MAINTENANCE.md)。
