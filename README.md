@@ -74,8 +74,18 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ## Connect Patsnap Life Sciences MCP
 
-The English edition connects to the US endpoint for Patsnap Life Sciences MCP. In your client, set the `patsnap-life-sciences` MCP URL to the API key connection URL from the Patsnap Open Platform. The URL format is `https://connect.patsnap.com/332d1f/logic-mcp?apikey=<YOUR_API_KEY>`. In Claude Code, use `/mcp` to check the connection status.
+The English edition includes the US MCP server `patsnap-life-sciences` at `https://connect.patsnap.com/332d1f/logic-mcp`.
 
-After connecting, start a new session and try “Use `patsnap-lifescience-pharmaceuticals-exploration` to look up the target of pembrolizumab and cite the data source.”
+1. Select `patsnap-life-sciences` in your client's MCP settings. If you previously configured the server manually, use the URL above without any query parameters.
+2. Start OAuth sign-in. In your browser, sign in to Patsnap and approve read-only access (`mcp:read`).
+3. Return to your client and confirm that the server is connected. In Claude Code, use `/mcp` to check the connection status.
+
+### Verify data access
+
+Start a new session and try this prompt.
+
+> Use `patsnap-lifescience-pharmaceuticals-exploration` to look up pembrolizumab's target and mechanism of action. Include the Patsnap drug record ID.
+
+Check that the assistant successfully called Patsnap Life Sciences MCP and that the returned drug record identifies PD-1 as the target of pembrolizumab.
 
 See the [skill maintenance guide](SKILL_MAINTENANCE.md) for maintenance and packaging.
