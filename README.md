@@ -91,3 +91,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 确认助手成功调用了智慧芽生命科学 MCP，且返回的药物记录包含帕博利珠单抗（Pembrolizumab）及其靶点 PD-1。
 
 维护与打包说明见 [技能维护说明](SKILL_MAINTENANCE.md)。
+
+## 许可证
+
+本插件采用 [Apache License 2.0](LICENSE) 许可证。
