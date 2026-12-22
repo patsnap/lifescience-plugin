@@ -89,3 +89,7 @@ Start a new session and try this prompt.
 Check that the assistant successfully called Patsnap Life Sciences MCP and that the returned drug record identifies PD-1 as the target of pembrolizumab.
 
 See the [skill maintenance guide](SKILL_MAINTENANCE.md) for maintenance and packaging.
+
+## License
+
+This plugin is licensed under the [Apache License 2.0](LICENSE).
