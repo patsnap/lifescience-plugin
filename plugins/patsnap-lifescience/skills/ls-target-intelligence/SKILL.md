@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-target-intelligence
-description: |
-  用于当用户以生物医学靶点为主要对象，询问靶点生物学、成药性、适应症匹配、治疗模态、竞争管线、临床进展、交易或空白机会时。
+description: 评估药物靶点或比较同一靶点的研发项目时使用。分析生物学依据、成药性与可选治疗方式，梳理在研管线、临床进展和交易，识别尚未覆盖的研究方向。单个药物的详细特性请查药物档案。
 license: Apache-2.0
 metadata:
   author: Patsnap

@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-company-profiling
-description: |
-  用于当用户以医药或生物技术公司为主要对象，询问管线、交易并购、战略重点、治疗领域、技术平台、融资、催化事件或竞争位置时。
+description: 调研制药或生物技术企业时使用。梳理研发管线、技术平台、合作、融资和关键事件，分析竞争地位及主要风险。单笔交易估值请用医药交易分析。
 license: Apache-2.0
 metadata:
   author: Patsnap

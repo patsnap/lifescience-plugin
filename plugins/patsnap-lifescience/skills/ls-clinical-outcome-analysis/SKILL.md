@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-clinical-outcome-analysis
-description: |
-  用于当用户询问药物或疗法的临床试验结果、疗效终点、安全性终点、亚组数据、比较临床证据、治疗竞争或临床证据链时。
+description: 比较不同药物或疗法的临床试验结果时使用。并列展示疗效与安全性终点、亚组结果和试验设计，指出哪些结果不能直接比较。不分析上市后不良事件报告。
 license: Apache-2.0
 metadata:
   author: Patsnap

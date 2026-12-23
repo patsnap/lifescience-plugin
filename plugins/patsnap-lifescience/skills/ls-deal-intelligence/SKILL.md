@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-deal-intelligence
-description: |
-  用于当用户询问生物医药交易、许可、并购、战略合作、共同开发、交易条款、估值、版税、里程碑、可比交易或行业交易趋势时。
+description: 分析医药授权或并购交易时使用。选取可比交易，对比首付款、里程碑付款、销售提成、交易结构和交易动因，标明未披露的条款。不覆盖企业完整管线或销售预测。
 license: Apache-2.0
 metadata:
   author: Patsnap

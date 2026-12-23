@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-drug-development-pathway
-description: |
-  用于当用户询问药物或治疗资产的开发路径、研发里程碑、阶段推进、关键试验、监管事件、合作变化、地域拓展、适应症排序、延误、策略转向、生命周期管理或后续节点时。
+description: 追溯药物如何进入当前研发阶段时使用。按时间梳理临床试验、申报、获批、合作与适应症拓展，分析延迟原因和策略变化，列出后续里程碑。药理和剂量问题请查药物档案。
 license: Apache-2.0
 metadata:
   author: Patsnap

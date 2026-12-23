@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-pharmaceuticals-exploration
-description: |
-  用于当用户询问单个药物或治疗化合物的作用机制、药效学、PK、ADMET、安全性、剂量、剂型、BBB 穿透、相互作用、特殊人群或药物相关临床数据时。
+description: 了解单个药物的特性时使用。梳理作用机制、药效学、药代动力学、ADMET、剂量、剂型、安全性、药物相互作用、特殊人群和关键临床数据。不追溯完整研发历程或编制未来事件日历。
 license: Apache-2.0
 metadata:
   author: Patsnap

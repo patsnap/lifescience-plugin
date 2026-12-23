@@ -1,6 +1,6 @@
 ---
 name: ls-structure-report
-description: 使用 Patsnap 工具分析用户提供的 SMILES、已知 InChIKey 或已有检索结果所对应的化学结构。查找精确匹配或相似化合物，获取专利关联结构，比较共有片段，预测 ADMET 属性，并审阅关联药物、专利和文献。根据用户需求输出聚焦回答或较全面的结构格局报告。适用于基于结构证据、从专利查化合物以及分子性质预测的问题；序列分析应使用 ls-sequence-report。
+description: 根据 SMILES、InChIKey 或专利号调研小分子时使用。查找相同或相似化合物，列出专利中的结构，比较共有片段，预测 ADMET 性质，整理关联药物、专利和论文。预测值有别于实测结果。
 license: Apache-2.0
 metadata:
   author: patsnap

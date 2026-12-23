@@ -1,8 +1,7 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-biomarker-analysis
-description: |
-  用于当用户询问生物标志物、基因改变、伴随诊断、检测方法、临床意义、疗效预测、biomarker 分层人群或精准医学证据时。
+description: 评估生物标志物在患者筛选或疗效预测中的作用时使用。说明标志物定义、检出频率、临床意义、检测方法、伴随诊断及支持证据。不针对单个肿瘤变异匹配治疗方案。
 license: Apache-2.0
 metadata:
   author: Patsnap
