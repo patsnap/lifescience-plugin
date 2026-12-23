@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-clinical-outcome-analysis
+name: ls-clinical-outcome-analysis
 description: Use when the user asks about clinical trial outcomes, efficacy endpoints,
   safety endpoints, subgroup results, comparative clinical evidence, treatment competition,
   or clinical evidence chains for drugs or therapies.
@@ -51,7 +51,7 @@ Also use for multiple drugs or a class of drugs when the request is about clinic
 
 Typical prompts include: "what were the trial results for X", "X vs Y efficacy comparison", "what is the ORR of X in Y indication", "Phase 3 results for X", "safety data from X trial", "does X improve OS", "subgroup analysis for X", "survival benefit of X in biomarker-selected population", "trial design feasibility for X", "competitive clinical landscape for PD-1 inhibitors in NSCLC", "build an evidence chain for X", and "clinical strategy for X in indication Y".
 
-Use `patsnap-lifescience-pharmaceuticals-exploration` for intrinsic drug properties and `patsnap-lifescience-regulatory-analysis` for approval status or regulatory pathway.
+Use `ls-pharmaceuticals-exploration` for intrinsic drug properties and `ls-regulatory-analysis` for approval status or regulatory pathway.
 
 ---
 

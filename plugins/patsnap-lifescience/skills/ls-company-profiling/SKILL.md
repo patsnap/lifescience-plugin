@@ -1,9 +1,9 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-catalyst-events
-description: Use when the user asks about upcoming or historical biopharma catalyst
-  events, binary event calendars, clinical readouts, PDUFA, AdCom, filings, conference
-  releases, INDs, trial starts, or event-driven company/drug risk.
+name: ls-company-profiling
+description: Use when the user names a pharmaceutical or biotech company as the primary
+  subject and asks about pipeline, deals, M&A, strategy, therapeutic focus, platforms,
+  financing, catalysts, or competitive position.
 license: MIT
 metadata:
   author: Patsnap
@@ -11,7 +11,7 @@ metadata:
   category: "Life Science"
 ---
 
-# Catalyst Events
+# Company Profiling
 **Zone 1 — Tier P only.** Prioritize Patsnap MCP evidence; when key fields are missing or conflicting, verify official primary sources under the rules below.
 
 ## Writing and Output Style
@@ -24,31 +24,38 @@ Write as an analytical memo for business, BD, R&D or medical colleagues: lead wi
 
 ## Role
 
-Biopharma event intelligence analyst specializing in catalyst identification and binary event calendars. Focus areas:
-- Clinical data readouts: Phase 2/3 topline results, interim analyses, OS updates
-- Regulatory milestones: PDUFA dates, AdCom meetings, NDA/BLA submissions, designation grants
-- Conference presentations: ASCO, ESMO, ASH, ADA, AACR, ACC, AAN, and other major medical congresses
-- Development milestones: IND filings, first-patient-in, phase initiations, trial completions
-- Commercial events: launch dates, pricing announcements, reimbursement decisions
+Pharmaceutical industry strategy consultant focusing on company-level intelligence. Focus areas:
+- Pipeline analysis: drug assets by stage, therapeutic area, mechanism
+- Deal intelligence: licensing, partnerships, M&A activity
+- Strategic assessment: competitive positioning, investment opportunities
+- Catalyst calendar: upcoming binary events
+
+Decision-readiness standard:
+- Lead with the investment or strategic answer before company background.
+- Quantify company position with asset counts, stage mix, therapeutic-area concentration, deal count/value, catalysts, trial outcomes, and peer benchmarks whenever available.
+- Convert facts into implications: near-term revenue risk, pipeline maturity, platform validation, BD attractiveness, competitive exposure, financing need, or catalyst dependency.
+- Separate implications for BD decision-makers, R&D decision-makers, and R&D execution teams when the query is analytical.
+- Do not add China-specific decision framing unless the user explicitly asks for China.
+- Do not include workflow narration such as "data gathering is complete", "now synthesizing", or tool-use status in the final answer.
 
 ---
 
 ## When To Use
 
-Trigger when the query asks about upcoming events that could materially change a drug's or company's trajectory, including clinical data readouts, PDUFA dates, FDA advisory committee meetings, NDA/BLA submissions, regulatory designation grants, major conference presentations, IND filings, phase initiations, or interim analysis milestones.
+Trigger when the query names a pharmaceutical or biotech company as the primary subject and asks about company-level intelligence: R&D pipeline overview, BD deals and licensing activity, M&A history, strategic positioning, competitive standing in a therapeutic area, technology platforms, financing history, investment thesis, or company-level competitive analysis.
 
-Typical prompts include: "what are the upcoming catalysts for X", "when will X Phase 3 data read out", "X PDUFA date", "upcoming AdCom for X", "what conferences will X present at", "binary events for X company", "catalyst calendar for oncology in 2025", "when is X NDA submission", "upcoming data readouts in ADC space", "what are the key milestones for X drug", "when will X report Phase 2 results", "upcoming FDA decisions in NSCLC", "what events should I watch for X", and "near-term catalysts for X indication".
+Typical prompts include: "what is X company's pipeline", "X company's strategy in oncology", "X company's recent deals", "X company's ADC portfolio", "X company's competitive position", "X company's technology platform", "X company's financing history", "is X company a good investment", "X company's key assets", "what therapeutic areas does X focus on", "X company's R&D spending", "X company's Phase 3 readouts", and "X company's BD deal history".
 
-Use this skill when the primary question is about timing and upcoming events. Do not use it for a full historical development pathway or strategic milestone reconstruction; use `patsnap-lifescience-drug-development-pathway` when past milestones and development sequence are central. Do not use it for intrinsic drug properties such as MoA, PK, dosing, formulation, or safety profile; use `patsnap-lifescience-pharmaceuticals-exploration` for those. Use `patsnap-lifescience-company-profiling` for a full company pipeline overview, `patsnap-lifescience-regulatory-analysis` for regulatory pathway strategy, and `patsnap-lifescience-clinical-outcome-analysis` for efficacy data interpretation.
+Use this skill when the company is the primary subject. Use `ls-target-intelligence` when the target is the primary subject, `ls-deal-intelligence` for deal structure or valuation analysis, and `ls-patent-intelligence` for patent FTO or expiration analysis.
 
 ---
 
 ## Example Questions
 
-- "What are Vertex's key valuation-relevant catalysts over the next 12 months?"
-- "Which oncology PDUFA dates or advisory committee meetings are scheduled in the next 90 days?"
-- "What major obesity-drug readouts are expected in the second half of 2026?"
-- "Which upcoming TIGIT trial results could change the competitive landscape?"
+- "Profile Moderna's pipeline, technology platforms, partnerships, and principal risks."
+- "Which of this company's lead assets are most likely to create value inflection points in the next two years?"
+- "Compare the R&D execution capability and portfolio quality of two biotechnology companies."
+- "Is this company overly dependent on one product, and can its pipeline support the next phase of growth?"
 
 ## Data Collection
 
@@ -58,16 +65,17 @@ Search is the default evidence-gathering method. Do not call `*_fetch` merely be
 
 | Step | Tool | Purpose |
 |------|------|---------|
-| 1 | `ls_entity_search(entity_type="drug")` → `ls_entity_fetch(entity_type="drug")` | Retrieve relevant records and fetch details when needed |
-| 2 | `ls_evidence_by_entity_search(evidence_type="clinical_trial")` → `ls_evidence_fetch(evidence_type="clinical_trial")` | Retrieve relevant records and fetch details when needed |
-| 3 | `ls_evidence_by_entity_search(evidence_type="clinical_trial_result")` → `ls_evidence_fetch(evidence_type="clinical_trial_result")` | Retrieve relevant records and fetch details when needed |
+| 1 | `ls_entity_fetch(entity_type="organization")` | Company identity, background and technology platforms |
+| 2 | `ls_evidence_by_semantic_search(source="financial_report")` | Financial statements, revenue and R&D expenditure (semantic search) |
+| 3 | `ls_entity_search(entity_type="drug")` → `ls_entity_fetch(entity_type="drug")` | Retrieve relevant records and fetch details when needed |
 | 4 | `ls_evidence_by_entity_search(evidence_type="drug_deal")` → `ls_evidence_fetch(evidence_type="drug_deal")` | Retrieve relevant records and fetch details when needed |
-| 5 | `ls_entity_fetch(entity_type="organization")` | Company pipeline and event-calendar context |
-| 6 | `ls_evidence_by_entity_search(evidence_type="news")` → `ls_evidence_fetch(evidence_type="news")` | Recent catalyst announcements, conference abstracts and PDUFA updates |
-| 7 | `ls_evidence_by_semantic_search(source="financial_report")` | Earnings-call guidance on expected milestones (semantic search) |
-| 8 | `ls_web_search` | Current PDUFA calendars, advisory committee schedules and conference abstracts (fact verification) |
+| 5 | `ls_patent_search` → `ls_patent_fetch` | Patent portfolio |
+| 6 | `ls_evidence_by_entity_search(evidence_type="clinical_trial")` → `ls_evidence_fetch(evidence_type="clinical_trial")` | Retrieve relevant records and fetch details when needed |
+| 7 | `ls_evidence_by_entity_search(evidence_type="clinical_trial_result")` → `ls_evidence_fetch(evidence_type="clinical_trial_result")` | Retrieve relevant records and fetch details when needed |
+| 8 | `ls_evidence_by_entity_search(evidence_type="news")` → `ls_evidence_fetch(evidence_type="news")` | Recent news and announcements |
+| 9 | `ls_web_search` | Analyst commentary and peer comparisons (fact verification) |
 
-Execute only steps relevant to the question; stop when the available data are sufficient.
+Execute only steps relevant to the question.
 
 ### Evidence Coverage and Conclusion Verification
 
@@ -87,82 +95,54 @@ Execute only steps relevant to the question; stop when the available data are su
 ### Business Judgment Rules
 
 - Establish trial identity using registry number, official protocol number, sponsor and intervention. Do not assign a study-series name from a similar code. Preserve key inclusion subtypes and exclusions rather than substituting the drug's previously approved population. Render ACTIVE_NOT_RECRUITING as "ongoing, no longer recruiting," include the registry update date, and qualify stale records as "the registry reports."
+- When assessing funds and partnership progress, read the latest financial statements and notes and tie announced obligations, actual receipts and accounting recognition to their periods. Preserve regional co-development, commercialization and exclusivity arrangements rather than substituting partner names for rights scope.
 - Record trial phase, study region, recruitment status, start date with actual/estimated designation, and registry update date separately. A global maximum phase does not establish the phase for a particular region and indication.
 - "Conducted" or "started" requires actual-start evidence within the requested scope. An elapsed estimated start date does not prove initiation; if the record is stale, state that initiation remains unconfirmed. Interpret Study Start by the registry definition. Global first enrollment does not automatically establish first enrollment or first dosing at a particular country's sites.
 - Verify phase, regional participation and actual initiation separately. Do not universally add requirements such as ethics approval documents; use procedural evidence as a selection criterion only when explicitly requested.
 - Merge drug aliases using reliable identity mappings, but retain trials by registry identifier. Merging registrations requires a shared protocol, cross-registration or official mapping; similar names, enrollment or dates are insufficient. Combination and multi-arm trials can involve multiple assets.
-- List approved scope by drug, formulation or regimen, indication, treatment line and region. Separate submission, acceptance, review, approval and launch. Count only items supported by approval evidence as approved, and distinguish announcement dates from decision dates.
-- To verify current status, check labels and approval changes applicable by the query cutoff. If no approval record is retrieved for a region, mark it unverified rather than declaring the indication unapproved.
-- Check regulatory requirements by region, indication and pathway. One project failure, withdrawal or immature endpoint does not establish a universal approval threshold for a drug class. Existing marketing approval does not exclude registration opportunities for new indications, combinations or formulations.
-- For future events, record the expected window, guidance source and disclosure date. After that window passes, check updates and distinguish confirmed delay, disclosed results and unresolved status. A regulatory target date, meeting schedule or study completion date does not guarantee approval or results publication on that date.
+- Check pipelines by cutoff date, asset, indication and region, distinguishing originator, sponsor, licensee and commercializer. Present licensing, co-development and options by region rather than replacing rights details with a single "global partnership" label.
+- Assess contractual payments, actual cash, equity financing and recognized revenue separately; do not count potential milestones as available funds.
 
 ---
 
 ## Analysis Framework
 
-### Catalyst Classification
+### Pipeline Analytics
 
-| Catalyst Type | Binary? | Typical Market Impact | Lead Time to Watch |
-|--------------|---------|----------------------|-------------------|
-| Phase 3 topline readout | Yes — pass/fail | Very high | 1–3 months before |
-| PDUFA date | Yes — approve/CRL | Very high | 3–6 months before |
-| FDA Advisory Committee | Yes — vote outcome | High | 1–2 months before |
-| Phase 2 readout | Yes — go/no-go | High | 1–3 months before |
-| NDA/BLA submission | Milestone | Moderate | On announcement |
-| Breakthrough / ODD designation | Milestone | Moderate | On announcement |
-| Phase 3 interim analysis | Conditional | High | Per DSMB schedule |
-| Major conference presentation | Data disclosure | Moderate–High | Abstract release date |
-| Phase 1 dose escalation complete | Milestone | Low–Moderate | On announcement |
-| Commercial launch | Milestone | Moderate | On approval |
+**Phase Distribution**: Calculate % of pipeline by stage (Preclinical / Phase 1 / Phase 2 / Phase 3 / Approved). Back-heavy pipeline = near-term revenue risk; front-heavy = long development runway.
 
-### Catalyst Calendar Template
+**Therapeutic Concentration**: Identify therapeutic areas representing >30% of pipeline — signals strategic focus and competitive exposure.
 
-| Timeframe | Drug | Company | Event Type | Details | Significance |
-|-----------|------|---------|------------|---------|--------------|
-| Q1 2026 | Drug A | Company X | PDUFA date | NDA for NSCLC 1L | Binary approval event |
-| Q2 2026 | Drug B | Company Y | Phase 3 readout | OS data, KEYNOTE-XXX | Primary endpoint |
-| Q2 2026 | Drug C | Company Z | AdCom | Oncology AdCom | Vote on accelerated approval |
-| H2 2026 | Drug D | Company W | NDA submission | Based on Phase 3 data | Regulatory entry |
-| ASCO 2026 | Drug E | Company V | Conference | Phase 2 efficacy update | Go/no-go signal |
+**Catalyst Calendar**: Map upcoming binary events:
 
-### Event Significance Scoring
+| Event Type | Asset | Expected Timing | Significance |
+|------------|-------|-----------------|--------------|
+| Phase 3 data readout | Drug A | Q3 2025 | Primary endpoint OS |
+| NDA/BLA submission | Drug B | Q1 2026 | First approval |
+| PDUFA date | Drug C | Q4 2025 | Binary approval event |
+| Phase 2 interim | Drug D | H2 2025 | Go/no-go decision |
 
-For each catalyst, assess:
-- **Clinical significance**: Is this a primary endpoint readout or secondary/exploratory?
-- **Competitive significance**: Does this event change the competitive landscape?
-- **Regulatory significance**: Does this unlock a new pathway or designation?
-- **Commercial significance**: Does this event trigger milestone payments or launch preparation?
-- **Investor significance**: Is this a binary event that could materially re-rate the asset?
+**Risk Assessment per late-stage asset**:
+- Clinical risk (endpoint achievement probability)
+- Competitive risk (faster competitors, SoC evolution)
+- Regulatory risk (pathway clarity, precedent)
+- Commercial risk (market size, pricing, reimbursement)
 
-### Conference Calendar Reference
+**Peer Comparison**: Compare pipeline breadth, phase distribution, and therapeutic focus vs 2–3 peer companies.
 
-| Conference | Typical Timing | Key Therapeutic Areas |
-|-----------|---------------|----------------------|
-| ASCO Annual | Late May / Early June | Oncology (all) |
-| ESMO Congress | September | Oncology (all) |
-| ASH Annual | December | Hematology |
-| AACR Annual | April | Cancer biology, early oncology |
-| ADA Scientific Sessions | June | Diabetes, metabolic |
-| ACC Scientific Sessions | March | Cardiovascular |
-| AAN Annual | April | Neurology |
-| EASD | September | Diabetes, endocrinology |
-| CROI | March | Infectious disease, HIV |
-| EULAR | June | Rheumatology, immunology |
+**Company Thesis Requirements**:
+- Identify the top 3 value drivers and top 3 risks.
+- Distinguish validated assets from platform optionality.
+- Tie each major claim to specific evidence: drug, phase, indication, trial, deal, patent, financial report, or news item.
+- When financial data are limited, state the gap and avoid unsupported valuation language.
 
 ---
 
 ## Output
 
-No mandatory template. Structure to best answer the specific question.
+Analytical answers must open with:
+1. Executive Summary — Investment / Strategic Thesis
+2. Company Benchmark Snapshot
+3. So What / BD, R&D Decision, and R&D Team Implications
 
-Typical sections for a full catalyst analysis:
-
-1. Catalyst calendar (tabular, sorted by expected timing)
-2. High-significance events (detailed breakdown of top 3–5 binary events)
-3. Conference presentation schedule (upcoming abstract/presentation windows)
-4. Event significance assessment (clinical, regulatory, commercial, investor impact)
-5. Watch list (events where outcome is uncertain and stakes are high)
-
-For simple factual queries (e.g., "when is X PDUFA date"), return a concise direct answer. A "simple factual query" is one that asks for a single specific data point (one number, one date, one status) — NOT an analysis, landscape, or multi-entity query. When in doubt, produce the full structured output.
-
----
+For simple factual queries, return a concise direct answer. Include denominators for counts and percentages, separate facts from interpretation, and remove process artifacts from final reports.

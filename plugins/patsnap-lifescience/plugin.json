@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "patsnap-lifescience-plugin",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Biopharma intelligence for R&D and business decisions. Evaluate drugs and targets, analyze pipelines and competitive landscapes, assess clinical outcomes, and investigate deals and patents. Connect scientific and commercial evidence with chemical structure and biological sequence analysis, with traceable sources.",
   "author": {
     "name": "Patsnap"

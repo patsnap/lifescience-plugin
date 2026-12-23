@@ -23,27 +23,29 @@ Patsnap Life Sciences brings 13 research skills to biopharma R&D, strategy, busi
 
 | Workflow | Skill ID |
 | --- | --- |
-| Biomarker analysis | `patsnap-lifescience-biomarker-analysis` |
-| Pharmaceutical catalyst tracking | `patsnap-lifescience-catalyst-events` |
-| Clinical outcome analysis | `patsnap-lifescience-clinical-outcome-analysis` |
-| Pharmaceutical company profiling | `patsnap-lifescience-company-profiling` |
-| Pharmaceutical deal intelligence | `patsnap-lifescience-deal-intelligence` |
-| Disease investigation | `patsnap-lifescience-disease-investigation` |
-| Drug development pathways | `patsnap-lifescience-drug-development-pathway` |
-| Pharmaceutical patent intelligence | `patsnap-lifescience-patent-intelligence` |
-| Pharmaceuticals exploration | `patsnap-lifescience-pharmaceuticals-exploration` |
-| Regulatory analysis | `patsnap-lifescience-regulatory-analysis` |
-| Target intelligence | `patsnap-lifescience-target-intelligence` |
-| Chemical structure report | `patsnap-lifescience-structure-report` |
-| Sequence report | `patsnap-lifescience-sequence-report` |
+| Biomarker analysis | `ls-biomarker-analysis` |
+| Pharmaceutical catalyst tracking | `ls-catalyst-events` |
+| Clinical outcome analysis | `ls-clinical-outcome-analysis` |
+| Pharmaceutical company profiling | `ls-company-profiling` |
+| Pharmaceutical deal intelligence | `ls-deal-intelligence` |
+| Disease investigation | `ls-disease-investigation` |
+| Drug development pathways | `ls-drug-development-pathway` |
+| Pharmaceutical patent intelligence | `ls-patent-intelligence` |
+| Pharmaceuticals exploration | `ls-pharmaceuticals-exploration` |
+| Regulatory analysis | `ls-regulatory-analysis` |
+| Target intelligence | `ls-target-intelligence` |
+| Chemical structure report | `ls-structure-report` |
+| Sequence report | `ls-sequence-report` |
 
 ## Local installation
 
 The default branch `main` provides the English edition. For the Chinese edition, use [`release-cn`](https://github.com/patsnap/lifescience-plugin/tree/release-cn). Both editions use the same plugin and marketplace IDs. Install one edition per client.
 
-Version `0.1.1` uses plugin ID `patsnap-lifescience-plugin` and marketplace ID `patsnap-lifescience-plugins`.
+Version `0.2.0` uses plugin ID `patsnap-lifescience-plugin` and marketplace ID `patsnap-lifescience-plugins`.
 
 Run `git switch main` at the repository root, then follow the steps for your client. To add a marketplace from the desktop client, use the absolute path printed by `pwd`. If the client asks for a Git ref, enter `main`.
+
+Upgrading to 0.2.0? Update skill names in prompts and automations using the [migration table](CHANGELOG.md).
 
 ### Codex
 
@@ -84,7 +86,7 @@ The English edition includes the US MCP server `patsnap-life-sciences` at `https
 
 Start a new session and try this prompt.
 
-> Use `patsnap-lifescience-pharmaceuticals-exploration` to look up pembrolizumab's target and mechanism of action. Include the Patsnap drug record ID.
+> Use `ls-pharmaceuticals-exploration` to look up pembrolizumab's target and mechanism of action. Include the Patsnap drug record ID.
 
 Check that the assistant successfully called Patsnap Life Sciences MCP and that the returned drug record identifies PD-1 as the target of pembrolizumab.
 

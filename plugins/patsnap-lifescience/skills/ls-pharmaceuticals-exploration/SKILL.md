@@ -1,9 +1,9 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-target-intelligence
-description: Use when the user asks about a biomedical target as the primary subject,
-  including biology, druggability, indication fit, modality options, competitive pipeline,
-  clinical progress, deals, or white-space opportunities.
+name: ls-pharmaceuticals-exploration
+description: Use when the user asks about one specific drug or therapeutic compound,
+  including MoA, pharmacodynamics, PK, ADMET, safety, dosage, formulation, BBB penetration,
+  interactions, special populations, or drug-specific clinical data.
 license: MIT
 metadata:
   author: Patsnap
@@ -11,7 +11,7 @@ metadata:
   category: "Life Science"
 ---
 
-# Target Intelligence
+# Pharmaceuticals Exploration
 **Zone 1 — Tier P only.** Prioritize Patsnap MCP evidence; when key fields are missing or conflicting, verify official primary sources under the rules below.
 
 ## Writing and Output Style
@@ -24,23 +24,38 @@ Write as an analytical memo for business, BD, R&D or medical colleagues: lead wi
 
 ## Role
 
+Pharmaceutical industry specialist focusing on individual drug characteristics. Focus areas:
+- Pharmacodynamics: drug-target interactions, mechanism of action
+- Pharmacokinetics: ADMET data, absorption, distribution, metabolism, excretion
+- Clinical results: trial outcomes, efficacy endpoints, safety signals
+- Commercial: licensing deals, partnerships
+- Repurposing: compound-based repurposing analysis
+
 Decision-readiness standard:
-- Lead with the target thesis, not biological background.
-- Quantify target maturity with approved assets, late-stage assets, modality mix, clinical evidence, deal activity, and geography where available.
-- Benchmark assets by modality, clinical evidence, safety, dosing, regulatory status, and company position.
-- Translate biology and pipeline facts into development, BD, competitive, or white-space implications.
+- Lead with the drug's practical conclusion: differentiated or not, best use case, key limitation, and evidence strength.
+- Quantify claims with target potency, PK parameters, dosing burden, efficacy endpoints, safety rates, regulatory status, and comparator benchmarks whenever available.
+- Translate intrinsic properties into implications: patient selection, dosing convenience, DDI risk, safety monitoring, competitive positioning, repurposing feasibility, or partner attractiveness.
 - Separate implications for BD decision-makers, R&D decision-makers, and R&D execution teams when the query is analytical.
 - Do not add China-specific decision framing unless the user explicitly asks for China.
 - Do not include workflow narration such as "data gathering is complete", "now synthesizing", or tool-use status in the final answer.
 
 ---
 
+## When To Use
+
+Trigger when the query names a specific drug by brand name, generic name, or development code and asks about that drug's specific properties: mechanism of action, pharmacodynamics, Kd/Ki/IC50/EC50, pharmacokinetics, half-life, bioavailability, CYP metabolism, ADMET profile, safety and adverse events, dosage and formulation, blood-brain barrier penetration, drug-drug interactions, special population considerations, or clinical results specific to that drug.
+
+Typical prompts include: "how does X work", "what is X's half-life", "X side effects", "X dosing regimen", "X pharmacokinetics", "is X safe in pregnancy", "X drug interactions", "X benefit-risk profile", "what is the mechanism of action of X", "what targets does X hit", "X selectivity profile", "X off-target effects", "bioavailability of X", "X metabolic pathway", "X blood-brain barrier penetration", "X formulation differences", "X drug combination rationale", "X structure-activity relationship", and "repurposing potential for X drug".
+
+Use this skill when one specific drug is the subject and the question is about intrinsic properties. Do not use it for full historical pathway reconstruction, milestone sequencing, development acceleration/delay analysis, or "how did this drug develop" questions; use `ls-drug-development-pathway` for those. Use `ls-catalyst-events` when the user mainly wants future event timing, PDUFA/readout windows, or a catalyst calendar. Use `ls-clinical-outcome-analysis` for trial results and efficacy endpoints, and `ls-target-intelligence` for comparing multiple drugs targeting the same mechanism.
+
+---
+
 ## Example Questions
 
-- "Assess Lp(a) target biology, genetic validation, druggability, and the competitive pipeline."
-- "Which companies are developing KRAS G12D-targeted drugs, and how do their modalities differ?"
-- "Compare inhibition, degradation, and antibody strategies against the same target."
-- "Is there still a first-in-class or best-in-class opportunity for this target, and where is the white space?"
+- "Profile osimertinib's mechanism, selectivity, PK, dosing, and principal safety risks."
+- "Is the rifampin-osimertinib interaction clinically major? Quantify exposure changes and recommend management."
+- "Score metformin's drug-repurposing potential for age-related macular degeneration."
 
 ## Data Collection
 
@@ -50,17 +65,15 @@ Search is the default evidence-gathering method. Do not call `*_fetch` merely be
 
 | Step | Tool | Purpose |
 |------|------|---------|
-| 1 | `ls_entity_fetch(entity_type="target")` | Target biology details and database IDs (KEGG, UniProt, NCBI Gene, RefSeq, UMLS CUI) |
-| 2 | `ls_paper_search` → `ls_paper_fetch` | Drug development history and reviews |
+| 1 | `ls_entity_search(entity_type="drug")` → `ls_entity_fetch(entity_type="drug")` | Retrieve relevant records and fetch details when needed |
+| 2 | `ls_paper_search` → `ls_paper_fetch` | Pharmacodynamics and mechanism-of-action literature |
 | 3 | `ls_evidence_by_entity_search(evidence_type="translational_medicine")` → `ls_evidence_fetch(evidence_type="translational_medicine")` | Retrieve relevant records and fetch details when needed |
-| 4 | `ls_entity_search(entity_type="drug")` → `ls_entity_fetch(entity_type="drug")` | Retrieve relevant records and fetch details when needed |
-| 5 | `ls_evidence_by_entity_search(evidence_type="drug_deal")` → `ls_evidence_fetch(evidence_type="drug_deal")` | Retrieve relevant records and fetch details when needed |
-| 6 | `ls_evidence_by_entity_search(evidence_type="clinical_trial")` → `ls_evidence_fetch(evidence_type="clinical_trial")` | Retrieve relevant records and fetch details when needed |
-| 7 | `ls_evidence_by_entity_search(evidence_type="clinical_trial_result")` → `ls_evidence_fetch(evidence_type="clinical_trial_result")` | Retrieve relevant records and fetch details when needed |
-| 8 | `ls_evidence_by_entity_search(evidence_type="news")` → `ls_evidence_fetch(evidence_type="news")` | Recent target news |
-| 9 | `ls_web_search` | Verify official primary sources when key facts are missing, conflicting or return zero hits |
-
-Execute only steps relevant to the question; stop when the available data are sufficient.
+| 4 | `ls_evidence_by_entity_search(evidence_type="clinical_trial")` → `ls_evidence_fetch(evidence_type="clinical_trial")` | Retrieve relevant records and fetch details when needed |
+| 5 | `ls_evidence_by_entity_search(evidence_type="clinical_trial_result")` → `ls_evidence_fetch(evidence_type="clinical_trial_result")` | Retrieve relevant records and fetch details when needed |
+| 6 | `ls_evidence_by_semantic_search(source="fda_label")` | Regulatory labeling, dosing and warnings (semantic search) |
+| 7 | `ls_evidence_by_semantic_search(source="clinical_guideline")` | Position of the drug in treatment guidelines |
+| 8 | `ls_evidence_by_entity_search(evidence_type="drug_deal")` → `ls_evidence_fetch(evidence_type="drug_deal")` | Retrieve relevant records and fetch details when needed |
+| 9 | `ls_web_search` | Commercial pricing and real-world safety signals (fact verification) |
 
 ### Evidence Coverage and Conclusion Verification
 
@@ -79,90 +92,100 @@ Execute only steps relevant to the question; stop when the available data are su
 
 ### Business Judgment Rules
 
-- Establish trial identity using registry number, official protocol number, sponsor and intervention. Do not assign a study-series name from a similar code. Preserve key inclusion subtypes and exclusions rather than substituting the drug's previously approved population. Render ACTIVE_NOT_RECRUITING as "ongoing, no longer recruiting," include the registry update date, and qualify stale records as "the registry reports."
-- Update decision-relevant results and milestones before ranking development directions. Do not treat results disclosed before the cutoff as future triggers. Success of a direction does not establish efficacy of a proposed asset; positive competing regimens do not prove that the direction has no opportunity. Give conditional priorities based on the company's existing assets, stage, technical/manufacturing capabilities, resources and regional pathways. If the starting point is unknown, give scenarios rather than promising a fixed development duration.
-- Even structured screening requires candidate-level checks of region, indication, actual-start evidence and asset role. Separate an ADC antibody's recognition target from its payload mechanism. A study involving an EGFR drug does not establish that all patients have EGFR mutations; a comparator drug is not automatically the investigational asset.
+- Build cross-regional drug profiles by asset, region, indication and regimen. Maximum phase, selected indications or counts in an entity summary do not establish a complete inventory. Search specifically for missing label or development records; items outside a summary are not necessarily nonexistent.
 - Record trial phase, study region, recruitment status, start date with actual/estimated designation, and registry update date separately. A global maximum phase does not establish the phase for a particular region and indication.
 - "Conducted" or "started" requires actual-start evidence within the requested scope. An elapsed estimated start date does not prove initiation; if the record is stale, state that initiation remains unconfirmed. Interpret Study Start by the registry definition. Global first enrollment does not automatically establish first enrollment or first dosing at a particular country's sites.
 - Verify phase, regional participation and actual initiation separately. Do not universally add requirements such as ethics approval documents; use procedural evidence as a selection criterion only when explicitly requested.
 - Merge drug aliases using reliable identity mappings, but retain trials by registry identifier. Merging registrations requires a shared protocol, cross-registration or official mapping; similar names, enrollment or dates are insufficient. Combination and multi-arm trials can involve multiple assets.
-- Distinguish direct drug targets, conjugate antibody targets, payload mechanisms and enrollment biomarkers, and state the target definition used for screening.
-- Judge efficacy across modalities or trials only under comparable conditions. Prioritize development directions using evidence maturity, population, feasibility and resources, stating conditions that would change the ranking; do not rank directly by numbers from different trials.
-- Define region, period, disease stage, treatment line, testing method and population denominator before using percentages. The proportion randomized among screened trial participants describes trial selection only, not biomarker prevalence or the treatable share of the disease population.
-- For populations defined by multiple conditions, preserve testing methods, thresholds and AND/OR relationships and account for intersections. Do not multiply marginal rates from different studies under an unverified independence assumption or add overlapping subgroups directly.
-- In patient-pool or market estimates, identify the source, conditional probability and assumption for each component. Without representative testing or epidemiological evidence, provide ranges or unresolved conditions rather than inventing a definite patient count.
+- List approved scope by drug, formulation or regimen, indication, treatment line and region. Separate submission, acceptance, review, approval and launch. Count only items supported by approval evidence as approved, and distinguish announcement dates from decision dates.
+- To verify current status, check labels and approval changes applicable by the query cutoff. If no approval record is retrieved for a region, mark it unverified rather than declaring the indication unapproved.
+- Check regulatory requirements by region, indication and pathway. One project failure, withdrawal or immature endpoint does not establish a universal approval threshold for a drug class. Existing marketing approval does not exclude registration opportunities for new indications, combinations or formulations.
+- Retain the user's original code for an unresolved asset. Report the scope of entity, trial and transaction queries actually executed separately; do not substitute a similarly named asset.
 
 ---
 
 ## Analysis Framework
 
-### Investigation Paths
+### Pharmacodynamics (PD)
 
-Based on the prompt requirement, please conduct parallel research along all/some of following paths and focuses:
+| Parameter | Description |
+|-----------|-------------|
+| Kd, pKd | Dissociation constant |
+| Ki | Inhibitory constant |
+| IC50 / EC50 | Half-maximal inhibitory/effective concentration |
+| Kon / Koff | Association/dissociation rate constants |
+| MoA | Mechanism of action — target's position in signaling pathways |
 
-| Path | Goal | Focus |
-|------|-------|----------------|
-| PATH 1 | Target biological details  | Database IDs, Structure, Pathway, Function |
-| PATH 2 | Drug development history | Approved drugs, Pior generations, First-in-class, Best-in-class |
-| PATH 3 | Current pipeline drug list | The R&D drugs for the target |
-| PATH 4 | Clinical trial progress | Trial arm-level results: experimental vs. comparator arm, patient population (N), primary endpoint result, key secondary endpoints, failed/discontinued reasons |
-| PATH 5 | Competitive landscape | Chances for first-in-class or best-in-class |
+### Pharmacokinetics (PK) & ADMET
 
-**Path Selection by Query Type**:
+| Category | Parameters |
+|----------|------------|
+| Absorption (A) | Bioavailability, absorption rate, food effect |
+| Distribution (D) | Tissue penetration, half-life, protein binding |
+| Metabolism (M) | Metabolic pathways, CYP enzymes involved |
+| Excretion (E) | Clearance, elimination routes (renal/hepatic) |
+| Toxicity (T) | Off-target effects, safety signals |
 
-| User Question Type | Paths to Execute |
-|-------------------|-----------------|
-| Basic target info only | PATH 1 |
-| Drug development history | PATH 1 + PATH 2 |
-| Current pipeline drug list | PATH 1 + PATH 3 |
-| Clinical trial progress | PATH 3 + PATH 4 |
-| Competitive landscape / market analysis | PATH 3 + PATH 5 |
-| Full target intelligence report | All PATH 1–5 |
+### Safety Profile
 
-### Search Strategy
+| Category | Analysis Points |
+|----------|-----------------|
+| Adverse Events (AE) | Frequency, severity, grade 3/4 events |
+| Special Populations | Elderly, pregnant/lactating, children, renal/hepatic impairment |
+| Drug-Drug Interactions (DDI) | CYP interactions, contraindications |
+| Market Withdrawal Risk | Black box warnings, REMS requirements |
+| Benefit-Risk Ratio | Summary of benefit-risk assessment |
 
-**Precision First, Fallback as Needed:**
-1. Condition Search (structured parameters) — primary
-2. Vector Search — secondary fallback only when condition search is insufficient
+### Drug-Drug Interaction (DDI) Analysis
 
-Never start with vector search.
+When DDI is part of the query, perform bidirectional analysis (Drug A → Drug B and Drug B → Drug A):
 
-### Competitive Landscape (PATH 5)
+| Mechanism | Assessment |
+|-----------|------------|
+| CYP450 inhibition/induction | CYP1A2, 2C9, 2C19, 2D6, 3A4 — check substrate/inhibitor/inducer roles |
+| Transporter interactions | P-gp, BCRP, OATP1B1/1B3 — efflux and uptake transporters |
+| Pharmacodynamic | Additive/synergistic/antagonistic effects on shared targets |
+| Protein binding displacement | High protein-bound drugs competing for albumin binding |
 
-Filter competitive analysis candidates:
-- Approved drugs: include all
-- Non-approved drugs: include only those with new clinical progress in the past five years
+**Severity classification**: Contraindicated / Major / Moderate / Minor
 
-**Tier Classification** — classify every included drug before the deep-dive:
-- Tier 1: Approved + cardiovascular/clinical outcomes data
-- Tier 2: Approved or Phase 3 positive, no outcomes data yet
-- Tier 3: Early stage or differentiated modality bet
+### Network Pharmacology (when polypharmacology or combination rationale is requested)
 
-Lead each player deep-dive with: `[Tier] | [Modality] | [Geography]`
+Multi-target drug analysis using network proximity:
+1. Map all known targets for the drug (ChEMBL, DGIdb, OpenTargets)
+2. Build drug-target-disease network (STRING for PPI context)
+3. Assess network proximity to disease module (shortest path distance)
+4. Identify off-target effects with clinical significance
+5. Rank repurposing candidates by network proximity score
 
-**Modality Differentiation Matrix** — group drugs by modality and output a comparison table:
+### Repurposing Analysis (when requested)
 
-| Drug | Company | Modality | Dosing | Key Trial | Primary Endpoint Result | Outcomes Data | Status |
-|------|---------|---------|--------|-----------|------------------------|---------------|--------|
+**Compound-Based Repurposing Strategy:**
+1. Get full target/mechanism profile (Steps 1–2)
+2. Find diseases associated with those targets using `ls_web_search` (Open Targets, GWAS data)
+3. Check clinical evidence in new indications: `ls_evidence_by_entity_search(evidence_type="clinical_trial", drug=[drug_name])`
+4. Check deal precedents: `ls_evidence_by_entity_search(evidence_type="drug_deal", drug=[drug_name])`
 
-**Geographic Segmentation** — only add region-specific analysis when the user asks for a region. Otherwise use a global/US-EU decision frame and avoid China-specific sections.
+**Repurposing Score (0–100):**
 
-For each included drug: indication, target, drug type, MoA, developer, clinical performance, failed/discontinued trial reasons.
-
-**Target Thesis Requirements**:
-- Select representative assets and key risks according to the user request; rankings require a comparable basis and applicability conditions.
-- Distinguish validated biology from pipeline optionality.
-- Label clinical comparisons as head-to-head, cross-trial, label-based, or NMA.
+| Component | Weight |
+|-----------|--------|
+| Mechanistic rationale | 20% |
+| Clinical evidence | 25% |
+| Safety compatibility | 15% |
+| IP/exclusivity | 15% |
+| Commercial opportunity | 15% |
+| Regulatory pathway clarity | 10% |
 
 ---
 
 ## Output
 
 Analytical answers must open with:
-1. Executive Summary — Target Thesis
-2. Target Benchmark Snapshot
+1. Executive Summary — Drug Thesis
+2. Benchmark Snapshot
 3. So What / BD, R&D Decision, and R&D Team Implications
 
-For simple factual target queries, return a concise direct answer. Include source-linked evidence where available and remove process artifacts from final reports.
+For simple factual queries, return a concise direct answer. Keep mechanism detail tied to clinical, safety, dosing, or development implications; label comparisons as head-to-head, label-based, or cross-trial.
 
 ---

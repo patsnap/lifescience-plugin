@@ -2,7 +2,7 @@
 
 ## Update skills
 
-Update `plugins/patsnap-lifescience/skills/` from the [patsnap/skills life-sciences directory](https://github.com/patsnap/skills/tree/main/life-sciences). Preserve the skill text, directory names, and copyright notices. If an upstream skill adds templates, references, or scripts, package them at their original paths inside the skill directory.
+Update `plugins/patsnap-lifescience/skills/` from the [patsnap/skills life-sciences directory](https://github.com/patsnap/skills/tree/main/life-sciences). Use the `ls-` prefix for skill directories, the `name` field, and references to other skills. Preserve the remaining text and copyright notices. If an upstream skill adds templates, references, or scripts, package them at their original paths inside the skill directory.
 
 `main` ships the English skills. `release-cn` ships the corresponding `-zhcn` skills. A skill directory name must match the `name` in its `SKILL.md`. When adding, renaming, or removing a workflow, update both branches and their README skill lists.
 
@@ -18,7 +18,7 @@ From the repository root, build the English ZIP from the committed contents of `
 
 ```bash
 mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.1.1-en.zip"
+archive="outputs/releases/patsnap-lifescience-0.2.0-en.zip"
 git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
   unzip -tq "$archive"
 ```

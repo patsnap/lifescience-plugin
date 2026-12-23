@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-deal-intelligence
+name: ls-deal-intelligence
 description: Use when the user asks about biopharma deals, licensing, M&A, strategic
   partnerships, co-development, deal terms, valuation, royalties, milestones, comparable
   deals, or industry deal trends.
@@ -46,7 +46,7 @@ Trigger when the query involves a specific deal or asks about deal activity: lic
 
 Typical prompts include: "what deals has X company done", "recent deals in ADC space", "what is a fair upfront for X", "comparable deals for X", "deal benchmarking for Y modality", "M&A activity in oncology", "licensing deal structure for X", "royalty rate for X", "milestone payment structure for X", "deal trends in rare disease", "what was the deal value for X", "how was X deal structured", "what are typical royalties for a Phase 2 asset", "who acquired X company", and "which companies are acquiring in X space".
 
-Do not use for company pipeline overview; use `patsnap-lifescience-company-profiling`. Use `patsnap-lifescience-pharmaceuticals-exploration` for drug characteristics.
+Do not use for company pipeline overview; use `ls-company-profiling`. Use `ls-pharmaceuticals-exploration` for drug characteristics.
 
 ---
 

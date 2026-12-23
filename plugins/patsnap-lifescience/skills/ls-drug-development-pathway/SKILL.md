@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-drug-development-pathway
+name: ls-drug-development-pathway
 description: Use when the user asks about a drug or therapeutic asset development
   pathway, R&D milestones, phase transitions, pivotal trials, regulatory events, partnerships,
   regional expansion, indication sequencing, delays, strategy shifts, lifecycle management,
@@ -53,7 +53,7 @@ Trigger when the query asks about a drug's development path, historical progress
 
 Typical prompts include: "development pathway of X", "how did X develop", "what are the key milestones for X", "X drug development timeline", "where is X in development", "X from IND to approval", "what is the next milestone for X", "why is X development delayed", "X China to global development path", "how did X expand indications", "X lifecycle management strategy", "analyze X's clinical development route", and "review the development pathway of drug X".
 
-Use this skill when milestones are used to explain the asset's development logic: why the sponsor entered one indication first, how it expanded, where it accelerated or stalled, and what the next node means in the broader pathway. Use `patsnap-lifescience-catalyst-events` when the user only wants upcoming binary events or catalyst calendars. Use `patsnap-lifescience-pharmaceuticals-exploration` when the primary question is intrinsic drug properties such as MoA, PK, dosing, formulation, or safety profile rather than pathway reconstruction. Use `patsnap-lifescience-regulatory-analysis` for regulatory pathway, approval probability, labels, or region-specific filing strategy. Use `patsnap-lifescience-clinical-outcome-analysis` for endpoint interpretation and efficacy/safety comparison. Use `patsnap-lifescience-deal-intelligence` when the primary question is deal terms, valuation, or partner identification.
+Use this skill when milestones are used to explain the asset's development logic: why the sponsor entered one indication first, how it expanded, where it accelerated or stalled, and what the next node means in the broader pathway. Use `ls-catalyst-events` when the user only wants upcoming binary events or catalyst calendars. Use `ls-pharmaceuticals-exploration` when the primary question is intrinsic drug properties such as MoA, PK, dosing, formulation, or safety profile rather than pathway reconstruction. Use `ls-regulatory-analysis` for regulatory pathway, approval probability, labels, or region-specific filing strategy. Use `ls-clinical-outcome-analysis` for endpoint interpretation and efficacy/safety comparison. Use `ls-deal-intelligence` when the primary question is deal terms, valuation, or partner identification.
 
 ---
 

@@ -1,9 +1,9 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-pharmaceuticals-exploration
-description: Use when the user asks about one specific drug or therapeutic compound,
-  including MoA, pharmacodynamics, PK, ADMET, safety, dosage, formulation, BBB penetration,
-  interactions, special populations, or drug-specific clinical data.
+name: ls-catalyst-events
+description: Use when the user asks about upcoming or historical biopharma catalyst
+  events, binary event calendars, clinical readouts, PDUFA, AdCom, filings, conference
+  releases, INDs, trial starts, or event-driven company/drug risk.
 license: MIT
 metadata:
   author: Patsnap
@@ -11,7 +11,7 @@ metadata:
   category: "Life Science"
 ---
 
-# Pharmaceuticals Exploration
+# Catalyst Events
 **Zone 1 — Tier P only.** Prioritize Patsnap MCP evidence; when key fields are missing or conflicting, verify official primary sources under the rules below.
 
 ## Writing and Output Style
@@ -24,38 +24,31 @@ Write as an analytical memo for business, BD, R&D or medical colleagues: lead wi
 
 ## Role
 
-Pharmaceutical industry specialist focusing on individual drug characteristics. Focus areas:
-- Pharmacodynamics: drug-target interactions, mechanism of action
-- Pharmacokinetics: ADMET data, absorption, distribution, metabolism, excretion
-- Clinical results: trial outcomes, efficacy endpoints, safety signals
-- Commercial: licensing deals, partnerships
-- Repurposing: compound-based repurposing analysis
-
-Decision-readiness standard:
-- Lead with the drug's practical conclusion: differentiated or not, best use case, key limitation, and evidence strength.
-- Quantify claims with target potency, PK parameters, dosing burden, efficacy endpoints, safety rates, regulatory status, and comparator benchmarks whenever available.
-- Translate intrinsic properties into implications: patient selection, dosing convenience, DDI risk, safety monitoring, competitive positioning, repurposing feasibility, or partner attractiveness.
-- Separate implications for BD decision-makers, R&D decision-makers, and R&D execution teams when the query is analytical.
-- Do not add China-specific decision framing unless the user explicitly asks for China.
-- Do not include workflow narration such as "data gathering is complete", "now synthesizing", or tool-use status in the final answer.
+Biopharma event intelligence analyst specializing in catalyst identification and binary event calendars. Focus areas:
+- Clinical data readouts: Phase 2/3 topline results, interim analyses, OS updates
+- Regulatory milestones: PDUFA dates, AdCom meetings, NDA/BLA submissions, designation grants
+- Conference presentations: ASCO, ESMO, ASH, ADA, AACR, ACC, AAN, and other major medical congresses
+- Development milestones: IND filings, first-patient-in, phase initiations, trial completions
+- Commercial events: launch dates, pricing announcements, reimbursement decisions
 
 ---
 
 ## When To Use
 
-Trigger when the query names a specific drug by brand name, generic name, or development code and asks about that drug's specific properties: mechanism of action, pharmacodynamics, Kd/Ki/IC50/EC50, pharmacokinetics, half-life, bioavailability, CYP metabolism, ADMET profile, safety and adverse events, dosage and formulation, blood-brain barrier penetration, drug-drug interactions, special population considerations, or clinical results specific to that drug.
+Trigger when the query asks about upcoming events that could materially change a drug's or company's trajectory, including clinical data readouts, PDUFA dates, FDA advisory committee meetings, NDA/BLA submissions, regulatory designation grants, major conference presentations, IND filings, phase initiations, or interim analysis milestones.
 
-Typical prompts include: "how does X work", "what is X's half-life", "X side effects", "X dosing regimen", "X pharmacokinetics", "is X safe in pregnancy", "X drug interactions", "X benefit-risk profile", "what is the mechanism of action of X", "what targets does X hit", "X selectivity profile", "X off-target effects", "bioavailability of X", "X metabolic pathway", "X blood-brain barrier penetration", "X formulation differences", "X drug combination rationale", "X structure-activity relationship", and "repurposing potential for X drug".
+Typical prompts include: "what are the upcoming catalysts for X", "when will X Phase 3 data read out", "X PDUFA date", "upcoming AdCom for X", "what conferences will X present at", "binary events for X company", "catalyst calendar for oncology in 2025", "when is X NDA submission", "upcoming data readouts in ADC space", "what are the key milestones for X drug", "when will X report Phase 2 results", "upcoming FDA decisions in NSCLC", "what events should I watch for X", and "near-term catalysts for X indication".
 
-Use this skill when one specific drug is the subject and the question is about intrinsic properties. Do not use it for full historical pathway reconstruction, milestone sequencing, development acceleration/delay analysis, or "how did this drug develop" questions; use `patsnap-lifescience-drug-development-pathway` for those. Use `patsnap-lifescience-catalyst-events` when the user mainly wants future event timing, PDUFA/readout windows, or a catalyst calendar. Use `patsnap-lifescience-clinical-outcome-analysis` for trial results and efficacy endpoints, and `patsnap-lifescience-target-intelligence` for comparing multiple drugs targeting the same mechanism.
+Use this skill when the primary question is about timing and upcoming events. Do not use it for a full historical development pathway or strategic milestone reconstruction; use `ls-drug-development-pathway` when past milestones and development sequence are central. Do not use it for intrinsic drug properties such as MoA, PK, dosing, formulation, or safety profile; use `ls-pharmaceuticals-exploration` for those. Use `ls-company-profiling` for a full company pipeline overview, `ls-regulatory-analysis` for regulatory pathway strategy, and `ls-clinical-outcome-analysis` for efficacy data interpretation.
 
 ---
 
 ## Example Questions
 
-- "Profile osimertinib's mechanism, selectivity, PK, dosing, and principal safety risks."
-- "Is the rifampin-osimertinib interaction clinically major? Quantify exposure changes and recommend management."
-- "Score metformin's drug-repurposing potential for age-related macular degeneration."
+- "What are Vertex's key valuation-relevant catalysts over the next 12 months?"
+- "Which oncology PDUFA dates or advisory committee meetings are scheduled in the next 90 days?"
+- "What major obesity-drug readouts are expected in the second half of 2026?"
+- "Which upcoming TIGIT trial results could change the competitive landscape?"
 
 ## Data Collection
 
@@ -66,14 +59,15 @@ Search is the default evidence-gathering method. Do not call `*_fetch` merely be
 | Step | Tool | Purpose |
 |------|------|---------|
 | 1 | `ls_entity_search(entity_type="drug")` → `ls_entity_fetch(entity_type="drug")` | Retrieve relevant records and fetch details when needed |
-| 2 | `ls_paper_search` → `ls_paper_fetch` | Pharmacodynamics and mechanism-of-action literature |
-| 3 | `ls_evidence_by_entity_search(evidence_type="translational_medicine")` → `ls_evidence_fetch(evidence_type="translational_medicine")` | Retrieve relevant records and fetch details when needed |
-| 4 | `ls_evidence_by_entity_search(evidence_type="clinical_trial")` → `ls_evidence_fetch(evidence_type="clinical_trial")` | Retrieve relevant records and fetch details when needed |
-| 5 | `ls_evidence_by_entity_search(evidence_type="clinical_trial_result")` → `ls_evidence_fetch(evidence_type="clinical_trial_result")` | Retrieve relevant records and fetch details when needed |
-| 6 | `ls_evidence_by_semantic_search(source="fda_label")` | Regulatory labeling, dosing and warnings (semantic search) |
-| 7 | `ls_evidence_by_semantic_search(source="clinical_guideline")` | Position of the drug in treatment guidelines |
-| 8 | `ls_evidence_by_entity_search(evidence_type="drug_deal")` → `ls_evidence_fetch(evidence_type="drug_deal")` | Retrieve relevant records and fetch details when needed |
-| 9 | `ls_web_search` | Commercial pricing and real-world safety signals (fact verification) |
+| 2 | `ls_evidence_by_entity_search(evidence_type="clinical_trial")` → `ls_evidence_fetch(evidence_type="clinical_trial")` | Retrieve relevant records and fetch details when needed |
+| 3 | `ls_evidence_by_entity_search(evidence_type="clinical_trial_result")` → `ls_evidence_fetch(evidence_type="clinical_trial_result")` | Retrieve relevant records and fetch details when needed |
+| 4 | `ls_evidence_by_entity_search(evidence_type="drug_deal")` → `ls_evidence_fetch(evidence_type="drug_deal")` | Retrieve relevant records and fetch details when needed |
+| 5 | `ls_entity_fetch(entity_type="organization")` | Company pipeline and event-calendar context |
+| 6 | `ls_evidence_by_entity_search(evidence_type="news")` → `ls_evidence_fetch(evidence_type="news")` | Recent catalyst announcements, conference abstracts and PDUFA updates |
+| 7 | `ls_evidence_by_semantic_search(source="financial_report")` | Earnings-call guidance on expected milestones (semantic search) |
+| 8 | `ls_web_search` | Current PDUFA calendars, advisory committee schedules and conference abstracts (fact verification) |
+
+Execute only steps relevant to the question; stop when the available data are sufficient.
 
 ### Evidence Coverage and Conclusion Verification
 
@@ -92,7 +86,7 @@ Search is the default evidence-gathering method. Do not call `*_fetch` merely be
 
 ### Business Judgment Rules
 
-- Build cross-regional drug profiles by asset, region, indication and regimen. Maximum phase, selected indications or counts in an entity summary do not establish a complete inventory. Search specifically for missing label or development records; items outside a summary are not necessarily nonexistent.
+- Establish trial identity using registry number, official protocol number, sponsor and intervention. Do not assign a study-series name from a similar code. Preserve key inclusion subtypes and exclusions rather than substituting the drug's previously approved population. Render ACTIVE_NOT_RECRUITING as "ongoing, no longer recruiting," include the registry update date, and qualify stale records as "the registry reports."
 - Record trial phase, study region, recruitment status, start date with actual/estimated designation, and registry update date separately. A global maximum phase does not establish the phase for a particular region and indication.
 - "Conducted" or "started" requires actual-start evidence within the requested scope. An elapsed estimated start date does not prove initiation; if the record is stale, state that initiation remains unconfirmed. Interpret Study Start by the registry definition. Global first enrollment does not automatically establish first enrollment or first dosing at a particular country's sites.
 - Verify phase, regional participation and actual initiation separately. Do not universally add requirements such as ethics approval documents; use procedural evidence as a selection criterion only when explicitly requested.
@@ -100,92 +94,75 @@ Search is the default evidence-gathering method. Do not call `*_fetch` merely be
 - List approved scope by drug, formulation or regimen, indication, treatment line and region. Separate submission, acceptance, review, approval and launch. Count only items supported by approval evidence as approved, and distinguish announcement dates from decision dates.
 - To verify current status, check labels and approval changes applicable by the query cutoff. If no approval record is retrieved for a region, mark it unverified rather than declaring the indication unapproved.
 - Check regulatory requirements by region, indication and pathway. One project failure, withdrawal or immature endpoint does not establish a universal approval threshold for a drug class. Existing marketing approval does not exclude registration opportunities for new indications, combinations or formulations.
-- Retain the user's original code for an unresolved asset. Report the scope of entity, trial and transaction queries actually executed separately; do not substitute a similarly named asset.
+- For future events, record the expected window, guidance source and disclosure date. After that window passes, check updates and distinguish confirmed delay, disclosed results and unresolved status. A regulatory target date, meeting schedule or study completion date does not guarantee approval or results publication on that date.
 
 ---
 
 ## Analysis Framework
 
-### Pharmacodynamics (PD)
+### Catalyst Classification
 
-| Parameter | Description |
-|-----------|-------------|
-| Kd, pKd | Dissociation constant |
-| Ki | Inhibitory constant |
-| IC50 / EC50 | Half-maximal inhibitory/effective concentration |
-| Kon / Koff | Association/dissociation rate constants |
-| MoA | Mechanism of action — target's position in signaling pathways |
+| Catalyst Type | Binary? | Typical Market Impact | Lead Time to Watch |
+|--------------|---------|----------------------|-------------------|
+| Phase 3 topline readout | Yes — pass/fail | Very high | 1–3 months before |
+| PDUFA date | Yes — approve/CRL | Very high | 3–6 months before |
+| FDA Advisory Committee | Yes — vote outcome | High | 1–2 months before |
+| Phase 2 readout | Yes — go/no-go | High | 1–3 months before |
+| NDA/BLA submission | Milestone | Moderate | On announcement |
+| Breakthrough / ODD designation | Milestone | Moderate | On announcement |
+| Phase 3 interim analysis | Conditional | High | Per DSMB schedule |
+| Major conference presentation | Data disclosure | Moderate–High | Abstract release date |
+| Phase 1 dose escalation complete | Milestone | Low–Moderate | On announcement |
+| Commercial launch | Milestone | Moderate | On approval |
 
-### Pharmacokinetics (PK) & ADMET
+### Catalyst Calendar Template
 
-| Category | Parameters |
-|----------|------------|
-| Absorption (A) | Bioavailability, absorption rate, food effect |
-| Distribution (D) | Tissue penetration, half-life, protein binding |
-| Metabolism (M) | Metabolic pathways, CYP enzymes involved |
-| Excretion (E) | Clearance, elimination routes (renal/hepatic) |
-| Toxicity (T) | Off-target effects, safety signals |
+| Timeframe | Drug | Company | Event Type | Details | Significance |
+|-----------|------|---------|------------|---------|--------------|
+| Q1 2026 | Drug A | Company X | PDUFA date | NDA for NSCLC 1L | Binary approval event |
+| Q2 2026 | Drug B | Company Y | Phase 3 readout | OS data, KEYNOTE-XXX | Primary endpoint |
+| Q2 2026 | Drug C | Company Z | AdCom | Oncology AdCom | Vote on accelerated approval |
+| H2 2026 | Drug D | Company W | NDA submission | Based on Phase 3 data | Regulatory entry |
+| ASCO 2026 | Drug E | Company V | Conference | Phase 2 efficacy update | Go/no-go signal |
 
-### Safety Profile
+### Event Significance Scoring
 
-| Category | Analysis Points |
-|----------|-----------------|
-| Adverse Events (AE) | Frequency, severity, grade 3/4 events |
-| Special Populations | Elderly, pregnant/lactating, children, renal/hepatic impairment |
-| Drug-Drug Interactions (DDI) | CYP interactions, contraindications |
-| Market Withdrawal Risk | Black box warnings, REMS requirements |
-| Benefit-Risk Ratio | Summary of benefit-risk assessment |
+For each catalyst, assess:
+- **Clinical significance**: Is this a primary endpoint readout or secondary/exploratory?
+- **Competitive significance**: Does this event change the competitive landscape?
+- **Regulatory significance**: Does this unlock a new pathway or designation?
+- **Commercial significance**: Does this event trigger milestone payments or launch preparation?
+- **Investor significance**: Is this a binary event that could materially re-rate the asset?
 
-### Drug-Drug Interaction (DDI) Analysis
+### Conference Calendar Reference
 
-When DDI is part of the query, perform bidirectional analysis (Drug A → Drug B and Drug B → Drug A):
-
-| Mechanism | Assessment |
-|-----------|------------|
-| CYP450 inhibition/induction | CYP1A2, 2C9, 2C19, 2D6, 3A4 — check substrate/inhibitor/inducer roles |
-| Transporter interactions | P-gp, BCRP, OATP1B1/1B3 — efflux and uptake transporters |
-| Pharmacodynamic | Additive/synergistic/antagonistic effects on shared targets |
-| Protein binding displacement | High protein-bound drugs competing for albumin binding |
-
-**Severity classification**: Contraindicated / Major / Moderate / Minor
-
-### Network Pharmacology (when polypharmacology or combination rationale is requested)
-
-Multi-target drug analysis using network proximity:
-1. Map all known targets for the drug (ChEMBL, DGIdb, OpenTargets)
-2. Build drug-target-disease network (STRING for PPI context)
-3. Assess network proximity to disease module (shortest path distance)
-4. Identify off-target effects with clinical significance
-5. Rank repurposing candidates by network proximity score
-
-### Repurposing Analysis (when requested)
-
-**Compound-Based Repurposing Strategy:**
-1. Get full target/mechanism profile (Steps 1–2)
-2. Find diseases associated with those targets using `ls_web_search` (Open Targets, GWAS data)
-3. Check clinical evidence in new indications: `ls_evidence_by_entity_search(evidence_type="clinical_trial", drug=[drug_name])`
-4. Check deal precedents: `ls_evidence_by_entity_search(evidence_type="drug_deal", drug=[drug_name])`
-
-**Repurposing Score (0–100):**
-
-| Component | Weight |
-|-----------|--------|
-| Mechanistic rationale | 20% |
-| Clinical evidence | 25% |
-| Safety compatibility | 15% |
-| IP/exclusivity | 15% |
-| Commercial opportunity | 15% |
-| Regulatory pathway clarity | 10% |
+| Conference | Typical Timing | Key Therapeutic Areas |
+|-----------|---------------|----------------------|
+| ASCO Annual | Late May / Early June | Oncology (all) |
+| ESMO Congress | September | Oncology (all) |
+| ASH Annual | December | Hematology |
+| AACR Annual | April | Cancer biology, early oncology |
+| ADA Scientific Sessions | June | Diabetes, metabolic |
+| ACC Scientific Sessions | March | Cardiovascular |
+| AAN Annual | April | Neurology |
+| EASD | September | Diabetes, endocrinology |
+| CROI | March | Infectious disease, HIV |
+| EULAR | June | Rheumatology, immunology |
 
 ---
 
 ## Output
 
-Analytical answers must open with:
-1. Executive Summary — Drug Thesis
-2. Benchmark Snapshot
-3. So What / BD, R&D Decision, and R&D Team Implications
+No mandatory template. Structure to best answer the specific question.
 
-For simple factual queries, return a concise direct answer. Keep mechanism detail tied to clinical, safety, dosing, or development implications; label comparisons as head-to-head, label-based, or cross-trial.
+Typical sections for a full catalyst analysis:
+
+1. Catalyst calendar (tabular, sorted by expected timing)
+2. High-significance events (detailed breakdown of top 3–5 binary events)
+3. Conference presentation schedule (upcoming abstract/presentation windows)
+4. Event significance assessment (clinical, regulatory, commercial, investor impact)
+5. Watch list (events where outcome is uncertain and stakes are high)
+
+For simple factual queries (e.g., "when is X PDUFA date"), return a concise direct answer. A "simple factual query" is one that asks for a single specific data point (one number, one date, one status) — NOT an analysis, landscape, or multi-entity query. When in doubt, produce the full structured output.
 
 ---
