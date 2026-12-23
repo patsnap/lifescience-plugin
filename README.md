@@ -23,27 +23,29 @@
 
 | 功能 | 技能 ID |
 | --- | --- |
-| 生物标志物分析 | `patsnap-lifescience-biomarker-analysis-zhcn` |
-| 医药催化事件追踪 | `patsnap-lifescience-catalyst-events-zhcn` |
-| 临床结果分析 | `patsnap-lifescience-clinical-outcome-analysis-zhcn` |
-| 医药企业画像 | `patsnap-lifescience-company-profiling-zhcn` |
-| 医药交易分析 | `patsnap-lifescience-deal-intelligence-zhcn` |
-| 疾病调研 | `patsnap-lifescience-disease-investigation-zhcn` |
-| 药物研发路径分析 | `patsnap-lifescience-drug-development-pathway-zhcn` |
-| 医药专利情报 | `patsnap-lifescience-patent-intelligence-zhcn` |
-| 药物信息调研 | `patsnap-lifescience-pharmaceuticals-exploration-zhcn` |
-| 药品监管分析 | `patsnap-lifescience-regulatory-analysis-zhcn` |
-| 靶点情报 | `patsnap-lifescience-target-intelligence-zhcn` |
-| 化学结构分析报告 | `patsnap-lifescience-structure-report-zhcn` |
-| 序列分析报告 | `patsnap-lifescience-sequence-report-zhcn` |
+| 生物标志物分析 | `ls-biomarker-analysis-zhcn` |
+| 医药催化事件追踪 | `ls-catalyst-events-zhcn` |
+| 临床结果分析 | `ls-clinical-outcome-analysis-zhcn` |
+| 医药企业画像 | `ls-company-profiling-zhcn` |
+| 医药交易分析 | `ls-deal-intelligence-zhcn` |
+| 疾病调研 | `ls-disease-investigation-zhcn` |
+| 药物研发路径分析 | `ls-drug-development-pathway-zhcn` |
+| 医药专利情报 | `ls-patent-intelligence-zhcn` |
+| 药物信息调研 | `ls-pharmaceuticals-exploration-zhcn` |
+| 药品监管分析 | `ls-regulatory-analysis-zhcn` |
+| 靶点情报 | `ls-target-intelligence-zhcn` |
+| 化学结构分析报告 | `ls-structure-report-zhcn` |
+| 序列分析报告 | `ls-sequence-report-zhcn` |
 
 ## 本地安装
 
 `release-cn` 分支提供中文版。默认分支[`main`](https://github.com/patsnap/lifescience-plugin/tree/main)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
-当前版本为 `0.1.1`。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
+当前版本为 `0.2.0`。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
 
 在仓库根目录执行 `git switch release-cn`，再运行下列对应客户端的命令。桌面客户端添加市场时，使用 `pwd` 输出的绝对路径作为来源。若客户端要求填写 Git ref，使用 `release-cn`。
+
+从旧版升级时，请按[技能名称对照表](CHANGELOG.md)更新提示词和自动化任务中的技能名。
 
 ### Codex
 
@@ -86,7 +88,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 新建会话并发送以下问题。
 
-> 请使用 `patsnap-lifescience-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的靶点和作用机制，并注明智慧芽药物记录 ID。
+> 请使用 `ls-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的靶点和作用机制，并注明智慧芽药物记录 ID。
 
 确认助手成功调用了智慧芽生命科学 MCP，且返回的药物记录包含帕博利珠单抗（Pembrolizumab）及其靶点 PD-1。
 

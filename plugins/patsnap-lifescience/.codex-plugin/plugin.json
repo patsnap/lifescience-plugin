@@ -1,6 +1,6 @@
 {
   "name": "patsnap-lifescience-plugin",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "为生物医药研发与商业决策提供专业情报。支持药物与靶点评估、研发管线与竞争格局分析、临床试验解读、商业交易研究及专利分析，结合化学结构和生物序列检索，提供可追溯的研究证据。",
   "author": {
     "name": "Patsnap"

@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-patent-intelligence-zhcn
+name: ls-patent-intelligence-zhcn
 description: |
   用于当用户询问生物医药专利格局、IP 风险、FTO、到期时间、专利悬崖、排他期、仿制药或生物类似药进入风险、诉讼、专利策略、技术护城河或技术演进时。
 license: MIT

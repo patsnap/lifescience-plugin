@@ -2,7 +2,7 @@
 
 ## 更新技能
 
-从 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/main/life-sciences) 更新 `plugins/patsnap-lifescience/skills/`。保留技能原文、目录名称及版权声明。若上游增加模板、参考资料或脚本，按技能目录原有路径随包分发。
+从 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/main/life-sciences) 更新 `plugins/patsnap-lifescience/skills/`。技能目录、`name` 字段和技能间引用统一使用 `ls-` 前缀，保留 `-zhcn` 后缀、其余原文及版权声明。若上游增加模板、参考资料或脚本，按技能目录原有路径随包分发。
 
 `release-cn` 发布中文 `-zhcn` 技能，`main` 发布对应英文技能。技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时更新两个分支和各自的 README 技能列表。
 
@@ -18,7 +18,7 @@
 
 ```bash
 mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.1.1-cn.zip"
+archive="outputs/releases/patsnap-lifescience-0.2.0-cn.zip"
 git archive --format=zip --output="$archive" release-cn:plugins/patsnap-lifescience &&
   unzip -tq "$archive"
 ```

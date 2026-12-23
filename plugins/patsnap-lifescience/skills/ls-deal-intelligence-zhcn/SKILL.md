@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: patsnap-lifescience-deal-intelligence-zhcn
+name: ls-deal-intelligence-zhcn
 description: |
   用于当用户询问生物医药交易、许可、并购、战略合作、共同开发、交易条款、估值、版税、里程碑、可比交易或行业交易趋势时。
 license: MIT
