@@ -2,7 +2,7 @@
   "mcpServers": {
     "patsnap-life-sciences": {
       "type": "http",
-      "url": "https://connect.zhihuiya.com/332d1f/logic-mcp"
+      "url": "https://connect.patsnap.com/332d1f/logic-mcp"
     }
   }
 }

@@ -2,15 +2,15 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "patsnap-lifescience-plugin",
   "version": "0.1.1",
-  "description": "为生物医药研发与商业决策提供专业情报。支持药物与靶点评估、研发管线与竞争格局分析、临床试验解读、商业交易研究及专利分析，结合化学结构和生物序列检索，提供可追溯的研究证据。",
+  "description": "Biopharma intelligence for R&D and business decisions. Evaluate drugs and targets, analyze pipelines and competitive landscapes, assess clinical outcomes, and investigate deals and patents. Connect scientific and commercial evidence with chemical structure and biological sequence analysis, with traceable sources.",
   "author": {
     "name": "Patsnap"
   },
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "智慧芽生命科学",
-        "shortDescription": "药物研发、竞争情报与专利分析",
+        "displayName": "Patsnap Life Sciences",
+        "shortDescription": "Drug discovery, competitive intelligence, and patent analysis",
         "developerName": "Patsnap",
         "category": "Productivity"
       }

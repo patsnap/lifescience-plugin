@@ -1,31 +1,31 @@
-# 技能维护说明
+# Skill maintenance
 
-## 更新技能
+## Update skills
 
-从 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/main/life-sciences) 更新 `plugins/patsnap-lifescience/skills/`。保留技能原文、目录名称及版权声明。若上游增加模板、参考资料或脚本，按技能目录原有路径随包分发。
+Update `plugins/patsnap-lifescience/skills/` from the [patsnap/skills life-sciences directory](https://github.com/patsnap/skills/tree/main/life-sciences). Preserve the skill text, directory names, and copyright notices. If an upstream skill adds templates, references, or scripts, package them at their original paths inside the skill directory.
 
-`main` 发布中文 `-zhcn` 技能，`release-en` 发布对应英文技能。技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时更新两个分支和各自的 README 技能列表。
+`main` ships the English skills. `release-cn` ships the corresponding `-zhcn` skills. A skill directory name must match the `name` in its `SKILL.md`. When adding, renaming, or removing a workflow, update both branches and their README skill lists.
 
-## 清单与服务
+## Manifests and MCP service
 
-- 插件根目录的 `plugin.json` 和 `mcp.json` 用于 Agent Plugins 1.0。三份兼容清单共享 `./skills/` 和 `./.mcp.json`。
-- `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置均使用服务名 `patsnap-life-sciences`，并保持地址一致。凭据由客户端管理。
-- 三份市场清单登记同一个插件 ID 和插件目录。两个分支共享插件 ID、市场 ID 和版本。`main` 使用 CN MCP 地址，`release-en` 使用 US MCP 地址。发布时同步更新两条分支的四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
+- The root `plugin.json` and `mcp.json` use Agent Plugins 1.0. The three compatibility manifests share `./skills/` and `./.mcp.json`.
+- `mcp.json` uses the `streamable-http` transport and `.mcp.json` uses `http`. Both files use the service name `patsnap-life-sciences` and must point to the same URL. The client manages credentials.
+- The marketplace manifests reference the same plugin ID and directory. Both branches share the plugin ID, marketplace ID, and version. `release-cn` uses the CN MCP endpoint and `main` uses the US MCP endpoint. Update the version in all four plugin manifests, the WorkBuddy / CodeBuddy marketplace entry, and the README on each branch.
 
-## 构建 ZIP
+## Build a ZIP archive
 
-在仓库根目录从 `main` 的已提交内容构建中文版 ZIP。
+From the repository root, build the English ZIP from the committed contents of `main`.
 
 ```bash
 mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.1.1-cn.zip"
+archive="outputs/releases/patsnap-lifescience-0.1.1-en.zip"
 git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
   unzip -tq "$archive"
 ```
 
-ZIP 根目录包含插件清单、MCP 配置和 `skills/`，可直接用于支持插件 ZIP 上传的客户端。
+The archive root contains the plugin manifests, the MCP configuration, and `skills/`. Upload it directly in clients that support plugin ZIP installation.
 
-## 发布检查
+## Release checks
 
 ```bash
 claude plugin validate .claude-plugin/marketplace.json
@@ -34,4 +34,4 @@ codebuddy plugin validate .codebuddy-plugin/marketplace.json
 codebuddy plugin validate plugins/patsnap-lifescience/.codebuddy-plugin/plugin.json
 ```
 
-在目标客户端添加市场，检查插件版本与技能列表。构建并校验 ZIP，再用已授权的 智慧芽生命科学 MCP验证一条药物查询。
+Add the marketplace in the target client and check the plugin version and skill list. Build and check the ZIP, then run one drug query through the authorized Patsnap Life Sciences MCP.
