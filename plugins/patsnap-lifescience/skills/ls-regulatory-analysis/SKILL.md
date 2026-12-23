@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-regulatory-analysis
 description: >-
   Use when checking approval status or planning a regulatory path. Compare pathways,

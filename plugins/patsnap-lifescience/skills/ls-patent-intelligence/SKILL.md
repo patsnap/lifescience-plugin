@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-patent-intelligence
 description: >-
   Use when reviewing drug patents, expiry or generic entry risk. Map the patent landscape,

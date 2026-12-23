@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-target-intelligence
 description: >-
   Use when assessing a drug target or comparing the programs around it. Review its biology,

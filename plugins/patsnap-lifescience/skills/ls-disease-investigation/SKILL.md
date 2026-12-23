@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-disease-investigation
 description: >-
   Use when researching a disease or indication. Cover its mechanisms, subtypes, diagnosis,

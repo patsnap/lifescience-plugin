@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-catalyst-events
 description: >-
   Use when tracking upcoming readouts, PDUFA dates and filings. List dated events such as

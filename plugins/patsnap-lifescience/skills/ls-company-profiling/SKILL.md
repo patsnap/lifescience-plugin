@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-company-profiling
 description: >-
   Use when researching a pharma or biotech company. Profile its pipeline, platforms,

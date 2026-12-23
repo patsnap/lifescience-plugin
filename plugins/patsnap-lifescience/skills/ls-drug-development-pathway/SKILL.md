@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-drug-development-pathway
 description: >-
   Use when tracing how a drug reached its current stage. Build a dated timeline of trials,

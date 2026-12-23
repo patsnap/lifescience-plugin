@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-biomarker-analysis
 description: >-
   Use when evaluating a biomarker for patient selection or treatment response. Cover its

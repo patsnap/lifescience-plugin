@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-deal-intelligence
 description: >-
   Use when benchmarking biopharma licensing or M&A deals. Compare upfront payments,

@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-clinical-outcome-analysis
 description: >-
   Use when comparing clinical trial results across drugs or therapies. Set out efficacy and

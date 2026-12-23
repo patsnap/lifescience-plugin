@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-pharmaceuticals-exploration
 description: >-
   Use when profiling one specific drug. Cover its mechanism, pharmacodynamics, PK, ADMET,
