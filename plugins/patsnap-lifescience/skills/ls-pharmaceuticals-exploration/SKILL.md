@@ -4,7 +4,7 @@ name: ls-pharmaceuticals-exploration
 description: Use when the user asks about one specific drug or therapeutic compound,
   including MoA, pharmacodynamics, PK, ADMET, safety, dosage, formulation, BBB penetration,
   interactions, special populations, or drug-specific clinical data.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

@@ -4,7 +4,7 @@ name: ls-clinical-outcome-analysis
 description: Use when the user asks about clinical trial outcomes, efficacy endpoints,
   safety endpoints, subgroup results, comparative clinical evidence, treatment competition,
   or clinical evidence chains for drugs or therapies.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

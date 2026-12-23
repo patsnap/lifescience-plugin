@@ -4,7 +4,7 @@ name: ls-company-profiling
 description: Use when the user names a pharmaceutical or biotech company as the primary
   subject and asks about pipeline, deals, M&A, strategy, therapeutic focus, platforms,
   financing, catalysts, or competitive position.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

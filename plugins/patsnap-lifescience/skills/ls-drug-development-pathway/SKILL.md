@@ -5,7 +5,7 @@ description: Use when the user asks about a drug or therapeutic asset developmen
   pathway, R&D milestones, phase transitions, pivotal trials, regulatory events, partnerships,
   regional expansion, indication sequencing, delays, strategy shifts, lifecycle management,
   or future milestones.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

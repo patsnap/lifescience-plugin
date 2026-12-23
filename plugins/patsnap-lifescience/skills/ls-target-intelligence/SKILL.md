@@ -4,7 +4,7 @@ name: ls-target-intelligence
 description: Use when the user asks about a biomedical target as the primary subject,
   including biology, druggability, indication fit, modality options, competitive pipeline,
   clinical progress, deals, or white-space opportunities.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

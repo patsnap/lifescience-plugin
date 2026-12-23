@@ -4,7 +4,7 @@ name: ls-regulatory-analysis
 description: Use when the user asks about regulatory pathways, approval strategy,
   approval status, designations, submissions, PDUFA, review timelines, clinical holds,
   labels, warnings, REMS, or regional regulatory strategy for drugs or indications.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

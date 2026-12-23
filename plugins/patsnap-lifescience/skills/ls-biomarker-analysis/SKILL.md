@@ -4,7 +4,7 @@ name: ls-biomarker-analysis
 description: Use when the user asks about biomarkers, genetic alterations, companion
   diagnostics, testing methods, clinical significance, treatment-response prediction,
   biomarker-defined populations, or precision-medicine evidence.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

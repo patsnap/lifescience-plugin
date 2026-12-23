@@ -4,7 +4,7 @@ name: ls-deal-intelligence
 description: Use when the user asks about biopharma deals, licensing, M&A, strategic
   partnerships, co-development, deal terms, valuation, royalties, milestones, comparable
   deals, or industry deal trends.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

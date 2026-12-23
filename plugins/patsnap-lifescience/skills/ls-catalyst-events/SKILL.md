@@ -4,7 +4,7 @@ name: ls-catalyst-events
 description: Use when the user asks about upcoming or historical biopharma catalyst
   events, binary event calendars, clinical readouts, PDUFA, AdCom, filings, conference
   releases, INDs, trial starts, or event-driven company/drug risk.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

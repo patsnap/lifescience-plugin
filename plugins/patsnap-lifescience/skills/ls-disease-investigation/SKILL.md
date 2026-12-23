@@ -4,7 +4,7 @@ name: ls-disease-investigation
 description: Use when the user asks about a disease or indication, including pathophysiology,
   molecular mechanisms, standard of care, guidelines, unmet need, subtypes, diagnosis,
   or emerging therapies.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0

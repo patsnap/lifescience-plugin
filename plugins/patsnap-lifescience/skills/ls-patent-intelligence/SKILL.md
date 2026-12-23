@@ -4,7 +4,7 @@ name: ls-patent-intelligence
 description: Use when the user asks about biopharma patent landscapes, IP risk, FTO,
   expiration, patent cliffs, exclusivity, generic or biosimilar entry risk, litigation,
   patent strategy, technical moat, or technology evolution.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: 1.0.0
