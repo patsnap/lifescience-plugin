@@ -163,11 +163,11 @@ Start with a simple question or explore a complete research workflow. The exampl
 
 ### Research workflows
 
-These examples were prepared on December 23, 2026 using the English skill files and Patsnap data. Key figures were checked against public sources. The workflows ran directly from the skill files, outside an installed plugin. Your results may differ.
+The summaries below highlight selected findings and limitations. They omit the recommendations requested in the prompts. The analyses were prepared on December 23, 2026 using the English skill files and Patsnap data. Key figures were checked against public sources. The workflows ran directly from the skill files, outside an installed plugin. Your results may differ.
 
 #### Drug target research: Lipoprotein(a)
 
-> What is the latest clinical evidence on Lp(a)-lowering therapies? Cover which drugs are in development and how far along they are, how they work, and what the reported trial results show.
+> Our portfolio committee meets Thursday on whether to start an Lp(a)-lowering programme. Write a short target assessment memo: the case for the target, who is already in the clinic and how their approaches differ, what the recent Phase 3 outcome means, where there is still room, and your go / no-go view.
 
 <p align="center">
   <a href="assets/example-target.png"><img src="assets/example-target.png" alt="Lp(a) report summary: four Phase 3 drugs, and pelacarsen results showing lower Lp(a) but similar cardiovascular event rates" width="880"></a>
@@ -186,7 +186,7 @@ At 12 months, Lp(a) levels were lower with pelacarsen (64.4 vs 233.4 nmol/L with
 
 #### Clinical trial comparison: Orforglipron vs. oral semaglutide
 
-> How do orforglipron and oral semaglutide compare on efficacy and safety in type 2 diabetes? Use head-to-head data where it exists.
+> We're designing a Phase 3 trial for an oral GLP-1 in type 2 diabetes. Build an evidence table comparing orforglipron and oral semaglutide: trial design, comparator, endpoints, efficacy and safety. Use head-to-head data where it exists, then tell us what it means for our comparator and endpoints.
 
 <p align="center">
   <a href="assets/example-evidence.png"><img src="assets/example-evidence.png" alt="Oral GLP-1 report summary: ACHIEVE-3 trial design, HbA1c and weight reductions, and discontinuation due to adverse events" width="880"></a>
@@ -205,7 +205,7 @@ In the only head-to-head trial found, orforglipron lowered HbA1c and body weight
 
 #### Competitive landscape and licensing: PD-1 x VEGF bispecific antibodies
 
-> What does the PD-1 x VEGF bispecific antibody landscape look like? Cover the leading drugs and their partners, how the licensing deals compare, and the main risks.
+> I'm meeting a biotech next week about its Phase 2 PD-1 x VEGF bispecific. We'd want rights outside China. Prepare a two-page partnering brief: who else is in this class and how far along, what similar deals were worth, the main risks, and what I should ask.
 
 <p align="center">
   <a href="assets/example-partnering.png"><img src="assets/example-partnering.png" alt="PD-1 x VEGF report summary: four leading drugs and partners, upfront and total deal values, and the FDA concern about China data" width="880"></a>

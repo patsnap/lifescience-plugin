@@ -4,13 +4,13 @@ This repository distributes the `patsnap-lifescience-plugin` plugin through the 
 
 ## Install and check access
 
-Follow the [client installation steps](README.md#local-installation) for the selected edition. Enable the plugin and connect `patsnap-life-sciences` through the client. Keep credentials in the client. Never ask for tokens or API keys in chat.
+Follow the [client installation steps](README.md#installation) for the selected edition. Enable the plugin and connect `patsnap-life-sciences` through the client. Keep credentials in the client. Never ask for tokens or API keys in chat.
 
-In a new session, check that the requested skill is available. To [verify data access](README.md#verify-data-access), use the public example in the README and report the actual result. Seeing a skill in the client does not establish data access.
+In a new session, check that the requested skill is available. To [verify data access](README.md#check-that-it-works), use the public example in the README and report the actual result. Seeing a skill in the client does not establish data access.
 
 ## Choose a workflow
 
-For a single record, use the relevant read-only MCP tool. For an analysis, consult the [skill list](README.md#skills) and read the selected skill's `SKILL.md` before starting. Follow its evidence requirements and confirmation steps.
+For a single record, use the relevant read-only MCP tool. For an analysis, consult the [skill list](README.md#research-skills) and read the selected skill's `SKILL.md` before starting. Follow its evidence requirements and confirmation steps.
 
 - Use `ls-target-intelligence` to assess a target and `ls-pharmaceuticals-exploration` to profile a drug.
 - Use `ls-clinical-outcome-analysis` to compare trial results and `ls-biomarker-analysis` for biomarker evidence.
