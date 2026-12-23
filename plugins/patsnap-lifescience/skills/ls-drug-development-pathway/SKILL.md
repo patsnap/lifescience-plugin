@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: ls-drug-development-pathway-zhcn
+name: ls-drug-development-pathway
 description: |
   用于当用户询问药物或治疗资产的开发路径、研发里程碑、阶段推进、关键试验、监管事件、合作变化、地域拓展、适应症排序、延误、策略转向、生命周期管理或后续节点时。
 license: MIT

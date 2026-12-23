@@ -1,6 +1,6 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
-name: ls-clinical-outcome-analysis-zhcn
+name: ls-clinical-outcome-analysis
 description: |
   用于当用户询问药物或疗法的临床试验结果、疗效终点、安全性终点、亚组数据、比较临床证据、治疗竞争或临床证据链时。
 license: MIT
@@ -48,7 +48,7 @@ metadata:
 
 典型问题包括：“X 的试验结果如何”“X vs Y 疗效比较”“X 在 Y 适应症的 ORR 是多少”“X III 期结果”“X 试验安全性数据”“X 是否改善 OS”“X 的亚组分析”“PD-1 抑制剂在 NSCLC 的竞争临床格局”。
 
-药物内在属性用 `ls-pharmaceuticals-exploration-zhcn`；获批状态或监管路径用 `ls-regulatory-analysis-zhcn`。
+药物内在属性用 `ls-pharmaceuticals-exploration`；获批状态或监管路径用 `ls-regulatory-analysis`。
 
 ---
 

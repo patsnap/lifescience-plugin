@@ -23,19 +23,19 @@
 
 | 功能 | 技能 ID |
 | --- | --- |
-| 生物标志物分析 | `ls-biomarker-analysis-zhcn` |
-| 医药催化事件追踪 | `ls-catalyst-events-zhcn` |
-| 临床结果分析 | `ls-clinical-outcome-analysis-zhcn` |
-| 医药企业画像 | `ls-company-profiling-zhcn` |
-| 医药交易分析 | `ls-deal-intelligence-zhcn` |
-| 疾病调研 | `ls-disease-investigation-zhcn` |
-| 药物研发路径分析 | `ls-drug-development-pathway-zhcn` |
-| 医药专利情报 | `ls-patent-intelligence-zhcn` |
-| 药物信息调研 | `ls-pharmaceuticals-exploration-zhcn` |
-| 药品监管分析 | `ls-regulatory-analysis-zhcn` |
-| 靶点情报 | `ls-target-intelligence-zhcn` |
-| 化学结构分析报告 | `ls-structure-report-zhcn` |
-| 序列分析报告 | `ls-sequence-report-zhcn` |
+| 生物标志物分析 | `ls-biomarker-analysis` |
+| 医药催化事件追踪 | `ls-catalyst-events` |
+| 临床结果分析 | `ls-clinical-outcome-analysis` |
+| 医药企业画像 | `ls-company-profiling` |
+| 医药交易分析 | `ls-deal-intelligence` |
+| 疾病调研 | `ls-disease-investigation` |
+| 药物研发路径分析 | `ls-drug-development-pathway` |
+| 医药专利情报 | `ls-patent-intelligence` |
+| 药物信息调研 | `ls-pharmaceuticals-exploration` |
+| 药品监管分析 | `ls-regulatory-analysis` |
+| 靶点情报 | `ls-target-intelligence` |
+| 化学结构分析报告 | `ls-structure-report` |
+| 序列分析报告 | `ls-sequence-report` |
 
 ## 本地安装
 
@@ -88,7 +88,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 新建会话并发送以下问题。
 
-> 请使用 `ls-pharmaceuticals-exploration-zhcn` 查询帕博利珠单抗的靶点和作用机制，并注明智慧芽药物记录 ID。
+> 请使用 `ls-pharmaceuticals-exploration` 查询帕博利珠单抗的靶点和作用机制，并注明智慧芽药物记录 ID。
 
 确认助手成功调用了智慧芽生命科学 MCP，且返回的药物记录包含帕博利珠单抗（Pembrolizumab）及其靶点 PD-1。
 
