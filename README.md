@@ -39,11 +39,11 @@
 
 ## 本地安装
 
-默认分支 `main` 提供中文版。[`release-en` 分支](https://github.com/patsnap/lifescience-plugin/tree/release-en)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
+`release-cn` 分支提供中文版。默认分支[`main`](https://github.com/patsnap/lifescience-plugin/tree/main)提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
 当前版本为 `0.1.1`。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
 
-在仓库根目录执行 `git switch main`，再运行下列对应客户端的命令。桌面客户端添加市场时，使用 `pwd` 输出的绝对路径作为来源。若客户端要求填写 Git ref，使用 `main`。
+在仓库根目录执行 `git switch release-cn`，再运行下列对应客户端的命令。桌面客户端添加市场时，使用 `pwd` 输出的绝对路径作为来源。若客户端要求填写 Git ref，使用 `release-cn`。
 
 ### Codex
 

@@ -4,22 +4,22 @@
 
 从 [patsnap/skills 的 life-sciences 目录](https://github.com/patsnap/skills/tree/main/life-sciences) 更新 `plugins/patsnap-lifescience/skills/`。保留技能原文、目录名称及版权声明。若上游增加模板、参考资料或脚本，按技能目录原有路径随包分发。
 
-`main` 发布中文 `-zhcn` 技能，`release-en` 发布对应英文技能。技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时更新两个分支和各自的 README 技能列表。
+`release-cn` 发布中文 `-zhcn` 技能，`main` 发布对应英文技能。技能目录名应与 `SKILL.md` 的 `name` 一致。新增、重命名或删除工作流时，同时更新两个分支和各自的 README 技能列表。
 
 ## 清单与服务
 
 - 插件根目录的 `plugin.json` 和 `mcp.json` 用于 Agent Plugins 1.0。三份兼容清单共享 `./skills/` 和 `./.mcp.json`。
 - `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置均使用服务名 `patsnap-life-sciences`，并保持地址一致。凭据由客户端管理。
-- 三份市场清单登记同一个插件 ID 和插件目录。两个分支共享插件 ID、市场 ID 和版本。`main` 使用 CN MCP 地址，`release-en` 使用 US MCP 地址。发布时同步更新两条分支的四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
+- 三份市场清单登记同一个插件 ID 和插件目录。两个分支共享插件 ID、市场 ID 和版本。`release-cn` 使用 CN MCP 地址，`main` 使用 US MCP 地址。发布时同步更新两条分支的四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
 
 ## 构建 ZIP
 
-在仓库根目录从 `main` 的已提交内容构建中文版 ZIP。
+在仓库根目录从 `release-cn` 的已提交内容构建中文版 ZIP。
 
 ```bash
 mkdir -p outputs/releases
 archive="outputs/releases/patsnap-lifescience-0.1.1-cn.zip"
-git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
+git archive --format=zip --output="$archive" release-cn:plugins/patsnap-lifescience &&
   unzip -tq "$archive"
 ```
 
