@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" alt="Patsnap" height="48">
+  </picture>
+</p>
+
 # Patsnap Life Sciences
 
 Patsnap Life Sciences brings 13 research skills to biopharma R&D, strategy, business development, and intellectual property teams. Start with a drug, target, or company to compare pipelines, evaluate partnerships, and trace findings to trial records, publications, patents, and deal announcements.

@@ -11,6 +11,7 @@ Update `plugins/patsnap-lifescience/skills/` from the [patsnap/skills life-scien
 - The root `plugin.json` and `mcp.json` use Agent Plugins 1.0. The three compatibility manifests share `./skills/` and `./.mcp.json`.
 - `mcp.json` uses the `streamable-http` transport and `.mcp.json` uses `http`. Both files use the service name `patsnap-life-sciences` and must point to the same URL. The client manages credentials.
 - The marketplace manifests reference the same plugin ID and directory. Both branches share the plugin ID, marketplace ID, and version. `release-cn` uses the CN MCP endpoint and `main` uses the US MCP endpoint. Update the version in all four plugin manifests, the WorkBuddy / CodeBuddy marketplace entry, and the README on each branch.
+- On release, match `X-Patsnap-Plugin-Id` and `X-Patsnap-Plugin-Version` in both MCP files to the plugin manifest’s `name` and `version`.
 
 ## Build a ZIP archive
 

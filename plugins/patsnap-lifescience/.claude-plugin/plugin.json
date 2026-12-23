@@ -1,10 +1,40 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.2.0",
-  "description": "Biopharma intelligence for R&D and business decisions. Evaluate drugs and targets, analyze pipelines and competitive landscapes, assess clinical outcomes, and investigate deals and patents. Connect scientific and commercial evidence with chemical structure and biological sequence analysis, with traceable sources.",
+  "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences.",
   "author": {
     "name": "Patsnap"
   },
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "homepage": "https://open.patsnap.com/?from=github",
+  "repository": "https://github.com/patsnap/lifescience-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Patsnap",
+    "life sciences",
+    "drug discovery",
+    "drug pipeline",
+    "target intelligence",
+    "druggability",
+    "clinical trials",
+    "clinical trial results",
+    "biomarker",
+    "drug development milestones",
+    "regulatory intelligence",
+    "FDA approval",
+    "PDUFA",
+    "drug patent expiry",
+    "biotech company profile",
+    "licensing deals",
+    "pharma M&A",
+    "competitive intelligence",
+    "pharmaceutical competitive intelligence",
+    "drug pipeline database",
+    "PDUFA calendar",
+    "patent cliff",
+    "chemical structure search",
+    "ADMET prediction",
+    "antibody sequence search"
+  ]
 }
