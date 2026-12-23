@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-target-intelligence
 description: |
   用于当用户以生物医学靶点为主要对象，询问靶点生物学、成药性、适应症匹配、治疗模态、竞争管线、临床进展、交易或空白机会时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

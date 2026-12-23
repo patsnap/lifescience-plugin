@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-clinical-outcome-analysis
 description: |
   用于当用户询问药物或疗法的临床试验结果、疗效终点、安全性终点、亚组数据、比较临床证据、治疗竞争或临床证据链时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

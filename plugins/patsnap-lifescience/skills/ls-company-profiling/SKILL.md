@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-company-profiling
 description: |
   用于当用户以医药或生物技术公司为主要对象，询问管线、交易并购、战略重点、治疗领域、技术平台、融资、催化事件或竞争位置时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

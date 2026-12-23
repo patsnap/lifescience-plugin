@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-biomarker-analysis
 description: |
   用于当用户询问生物标志物、基因改变、伴随诊断、检测方法、临床意义、疗效预测、biomarker 分层人群或精准医学证据时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

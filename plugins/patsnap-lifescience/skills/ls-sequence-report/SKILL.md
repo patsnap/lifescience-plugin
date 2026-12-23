@@ -1,7 +1,7 @@
 ---
 name: ls-sequence-report
 description: 使用 Patsnap 工具分析人源序列、非病原模式生物序列及已确认的治疗性抗体或蛋白，编写序列、专利和文献证据报告。
-license: MIT
+license: Apache-2.0
 metadata:
   author: patsnap
   version: '1.31.0'

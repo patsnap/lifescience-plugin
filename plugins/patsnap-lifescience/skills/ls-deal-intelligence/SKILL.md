@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-deal-intelligence
 description: |
   用于当用户询问生物医药交易、许可、并购、战略合作、共同开发、交易条款、估值、版税、里程碑、可比交易或行业交易趋势时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

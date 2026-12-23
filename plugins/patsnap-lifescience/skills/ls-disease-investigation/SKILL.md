@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-disease-investigation
 description: |
   用于当用户询问疾病或适应症，包括病理生理、分子机制、标准治疗、指南、未满足需求、疾病分型、诊断或新兴疗法时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

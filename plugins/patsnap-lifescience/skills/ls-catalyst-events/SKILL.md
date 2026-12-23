@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-catalyst-events
 description: |
   用于当用户询问生物医药催化事件、二元事件日历、临床读出、PDUFA、AdCom、申报、会议发布、IND、试验启动或事件驱动风险时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"

@@ -3,7 +3,7 @@ copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-regulatory-analysis
 description: |
   用于当用户询问药物或适应症的监管路径、获批策略、获批状态、资格认定、申报、PDUFA、审评时间线、临床暂停、标签、警告、REMS 或区域监管策略时。
-license: MIT
+license: Apache-2.0
 metadata:
   author: Patsnap
   version: "1.0.0"
