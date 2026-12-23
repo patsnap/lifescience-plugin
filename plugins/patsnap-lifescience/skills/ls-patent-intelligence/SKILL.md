@@ -1,9 +1,11 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-patent-intelligence
-description: Use when the user asks about biopharma patent landscapes, IP risk, FTO,
-  expiration, patent cliffs, exclusivity, generic or biosimilar entry risk, litigation,
-  patent strategy, technical moat, or technology evolution.
+description: >-
+  Use when reviewing drug patents, expiry or generic entry risk. Map the patent landscape,
+  exclusivity, litigation and biosimilar entry, and review claims for FTO questions. Does
+  not give a legal opinion. For searches by structure or sequence, use the structure or
+  sequence report.
 license: Apache-2.0
 metadata:
   author: Patsnap

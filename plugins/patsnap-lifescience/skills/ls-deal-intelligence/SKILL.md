@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-deal-intelligence
-description: Use when the user asks about biopharma deals, licensing, M&A, strategic
-  partnerships, co-development, deal terms, valuation, royalties, milestones, comparable
-  deals, or industry deal trends.
+description: >-
+  Use when benchmarking biopharma licensing or M&A deals. Compare upfront payments,
+  milestones, royalties, deal structure and rationale across similar deals, and state which
+  terms were not disclosed. Does not cover full company pipelines or sales forecasts.
 license: Apache-2.0
 metadata:
   author: Patsnap

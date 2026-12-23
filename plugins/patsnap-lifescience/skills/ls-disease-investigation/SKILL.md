@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-disease-investigation
-description: Use when the user asks about a disease or indication, including pathophysiology,
-  molecular mechanisms, standard of care, guidelines, unmet need, subtypes, diagnosis,
-  or emerging therapies.
+description: >-
+  Use when researching a disease or indication. Cover its mechanisms, subtypes, diagnosis,
+  standard of care, guidelines, emerging therapies and unmet needs. Does not estimate
+  patient numbers or market size.
 license: Apache-2.0
 metadata:
   author: Patsnap

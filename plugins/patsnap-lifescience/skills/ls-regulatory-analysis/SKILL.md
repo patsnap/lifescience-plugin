@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-regulatory-analysis
-description: Use when the user asks about regulatory pathways, approval strategy,
-  approval status, designations, submissions, PDUFA, review timelines, clinical holds,
-  labels, warnings, REMS, or regional regulatory strategy for drugs or indications.
+description: >-
+  Use when checking approval status or planning a regulatory path. Compare pathways,
+  designations, submissions, review timelines, labels, REMS and clinical holds by region,
+  and flag review risks. Does not assess efficacy data or build event calendars.
 license: Apache-2.0
 metadata:
   author: Patsnap

@@ -10,7 +10,7 @@
         "source": "local",
         "path": "./plugins/patsnap-lifescience"
       },
-      "description": "Biopharma intelligence for R&D and business decisions. Evaluate drugs and targets, analyze pipelines and competitive landscapes, assess clinical outcomes, and investigate deals and patents. Connect scientific and commercial evidence with chemical structure and biological sequence analysis, with traceable sources.",
+      "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences.",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"

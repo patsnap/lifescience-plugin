@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-pharmaceuticals-exploration
-description: Use when the user asks about one specific drug or therapeutic compound,
-  including MoA, pharmacodynamics, PK, ADMET, safety, dosage, formulation, BBB penetration,
-  interactions, special populations, or drug-specific clinical data.
+description: >-
+  Use when profiling one specific drug. Cover its mechanism, pharmacodynamics, PK, ADMET,
+  dosing, formulation, safety, interactions, special populations and key clinical data. Does
+  not reconstruct its full development history or list upcoming events.
 license: Apache-2.0
 metadata:
   author: Patsnap

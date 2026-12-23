@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-target-intelligence
-description: Use when the user asks about a biomedical target as the primary subject,
-  including biology, druggability, indication fit, modality options, competitive pipeline,
-  clinical progress, deals, or white-space opportunities.
+description: >-
+  Use when assessing a drug target or comparing the programs around it. Review its biology,
+  druggability, modality options, pipeline, clinical progress and deals, and point out open
+  opportunities. Does not profile a single drug in depth.
 license: Apache-2.0
 metadata:
   author: Patsnap

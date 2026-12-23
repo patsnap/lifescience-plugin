@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-catalyst-events
-description: Use when the user asks about upcoming or historical biopharma catalyst
-  events, binary event calendars, clinical readouts, PDUFA, AdCom, filings, conference
-  releases, INDs, trial starts, or event-driven company/drug risk.
+description: >-
+  Use when tracking upcoming readouts, PDUFA dates and filings. List dated events such as
+  AdCom meetings, conference presentations and trial starts, with what to watch at each one.
+  Does not cover full development history or drug properties.
 license: Apache-2.0
 metadata:
   author: Patsnap

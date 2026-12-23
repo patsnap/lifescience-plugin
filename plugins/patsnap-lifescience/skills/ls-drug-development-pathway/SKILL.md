@@ -1,10 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-drug-development-pathway
-description: Use when the user asks about a drug or therapeutic asset development
-  pathway, R&D milestones, phase transitions, pivotal trials, regulatory events, partnerships,
-  regional expansion, indication sequencing, delays, strategy shifts, lifecycle management,
-  or future milestones.
+description: >-
+  Use when tracing how a drug reached its current stage. Build a dated timeline of trials,
+  filings, approvals, partnerships and indication expansions, explain delays and strategy
+  shifts, and list the next milestones. Does not cover pharmacology or dosing.
 license: Apache-2.0
 metadata:
   author: Patsnap

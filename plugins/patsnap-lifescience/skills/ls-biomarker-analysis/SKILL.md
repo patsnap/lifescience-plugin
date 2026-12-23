@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-biomarker-analysis
-description: Use when the user asks about biomarkers, genetic alterations, companion
-  diagnostics, testing methods, clinical significance, treatment-response prediction,
-  biomarker-defined populations, or precision-medicine evidence.
+description: >-
+  Use when evaluating a biomarker for patient selection or treatment response. Cover its
+  prevalence, clinical significance, testing methods, companion diagnostics and supporting
+  evidence. Does not match one tumor variant to a therapy.
 license: Apache-2.0
 metadata:
   author: Patsnap

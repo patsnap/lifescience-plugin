@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-clinical-outcome-analysis
-description: Use when the user asks about clinical trial outcomes, efficacy endpoints,
-  safety endpoints, subgroup results, comparative clinical evidence, treatment competition,
-  or clinical evidence chains for drugs or therapies.
+description: >-
+  Use when comparing clinical trial results across drugs or therapies. Set out efficacy and
+  safety endpoints, subgroup results and trial design side by side, and state where trials
+  are not directly comparable. Does not analyze post-market adverse event reports.
 license: Apache-2.0
 metadata:
   author: Patsnap

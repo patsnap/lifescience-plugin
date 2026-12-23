@@ -1,6 +1,10 @@
 ---
 name: ls-sequence-report
-description: Use Patsnap tools to review human sequences, non-pathogenic model-organism sequences, and established therapeutic antibodies or proteins, and report the sequence, patent, and literature evidence.
+description: >-
+  Use when reviewing a protein or nucleotide sequence, or an established therapeutic
+  antibody or protein. Search, align and fetch sequences, and report the related drugs,
+  patents and papers. Covers human, non-pathogenic model organism and therapeutic sequences
+  only. Similarity alone does not establish patent coverage.
 license: Apache-2.0
 metadata:
   author: patsnap

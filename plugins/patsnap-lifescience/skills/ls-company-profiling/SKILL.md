@@ -1,9 +1,10 @@
 ---
 copyright: "Copyright © Patsnap. All rights reserved."
 name: ls-company-profiling
-description: Use when the user names a pharmaceutical or biotech company as the primary
-  subject and asks about pipeline, deals, M&A, strategy, therapeutic focus, platforms,
-  financing, catalysts, or competitive position.
+description: >-
+  Use when researching a pharma or biotech company. Profile its pipeline, platforms,
+  partnerships, financing, catalysts, competitive position and main risks. Does not value a
+  single deal.
 license: Apache-2.0
 metadata:
   author: Patsnap

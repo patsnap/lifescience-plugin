@@ -1,6 +1,10 @@
 ---
 name: ls-structure-report
-description: Analyze chemical structures supplied as SMILES, known InChIKeys or existing search results using Patsnap tools. Find exact or similar compounds, retrieve structures associated with a patent, compare common fragments, predict ADMET properties, and review linked drugs, patents and literature. Produce focused answers or broader structure landscape reports as requested. Use for structure-based evidence, patent-to-compound and molecular-property prediction questions; sequence analysis belongs to ls-sequence-report.
+description: >-
+  Use when analyzing small molecules supplied as SMILES, InChIKeys or a patent number. Find
+  exact or similar compounds, list the structures in a patent, compare common fragments,
+  predict ADMET properties, and review linked drugs, patents and papers. ADMET values are
+  predictions.
 license: Apache-2.0
 metadata:
   author: patsnap
