@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-deal-intelligence
 description: 分析医药授权或并购交易时使用。选取可比交易，对比首付款、里程碑付款、销售提成、交易结构和交易动因，标明未披露的条款。不覆盖企业完整管线或销售预测。
 license: Apache-2.0

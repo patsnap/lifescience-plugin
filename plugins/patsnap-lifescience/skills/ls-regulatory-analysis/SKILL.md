@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-regulatory-analysis
 description: 核查药物审批状态或规划申报路径时使用。按地区比较审批路径、资格认定、申报、审评时限、药品标签、风险评估与缓解策略（REMS）和临床试验暂停情况，提示审评风险。不评估疗效或编制事件日历。
 license: Apache-2.0

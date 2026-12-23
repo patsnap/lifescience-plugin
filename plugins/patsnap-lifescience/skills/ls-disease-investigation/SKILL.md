@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-disease-investigation
 description: 调研疾病或适应症时使用。梳理发病机制、疾病分型、诊断方法、标准治疗、指南建议和新兴疗法，识别未满足的临床需求。不估算患者人数或市场规模。
 license: Apache-2.0

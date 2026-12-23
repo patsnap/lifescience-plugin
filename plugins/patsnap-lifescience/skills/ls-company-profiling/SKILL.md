@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-company-profiling
 description: 调研制药或生物技术企业时使用。梳理研发管线、技术平台、合作、融资和关键事件，分析竞争地位及主要风险。单笔交易估值请用医药交易分析。
 license: Apache-2.0

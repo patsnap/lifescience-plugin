@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-drug-development-pathway
 description: 追溯药物如何进入当前研发阶段时使用。按时间梳理临床试验、申报、获批、合作与适应症拓展，分析延迟原因和策略变化，列出后续里程碑。药理和剂量问题请查药物档案。
 license: Apache-2.0

@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-catalyst-events
 description: 跟踪即将公布的临床结果、PDUFA 目标日期或申报节点时使用。按日期列出监管咨询委员会会议、学术会议报告和试验启动等事件，说明各节点的关注点。不追溯完整研发历程或分析药物属性。
 license: Apache-2.0

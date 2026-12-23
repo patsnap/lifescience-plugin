@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-clinical-outcome-analysis
 description: 比较不同药物或疗法的临床试验结果时使用。并列展示疗效与安全性终点、亚组结果和试验设计，指出哪些结果不能直接比较。不分析上市后不良事件报告。
 license: Apache-2.0

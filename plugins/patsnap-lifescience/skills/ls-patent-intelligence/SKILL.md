@@ -1,5 +1,5 @@
 ---
-copyright: "Copyright © Patsnap. All rights reserved."
+copyright: "Copyright © Patsnap."
 name: ls-patent-intelligence
 description: 分析药物专利布局、到期时间或仿制药进入风险时使用。梳理独占期、诉讼和生物类似药进入风险，核查与自由实施（FTO）相关的权利要求，不出具法律意见。按结构或序列检索时使用相应的报告技能。
 license: Apache-2.0
