@@ -154,11 +154,11 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ### 完整研究
 
-2026 年 12 月 23 日，AI 助手直接按英文版技能文件查询智慧芽数据，完成以下三个案例。案例未通过已安装的插件运行，关键数字已与公开来源核对。提问为译文，重新运行的结果可能有所不同。
+以下摘要仅展示部分发现和局限，省略了提问中要求的决策建议。2026 年 12 月 23 日，AI 助手直接按英文版技能文件查询智慧芽数据，完成以下三个案例。案例未通过已安装的插件运行，关键数字已与公开来源核对。提问为译文，重新运行的结果可能有所不同。
 
 #### 药物靶点研究：脂蛋白(a)
 
-> 降低 Lp(a) 的药物有哪些最新临床证据？请说明在研药物及其进展、作用方式，以及已公布的试验结果。
+> 本周四，研发项目组合委员会将讨论是否启动降低 Lp(a) 的药物研发项目。请写一份简短的靶点评估备忘录，说明选择这一靶点的依据、哪些团队已进入临床阶段、各自的技术路线有何不同、近期三期试验结果意味着什么，以及还有哪些机会。最后请给出是否立项的建议。
 
 <p align="center">
   <a href="assets/example-target.png"><img src="assets/example-target.png" alt="Lp(a) 报告摘要：四款三期药物，以及 pelacarsen 降低 Lp(a) 但心血管事件发生率相近的试验结果" width="880"></a>
@@ -177,7 +177,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 #### 临床试验比较：orforglipron 与口服司美格鲁肽
 
-> 在 2 型糖尿病中，orforglipron 和口服司美格鲁肽的疗效与安全性有何差异？有头对头数据时优先使用。
+> 我们正在为一款治疗 2 型糖尿病的口服 GLP-1 药物设计三期试验。请用证据表比较 orforglipron 和口服司美格鲁肽的试验设计、对照药、终点、疗效和安全性。优先采用头对头研究数据，并说明这些证据对我们选择对照药和设定终点有何启示。
 
 <p align="center">
   <a href="assets/example-evidence.png"><img src="assets/example-evidence.png" alt="口服 GLP-1 报告摘要：ACHIEVE-3 试验设计、糖化血红蛋白和体重降幅，以及因不良事件停药比例" width="880"></a>
@@ -196,7 +196,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 #### 竞争格局与授权交易：PD-1 x VEGF 双特异性抗体
 
-> PD-1 x VEGF 双抗的竞争格局如何？请说明主要药物及其合作方、授权交易的条款对比和主要风险。
+> 下周我要和一家生物技术公司洽谈其处于二期临床的 PD-1 x VEGF 双抗，我们希望获得中国以外地区的权益。请准备一份两页的合作简报，说明同类药物还有哪些企业在做、各自进展如何、类似交易的金额和主要风险，并列出我在会上应该问的问题。
 
 <p align="center">
   <a href="assets/example-partnering.png"><img src="assets/example-partnering.png" alt="PD-1 x VEGF 报告摘要：四款主要药物及合作方、交易首付款与最高总额，以及 FDA 对中国数据的关注" width="880"></a>

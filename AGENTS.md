@@ -4,13 +4,13 @@
 
 ## 安装与验证
 
-按照对应语言版本的[客户端安装说明](README.md#本地安装)启用插件，在客户端连接 `patsnap-life-sciences`。凭据交由客户端管理，不要在对话中索取令牌或 API Key。
+按照对应语言版本的[客户端安装说明](README.md#安装)启用插件，在客户端连接 `patsnap-life-sciences`。凭据交由客户端管理，不要在对话中索取令牌或 API Key。
 
-新建会话，检查所需技能是否可用。要[验证数据访问](README.md#验证数据访问)，请使用 README 中的公开示例并报告实际结果。仅看到技能列表还不能确认数据访问正常。
+新建会话，检查所需技能是否可用。要[验证数据访问](README.md#验证安装)，请使用 README 中的公开示例并报告实际结果。仅看到技能列表还不能确认数据访问正常。
 
 ## 选择技能
 
-查询单条记录时，使用对应的只读 MCP 工具。开展分析时，先查阅[技能列表](README.md#技能列表)，阅读所选技能的 `SKILL.md`，遵循其中的证据要求和用户确认步骤。
+查询单条记录时，使用对应的只读 MCP 工具。开展分析时，先查阅[技能列表](README.md#研究技能)，阅读所选技能的 `SKILL.md`，遵循其中的证据要求和用户确认步骤。
 
 - 评估靶点用 `ls-target-intelligence`，调研单个药物用 `ls-pharmaceuticals-exploration`。
 - 比较临床试验结果用 `ls-clinical-outcome-analysis`，研究生物标志物证据用 `ls-biomarker-analysis`。
