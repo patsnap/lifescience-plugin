@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" alt="Patsnap" height="48">
+  </picture>
+</p>
+
 # 智慧芽生命科学
 
 智慧芽生命科学为生物医药研发、战略规划、商务拓展（BD）和知识产权团队提供 13 个研究与分析技能。你可以从药物、靶点或企业出发，比较在研项目，评估合作机会，并追溯到临床试验、论文、专利和交易公告等原始证据。

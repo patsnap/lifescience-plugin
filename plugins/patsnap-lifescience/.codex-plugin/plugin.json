@@ -1,7 +1,7 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.2.0",
-  "description": "为生物医药研发与商业决策提供专业情报。支持药物与靶点评估、研发管线与竞争格局分析、临床试验解读、商业交易研究及专利分析，结合化学结构和生物序列检索，提供可追溯的研究证据。",
+  "description": "在 AI 助手里查药物、靶点、临床、交易和专利，分析化学结构和序列，13 个技能给出带来源的结论。",
   "author": {
     "name": "Patsnap"
   },
@@ -9,8 +9,52 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "智慧芽生命科学",
-    "shortDescription": "药物研发、竞争情报与专利分析",
+    "shortDescription": "生命科学与药物研发",
     "developerName": "Patsnap",
-    "category": "Productivity"
-  }
+    "category": "Productivity",
+    "longDescription": "从药物、靶点、疾病或企业出发，对比研发管线、临床试验结果和生物标志物亚组，追踪审批进展与授权交易。可通过来源链接核对研究结论。\n\n13 个技能还支持查看药物专利的法律状态与预计到期时间、检索相似化合物、预测 ADMET 性质，以及检索和比对抗体或蛋白质序列。\n\n需要智慧芽账号，可用工具与积分取决于套餐。ADMET 结果为计算预测，仅供研究参考。",
+    "defaultPrompt": [
+      "哪些公司正在开发靶向 KRAS G12D 的药物？技术路线有哪些差异？",
+      "总结奥希替尼的作用机制、选择性、药代动力学、给药方案和主要安全性风险。",
+      "分析 Moderna 的研发管线、技术平台、合作伙伴和主要风险。"
+    ],
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://open.zhihuiya.com/?from=github",
+    "supportURL": "https://help.zhihuiya.com/help/",
+    "privacyPolicyURL": "https://www.zhihuiya.com/legal/privacy",
+    "termsOfServiceURL": "https://www.zhihuiya.com/legal/terms",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png",
+    "composerIcon": "./assets/logo.png",
+    "composerIconDark": "./assets/logo-dark.png"
+  },
+  "homepage": "https://open.zhihuiya.com/?from=github",
+  "repository": "https://github.com/patsnap/lifescience-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "智慧芽",
+    "生命科学",
+    "药物研发",
+    "研发管线",
+    "靶点情报",
+    "成药性",
+    "临床试验",
+    "临床试验结果",
+    "生物标志物",
+    "药物研发里程碑",
+    "监管情报",
+    "药品审批",
+    "PDUFA",
+    "药品专利到期",
+    "企业画像",
+    "授权交易",
+    "医药并购",
+    "竞争情报",
+    "专利悬崖",
+    "化学结构检索",
+    "ADMET预测",
+    "抗体序列检索"
+  ]
 }

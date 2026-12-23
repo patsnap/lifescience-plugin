@@ -11,6 +11,7 @@
 - 插件根目录的 `plugin.json` 和 `mcp.json` 用于 Agent Plugins 1.0。三份兼容清单共享 `./skills/` 和 `./.mcp.json`。
 - `mcp.json` 使用 `streamable-http`，`.mcp.json` 使用 `http`。两份配置均使用服务名 `patsnap-life-sciences`，并保持地址一致。凭据由客户端管理。
 - 三份市场清单登记同一个插件 ID 和插件目录。两个分支共享插件 ID、市场 ID 和版本。`release-cn` 使用 CN MCP 地址，`main` 使用 US MCP 地址。发布时同步更新两条分支的四份插件清单、WorkBuddy / CodeBuddy 市场条目和 README 中的版本号。
+- 发布时将 `.mcp.json` 和 `mcp.json` 中的 `X-Patsnap-Plugin-Id`、`X-Patsnap-Plugin-Version` 与插件清单的 `name`、`version` 保持一致。
 
 ## 构建 ZIP
 

@@ -1,10 +1,37 @@
 {
   "name": "patsnap-lifescience-plugin",
   "version": "0.2.0",
-  "description": "为生物医药研发与商业决策提供专业情报。支持药物与靶点评估、研发管线与竞争格局分析、临床试验解读、商业交易研究及专利分析，结合化学结构和生物序列检索，提供可追溯的研究证据。",
+  "description": "在 AI 助手里查药物、靶点、临床、交易和专利，分析化学结构和序列，13 个技能给出带来源的结论。",
   "author": {
     "name": "Patsnap"
   },
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "homepage": "https://open.zhihuiya.com/?from=github",
+  "repository": "https://github.com/patsnap/lifescience-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "智慧芽",
+    "生命科学",
+    "药物研发",
+    "研发管线",
+    "靶点情报",
+    "成药性",
+    "临床试验",
+    "临床试验结果",
+    "生物标志物",
+    "药物研发里程碑",
+    "监管情报",
+    "药品审批",
+    "PDUFA",
+    "药品专利到期",
+    "企业画像",
+    "授权交易",
+    "医药并购",
+    "竞争情报",
+    "专利悬崖",
+    "化学结构检索",
+    "ADMET预测",
+    "抗体序列检索"
+  ]
 }
