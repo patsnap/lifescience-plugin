@@ -110,7 +110,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ### 连接账号
 
-中文版已预置中国区服务 `patsnap-life-sciences`，地址为 `https://connect.zhihuiya.com/332d1f/logic-mcp`。
+中文版已预置中国区服务 `patsnap-life-sciences`，地址为 `https://connect.zhihuiya.com/096456/logic-mcp`。
 
 1. 在客户端的 MCP 设置中选择 `patsnap-life-sciences`。如果之前手动配置过该服务，请确认地址与上方一致，并移除旧地址中的查询参数。
 2. 如果客户端提供 OAuth 登录入口，按提示在浏览器中登录智慧芽账号并授予只读权限。
