@@ -19,7 +19,7 @@
 
 ```bash
 mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.2.0-cn.zip"
+archive="outputs/releases/patsnap-lifescience-0.2.1-cn.zip"
 git archive --format=zip --output="$archive" release-cn:plugins/patsnap-lifescience &&
   unzip -tq "$archive"
 ```

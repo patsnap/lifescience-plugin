@@ -133,7 +133,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 `release-cn` 分支提供中文版。默认分支 [`main`](https://github.com/patsnap/lifescience-plugin/tree/main) 提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
-当前版本为 `0.2.0`。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
+当前版本为 `0.2.1`。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
 
 从旧版升级时，请按[技能名称对照表](CHANGELOG.md)更新提示词和自动化任务中的技能名。
 

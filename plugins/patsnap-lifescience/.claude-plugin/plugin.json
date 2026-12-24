@@ -1,6 +1,6 @@
 {
   "name": "patsnap-lifescience-plugin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "在 AI 助手里查药物、靶点、临床、交易和专利，分析化学结构和序列，13 个技能给出带来源的结论。",
   "author": {
     "name": "Patsnap"
