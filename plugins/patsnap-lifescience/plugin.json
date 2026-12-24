@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "patsnap-lifescience-plugin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences.",
   "author": {
     "name": "Patsnap"

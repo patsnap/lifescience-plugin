@@ -19,7 +19,7 @@ From the repository root, build the English ZIP from the committed contents of `
 
 ```bash
 mkdir -p outputs/releases
-archive="outputs/releases/patsnap-lifescience-0.2.0-en.zip"
+archive="outputs/releases/patsnap-lifescience-0.2.1-en.zip"
 git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
   unzip -tq "$archive"
 ```

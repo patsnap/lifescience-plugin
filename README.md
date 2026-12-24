@@ -142,7 +142,7 @@ Check that the assistant successfully called Patsnap Life Sciences MCP and that 
 
 The default branch, `main`, provides the English edition. For the Chinese edition, use [`release-cn`](https://github.com/patsnap/lifescience-plugin/tree/release-cn). Both editions use the same plugin and marketplace IDs. Install one edition per client.
 
-Version `0.2.0` uses plugin ID `patsnap-lifescience-plugin` and marketplace ID `patsnap-lifescience-plugins`.
+Version `0.2.1` uses plugin ID `patsnap-lifescience-plugin` and marketplace ID `patsnap-lifescience-plugins`.
 
 Upgrading to 0.2.0? Update skill names in prompts and automations using the [migration table](CHANGELOG.md).
 

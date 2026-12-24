@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+MCP requests now include the plugin ID `patsnap-lifescience-plugin` and version `0.2.1` from the plugin manifest.
+
 ## 0.2.0
 
 All 13 skills now use the `ls-` prefix. The old names are no longer available starting in 0.2.0. When upgrading, replace explicit skill names in prompts and automations using the table below. The plugin ID and MCP tool names are unchanged.
