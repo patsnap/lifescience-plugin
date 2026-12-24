@@ -6,6 +6,8 @@ MCP 请求头使用插件清单中的 ID `patsnap-lifescience-plugin` 和版本�
 
 ## 0.2.0
 
+中文版安装包已更新中国区 MCP 地址，版本号仍为 `0.2.0`。已安装旧包的用户请[重新下载中文版 ZIP](https://github.com/patsnap/lifescience-plugin/releases/download/v0.2.0-cn/patsnap-lifescience-0.2.0-cn.zip)并重新安装。如果手动配置过 MCP，请将地址改为 `https://connect.zhihuiya.com/096456/logic-mcp`。
+
 从 0.2.0 起，13 个技能统一使用 `ls-` 前缀，去掉 `-zhcn` 后缀，与英文版同名。新版不再提供旧名称。已使用过带 `-zhcn` 后缀的 `ls-` 技能名时，直接去掉后缀即可。升级插件时，请按下表替换提示词和自动化任务中明确指定的技能名。插件 ID 和 MCP 工具名保持不变。
 
 | 旧名称 | 新名称 |
