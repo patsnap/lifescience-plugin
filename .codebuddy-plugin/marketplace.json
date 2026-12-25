@@ -8,7 +8,7 @@
       "name": "patsnap-lifescience-plugin",
       "version": "0.2.1",
       "source": "./plugins/patsnap-lifescience",
-      "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences."
+      "description": "Assess targets, compare clinical outcomes, track competitor pipelines and deals, and check drug patents."
     }
   ]
 }

@@ -4,13 +4,13 @@
     "name": "Patsnap"
   },
   "metadata": {
-    "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences."
+    "description": "Assess targets, compare clinical outcomes, track competitor pipelines and deals, and check drug patents."
   },
   "plugins": [
     {
       "name": "patsnap-lifescience-plugin",
       "source": "./plugins/patsnap-lifescience",
-      "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences.",
+      "description": "Assess targets, compare clinical outcomes, track competitor pipelines and deals, and check drug patents.",
       "author": {
         "name": "Patsnap"
       }

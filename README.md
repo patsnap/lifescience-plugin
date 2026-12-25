@@ -28,8 +28,8 @@ From quick drug lookups to in-depth competitive analysis, with traceable sources
 
 The Patsnap Life Sciences Plugin connects Claude Code, Codex, and other AI assistants to specialized data for drug discovery, clinical research, competitive intelligence, and patent analysis. Ask in plain language and get answers with sources.
 
-- **25 [MCP tools](#mcp-tools)** retrieve and process data across drugs, targets, clinical trials, deals, publications, patents, chemical structures, and biological sequences.
-- **13 [research skills](#research-skills)** guide your AI assistant through specialized workflows, from selecting the right tools to comparing evidence and verifying key findings.
+- **15 [MCP tools](#mcp-tools)** retrieve and process data across drugs, targets, clinical trials, deals, publications, and patents.
+- **11 [research skills](#research-skills)** guide your AI assistant through specialized workflows, from selecting the right tools to comparing evidence and verifying key findings.
 
 | Research area | Search | Compare and analyze |
 |-|-|-|
@@ -37,8 +37,6 @@ The Patsnap Life Sciences Plugin connects Claude Code, Codex, and other AI assis
 | <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%230A5BFF&height=17" width="17" alt="" align="top"> **Clinical trials** | Find trial designs, eligibility, endpoints and results. | Compare efficacy and safety, and interpret results by biomarker subgroup. |
 | <img src="https://api.iconify.design/lucide/handshake.svg?color=%230A5BFF&height=17" width="17" alt="" align="top"> **Companies and deals** | Look up company pipelines, partners and licensing terms. | Map the competitive landscape and benchmark similar deals. |
 | <img src="https://api.iconify.design/lucide/file-search.svg?color=%230A5BFF&height=17" width="17" alt="" align="top"> **Drug patents** | Find related patents, patent families and legal status. | Analyze patent portfolios and estimated expiry dates. |
-| <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%230A5BFF&height=17" width="17" alt="" align="top"> **Chemical structures** | Search compounds by structure and find linked drugs. | Compare similar structures, find common substructures and predict ADMET properties. |
-| <img src="https://api.iconify.design/lucide/dna.svg?color=%230A5BFF&height=17" width="17" alt="" align="top"> **Biological sequences** | Search antibody, protein and patent sequences. | Align sequences and review how they relate to drugs and patents. |
 | <img src="https://api.iconify.design/lucide/shield-check.svg?color=%230A5BFF&height=17" width="17" alt="" align="top"> **Drug regulation** | Look up approvals, indications and drug labels. | Compare approval progress and label changes across regions. |
 
 <a name="local-installation"></a>
@@ -99,10 +97,10 @@ codex plugin add patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ### Claude and ChatGPT
 
-In Claude on the web or desktop, or ChatGPT on the web, connect the MCP server to use the 25 data tools. This option doesn't include the 13 research skills. To use them, install the plugin in Claude Code or Codex.
+In Claude on the web or desktop, or ChatGPT on the web, connect the MCP server to use the 15 data tools. This option doesn't include the 11 research skills. To use them, install the plugin in Claude Code or Codex.
 
 ```text
-https://connect.patsnap.com/332d1f/logic-mcp
+https://connect.patsnap.com/096456/logic-mcp
 ```
 
 - **Claude:** on an individual plan, open **Connectors**, choose **+ Add → Add custom connector**, and enter the URL above. Select **Connect** and sign in to Patsnap. On Team or Enterprise plans, ask an authorized administrator to add the connector first. See [Claude's guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
@@ -121,7 +119,7 @@ codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 
 ### Connect your account
 
-If you installed the plugin, follow these steps. The English edition includes the US MCP server `patsnap-life-sciences` at `https://connect.patsnap.com/332d1f/logic-mcp`.
+If you installed the plugin, follow these steps. The English edition includes the US MCP server `patsnap-life-sciences` at `https://connect.patsnap.com/096456/logic-mcp`.
 
 1. Select `patsnap-life-sciences` in your client's MCP settings. If you previously configured the server manually, use the URL above without any query parameters.
 2. Start OAuth sign-in. In your browser, sign in to Patsnap and approve read-only access (`mcp:read`).
@@ -228,14 +226,14 @@ The examples above use two parts of the plugin together: MCP tools retrieve the 
 
 | | MCP server | Plugin |
 |-|:-:|:-:|
-| 25 data tools | ✓ | ✓ |
-| 13 research skills | — | ✓ |
+| 15 data tools | ✓ | ✓ |
+| 11 research skills | — | ✓ |
 | Built-in research workflows and evidence checks | — | ✓ |
 
 ### MCP tools
 
 <details>
-<summary><b>See all 25 tools</b></summary>
+<summary><b>See all 15 tools</b></summary>
 
 | Data | Tool | What it does |
 |-|-|-|
@@ -250,19 +248,9 @@ The examples above use two parts of the plugin together: MCP tools retrieve the 
 | **Papers** (3) | `ls_paper_search` | Search papers by drug, target, disease, organization, journal, author or year. |
 |  | `ls_paper_vector_search` | Search papers with a natural-language query and return the relevant passages. |
 |  | `ls_paper_fetch` | Get bibliographic details of papers by ID. |
-| **Patents** (3) | `ls_patent_search` | Search global patents by drug, target, disease, applicant, structure, sequence, legal status and other filters. |
+| **Patents** (3) | `ls_patent_search` | Search global patents by drug, target, disease, applicant, legal status and other filters. |
 |  | `ls_patent_vector_search` | Search life sciences patents with a natural-language query and return the most relevant passages. |
 |  | `ls_patent_fetch` | Get patent details by patent ID or publication number. |
-| **Chemical structures** (5) | `ls_structure_search` | Search compounds by exact or similar structure, using SMILES. |
-|  | `ls_structure_fetch` | Get compound names, formulas and SMILES for up to 100 InChIKeys. |
-|  | `ls_patent_structure_fetch` | List the chemical structures associated with a patent. |
-|  | `ls_admet_predict` | Predict ADMET properties for up to 100 molecules supplied as SMILES. |
-|  | `ls_chemical_mcs_analyze` | Find common substructures and frequent fragments in a set of molecules. |
-| **Biological sequences** (5) | `ls_sequence_search` | Search protein or nucleotide sequences by sequence, degenerate sequence or modification. Starts a search job and returns its results in pages. |
-|  | `ls_sequence_fetch` | Get sequence records by sequence number, including length, type, organism and sequence text. |
-|  | `ls_sequence_alignment` | Align nucleotide or protein sequences in pairs or as a group. |
-|  | `ls_antibody_antigen_search` | Find antibodies for a target, with available heavy and light chain sequences and their sources. |
-|  | `ls_patent_sequence_fetch` | List the sequences in a patent, with an option to show only the claimed ones. |
 | **Web** (1) | `ls_web_search` | Search the web for current information and return a summary with source links. |
 
 </details>
@@ -286,8 +274,6 @@ To use a specific skill, include its ID in your prompt. IDs are listed below the
 | [Pharmaceuticals exploration](plugins/patsnap-lifescience/skills/ls-pharmaceuticals-exploration/SKILL.md) | Profile one drug's mechanism, PK, dosing, safety and key clinical data. |
 | [Regulatory analysis](plugins/patsnap-lifescience/skills/ls-regulatory-analysis/SKILL.md) | Compare approval status, regulatory pathways, review timelines and labels by region. |
 | [Target intelligence](plugins/patsnap-lifescience/skills/ls-target-intelligence/SKILL.md) | Assess a target's biology and druggability, and compare competing programs. |
-| [Chemical structure report](plugins/patsnap-lifescience/skills/ls-structure-report/SKILL.md) | Find similar compounds, compare common fragments and predict ADMET properties. |
-| [Sequence report](plugins/patsnap-lifescience/skills/ls-sequence-report/SKILL.md) | Search and align sequences, and find related drugs, patents and papers. |
 
 <details>
 <summary><b>Skill IDs</b></summary>
@@ -305,8 +291,6 @@ To use a specific skill, include its ID in your prompt. IDs are listed below the
 | Pharmaceuticals exploration | `ls-pharmaceuticals-exploration` |
 | Regulatory analysis | `ls-regulatory-analysis` |
 | Target intelligence | `ls-target-intelligence` |
-| Chemical structure report | `ls-structure-report` |
-| Sequence report | `ls-sequence-report` |
 
 </details>
 
@@ -315,9 +299,9 @@ See the [skill maintenance guide](SKILL_MAINTENANCE.md) for maintenance and pack
 ## Data and limitations
 
 - Patsnap's life sciences data covers 180K+ drugs, 48K+ targets and 1.2M+ clinical trials and results, with drug and clinical trial data updated daily.
-- Your questions, search terms, sequences and structures are sent to Patsnap to run the search or prediction. Do not submit information that can identify a patient, or material under NDA.
+- Patsnap receives your questions and search terms to run searches. Do not submit information that can identify a patient, or material under NDA.
 - Available tools and credits depend on your plan.
-- ADMET values are computational predictions. Results support professional research and are not medical, legal or investment advice.
+- Results support professional research and are not medical, legal or investment advice.
 
 ## Support
 

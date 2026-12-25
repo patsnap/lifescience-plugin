@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "patsnap-lifescience-plugin",
   "version": "0.2.1",
-  "description": "Assess targets, track competitor pipelines and deals, check drug patents, and analyze molecules and sequences.",
+  "description": "Assess targets, compare clinical outcomes, track competitor pipelines and deals, and check drug patents.",
   "author": {
     "name": "Patsnap"
   },
@@ -13,7 +13,7 @@
         "shortDescription": "Life sciences & drug discovery",
         "developerName": "Patsnap",
         "category": "Productivity",
-        "longDescription": "Start with a drug, target, disease, or company. Compare pipelines, clinical trial outcomes and biomarker subgroups, track approvals and licensing deals, and follow citations to the underlying evidence.\n\nThe 13 skills also cover drug patent status and estimated expiry, compound similarity searches, ADMET predictions, and antibody or protein sequence searches and alignments.\n\nRequires a Patsnap account. Available tools and credits depend on your plan. ADMET results are computational predictions for research use.",
+        "longDescription": "Start with a drug, target, disease, or company. Compare pipelines, clinical trial outcomes and biomarker subgroups, track approvals and licensing deals, and follow citations to the underlying evidence.\n\nThe 11 skills also cover drug patent status, estimated expiry, development milestones, and upcoming clinical and regulatory events.\n\nRequires a Patsnap account. Available tools and credits depend on your plan.",
         "defaultPrompt": [
           "Which companies are developing KRAS G12D-targeted drugs, and how do their modalities differ?",
           "Profile osimertinib's mechanism, selectivity, PK, dosing, and principal safety risks.",
@@ -58,9 +58,6 @@
     "pharmaceutical competitive intelligence",
     "drug pipeline database",
     "PDUFA calendar",
-    "patent cliff",
-    "chemical structure search",
-    "ADMET prediction",
-    "antibody sequence search"
+    "patent cliff"
   ]
 }
