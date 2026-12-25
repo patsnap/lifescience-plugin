@@ -10,7 +10,7 @@ In a new session, check that the requested skill is available. To [verify data a
 
 ## Choose a workflow
 
-For a single record, use the relevant read-only MCP tool. For an analysis, consult the [skill list](README.md#research-skills) and read the selected skill's `SKILL.md` before starting. Follow its evidence requirements and confirmation steps.
+Use only the [MCP tools listed for this edition](README.md#mcp-tools), even if the server offers additional tools. For a single record, use the relevant read-only MCP tool. For an analysis, consult the [skill list](README.md#research-skills) and read the selected skill's `SKILL.md` before starting. Follow its evidence requirements and confirmation steps.
 
 - Use `ls-target-intelligence` to assess a target and `ls-pharmaceuticals-exploration` to profile a drug.
 - Use `ls-clinical-outcome-analysis` to compare trial results and `ls-biomarker-analysis` for biomarker evidence.

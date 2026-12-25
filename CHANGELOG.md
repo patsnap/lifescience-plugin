@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+The English edition no longer includes structure and sequence reports or lists their ten MCP tools.
+
 ## 0.2.1
 
 MCP requests now include the plugin ID `patsnap-lifescience-plugin` and version `0.2.1` from the plugin manifest.
