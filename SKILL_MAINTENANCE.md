@@ -26,6 +26,23 @@ git archive --format=zip --output="$archive" main:plugins/patsnap-lifescience &&
 
 The archive root contains the plugin manifests, the MCP configuration, and `skills/`. Upload it directly in clients that support plugin ZIP installation.
 
+### OpenAI public submission
+
+Update local `main` first. Run the [packaging script](scripts/package_openai.py) from the repository root with Git and Python 3.9 or later. It reads the committed English plugin from local `main`, ignores uncommitted plugin edits, and writes `outputs/releases/patsnap-lifescience-<version>-openai.zip`.
+
+```bash
+python3 scripts/package_openai.py
+unzip -tq outputs/releases/patsnap-lifescience-0.2.1-openai.zip
+```
+
+The script generates `README.md` next to `plugin.json` in the ZIP, using the manifest's display name, privacy policy and support links. It writes the version's release notes to `extensions.com.openai.publication.release_notes`. For each new version, add an entry to `RELEASE_NOTES` in the script and review the README examples. Missing notes stop the build.
+
+Only this ZIP omits the tracking headers and declares OAuth with dynamic client registration in both MCP files. It includes the Codex compatibility manifest and excludes Claude and CodeBuddy manifests. Continue using the original archive command for other channels.
+
+The generic Agent Plugins 1.0.0 MCP schema rejects the server-level `extensions` field required by OpenAI. Validate the base transport separately and keep `extensions.com.openai.auth` in the upload ZIP. Check both copies against the provider metadata.
+
+If the endpoint or headers change, review the [authorization server metadata](https://auth.patsnap.com/.well-known/oauth-authorization-server/mcp-auth) and [OpenAI submission requirements](https://developers.openai.com/plugins/deploy/submission) before updating the script. Verify the extracted ZIP in a fresh client and run the [public drug query](README.md#check-that-it-works). The Developer Portal still needs its own connection and review checks.
+
 ## Release checks
 
 ```bash
