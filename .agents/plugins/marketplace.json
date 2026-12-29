@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "patsnap-ls-plugin",
+      "name": "patsnap-lifescience-plugin",
       "source": {
         "source": "local",
         "path": "./plugins/patsnap-lifescience"

@@ -51,7 +51,7 @@ Install directly from GitHub. You don't need to clone the repository.
 
 ```bash
 claude plugin marketplace add patsnap/lifescience-plugin
-claude plugin install patsnap-ls-plugin@patsnap-lifescience-plugins --scope user
+claude plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins --scope user
 ```
 
 <details>
@@ -61,7 +61,7 @@ Run `git switch main` at the repository root, then run the following commands.
 
 ```bash
 claude plugin marketplace add "$(pwd)"
-claude plugin install patsnap-ls-plugin@patsnap-lifescience-plugins --scope user
+claude plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins --scope user
 ```
 
 To load the plugin for a single local session, run `claude --plugin-dir "$(pwd)/plugins/patsnap-lifescience"`.
@@ -78,7 +78,7 @@ Works in the Codex app, the Codex CLI, and Codex mode in the ChatGPT desktop app
 
 ```bash
 codex plugin marketplace add patsnap/lifescience-plugin --ref main
-codex plugin add patsnap-ls-plugin@patsnap-lifescience-plugins
+codex plugin add patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
 <details>
@@ -90,7 +90,7 @@ Open **Plugins → Add → Add a marketplace**, add the repository, and install 
 
 ```bash
 codex plugin marketplace add "$(pwd)"
-codex plugin add patsnap-ls-plugin@patsnap-lifescience-plugins
+codex plugin add patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
 </details>
@@ -108,11 +108,11 @@ https://connect.patsnap.com/096456/logic-mcp
 
 ### WorkBuddy / CodeBuddy
 
-Clone the repository and run `git switch main` at its root. Add the repository root to the WorkBuddy marketplace and install `patsnap-ls-plugin`. CodeBuddy Code also supports the CLI.
+Clone the repository and run `git switch main` at its root. Add the repository root to the WorkBuddy marketplace and install `patsnap-lifescience-plugin`. CodeBuddy Code also supports the CLI.
 
 ```bash
 codebuddy plugin marketplace add "$(pwd)"
-codebuddy plugin install patsnap-ls-plugin@patsnap-lifescience-plugins
+codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
 <a name="connect-patsnap-life-sciences-mcp"></a>
@@ -140,7 +140,7 @@ Check that the assistant successfully called Patsnap Life Sciences MCP and that 
 
 The default branch, `main`, provides the English edition. For the Chinese edition, use [`release-cn`](https://github.com/patsnap/lifescience-plugin/tree/release-cn). Both editions use the same plugin and marketplace IDs. Install one edition per client.
 
-Version `0.2.1` uses plugin ID `patsnap-ls-plugin` and marketplace ID `patsnap-lifescience-plugins`.
+Version `0.2.1` uses plugin ID `patsnap-lifescience-plugin` and marketplace ID `patsnap-lifescience-plugins`.
 
 Upgrading to 0.2.0? Update skill names in prompts and automations using the [migration table](CHANGELOG.md).
 
