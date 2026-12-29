@@ -53,7 +53,7 @@
 
 ```bash
 claude plugin marketplace add "patsnap/lifescience-plugin#release-cn"
-claude plugin install patsnap-ls-plugin@patsnap-lifescience-plugins --scope user
+claude plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins --scope user
 ```
 
 <details>
@@ -63,7 +63,7 @@ claude plugin install patsnap-ls-plugin@patsnap-lifescience-plugins --scope user
 
 ```bash
 claude plugin marketplace add "$(pwd)"
-claude plugin install patsnap-ls-plugin@patsnap-lifescience-plugins --scope user
+claude plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins --scope user
 ```
 
 如需仅在当前会话使用插件，可用 `claude --plugin-dir "$(pwd)/plugins/patsnap-lifescience"` 直接加载。
@@ -80,7 +80,7 @@ claude plugin install patsnap-ls-plugin@patsnap-lifescience-plugins --scope user
 
 ```bash
 codex plugin marketplace add patsnap/lifescience-plugin --ref release-cn
-codex plugin add patsnap-ls-plugin@patsnap-lifescience-plugins
+codex plugin add patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
 <details>
@@ -92,18 +92,18 @@ codex plugin add patsnap-ls-plugin@patsnap-lifescience-plugins
 
 ```bash
 codex plugin marketplace add "$(pwd)"
-codex plugin add patsnap-ls-plugin@patsnap-lifescience-plugins
+codex plugin add patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
 </details>
 
 ### WorkBuddy / CodeBuddy
 
-请先克隆仓库，并在仓库根目录执行 `git switch release-cn`。在 WorkBuddy 的插件市场中添加仓库根目录，然后安装 `patsnap-ls-plugin`。CodeBuddy Code 也可使用 CLI。
+请先克隆仓库，并在仓库根目录执行 `git switch release-cn`。在 WorkBuddy 的插件市场中添加仓库根目录，然后安装 `patsnap-lifescience-plugin`。CodeBuddy Code 也可使用 CLI。
 
 ```bash
 codebuddy plugin marketplace add "$(pwd)"
-codebuddy plugin install patsnap-ls-plugin@patsnap-lifescience-plugins
+codebuddy plugin install patsnap-lifescience-plugin@patsnap-lifescience-plugins
 ```
 
 <a name="连接智慧芽生命科学-mcp"></a>
@@ -133,7 +133,7 @@ codebuddy plugin install patsnap-ls-plugin@patsnap-lifescience-plugins
 
 `release-cn` 分支提供中文版。默认分支 [`main`](https://github.com/patsnap/lifescience-plugin/tree/main) 提供英文版。两版使用同一插件和市场 ID，在同一个客户端选择一个语言版本安装。
 
-当前版本为 `0.2.1`。插件 ID 为 `patsnap-ls-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
+当前版本为 `0.2.1`。插件 ID 为 `patsnap-lifescience-plugin`，市场 ID 为 `patsnap-lifescience-plugins`。
 
 从旧版升级时，请按[技能名称对照表](CHANGELOG.md)更新提示词和自动化任务中的技能名。
 

@@ -1,9 +1,5 @@
 # 更新日志
 
-## 未发布
-
-插件 ID 已从 `patsnap-lifescience-plugin` 改为 `patsnap-ls-plugin`。请在安装命令和脚本中使用新 ID。市场 ID 仍为 `patsnap-lifescience-plugins`。
-
 ## 0.2.1
 
 MCP 请求头使用插件清单中的 ID `patsnap-lifescience-plugin` 和版本号 `0.2.1`。
