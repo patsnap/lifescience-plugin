@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+The plugin ID changed from `patsnap-lifescience-plugin` to `patsnap-ls-plugin`. Use the new ID in install commands and scripts. The marketplace ID stays `patsnap-lifescience-plugins`.
+
 The English edition no longer includes structure and sequence reports or lists their ten MCP tools.
 
 ## 0.2.1
