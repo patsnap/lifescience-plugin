@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://connect.zhihuiya.com/096456/logic-mcp",
       "headers": {
-        "X-Patsnap-Plugin-Id": "patsnap-lifescience-plugin",
+        "X-Patsnap-Plugin-Id": "patsnap-ls-plugin",
         "X-Patsnap-Plugin-Version": "0.2.1"
       }
     }

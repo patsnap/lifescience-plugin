@@ -1,6 +1,6 @@
 # 智慧芽生命科学仓库指南
 
-本仓库通过 `patsnap-lifescience-plugins` 插件市场分发 `patsnap-lifescience-plugin`。客户端清单、MCP 配置和技能都在 `plugins/patsnap-lifescience/` 下。
+本仓库通过 `patsnap-lifescience-plugins` 插件市场分发 `patsnap-ls-plugin`。客户端清单、MCP 配置和技能都在 `plugins/patsnap-lifescience/` 下。
 
 ## 安装与验证
 
