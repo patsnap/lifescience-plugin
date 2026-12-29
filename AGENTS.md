@@ -1,6 +1,6 @@
 # Patsnap Life Sciences repository guide
 
-This repository distributes the `patsnap-ls-plugin` plugin through the `patsnap-lifescience-plugins` marketplace. Its client manifests, MCP configuration and skills live in `plugins/patsnap-lifescience/`.
+This repository distributes the `patsnap-lifescience-plugin` plugin through the `patsnap-lifescience-plugins` marketplace. Its client manifests, MCP configuration and skills live in `plugins/patsnap-lifescience/`.
 
 ## Install and check access
 
