@@ -12,7 +12,7 @@
         "displayName": "Patsnap Life Sciences",
         "shortDescription": "Life sciences & drug discovery",
         "developerName": "Patsnap",
-        "category": "Productivity",
+        "category": "Data & Analytics",
         "longDescription": "Start with a drug, target, disease, or company. Compare pipelines, clinical trial outcomes and biomarker subgroups, track approvals and licensing deals, and follow citations to the underlying evidence.\n\nThe 11 skills also cover drug patent status, estimated expiry, development milestones, and upcoming clinical and regulatory events.\n\nRequires a Patsnap account. Available tools and credits depend on your plan.",
         "defaultPrompt": [
           "Which companies are developing KRAS G12D-targeted drugs, and how do their modalities differ?",
