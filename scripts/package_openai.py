@@ -13,6 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PLUGIN = "plugins/patsnap-lifescience"
 SERVER = "patsnap-life-sciences"
 TRANSPORTS = {"mcp.json": "streamable-http", ".mcp.json": "http"}
+DEMO_RECORDING_URL = (
+    "https://stage-synapse-static.zhihuiya.com/static/plugin/"
+    "Patsnap-Life-Sciences-Codex-CLI-full-review.mp4"
+)
 RELEASE_NOTES = {
     "0.2.1": (
         "Version 0.2.1 includes 11 research skills and 15 MCP tools for drug discovery, "
@@ -71,6 +75,7 @@ def configure(files):
     if not notes or not notes.strip():
         raise ValueError(f"Add OpenAI release notes for version {version}")
     openai = manifest["extensions"]["com.openai"]
+    openai.setdefault("review", {})["demo_recording_url"] = DEMO_RECORDING_URL
     files["README.md"] = render_readme(openai["interface"]).encode("utf-8")
     publication = openai.setdefault("publication", {})
     publication["release_notes"] = notes
